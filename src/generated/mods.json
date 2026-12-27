@@ -5888,6 +5888,10 @@
 {
 "id": "finds",
 "name": "Finds that belong there"
+},
+{
+"id": "braziers",
+"name": "Braziers warm you"
 }
 ],
 "configuration": [
@@ -8657,7 +8661,12 @@
 "needs": [],
 "bundles": 1,
 "status": null,
-"integrations": [],
+"integrations": [
+{
+"id": "tower-gliders",
+"name": "The glider in the tower"
+}
+],
 "configuration": [],
 "neededBy": []
 },
@@ -10459,11 +10468,32 @@
 "editions": [
 "Adventure"
 ],
-"summary": "Lookout towers in many biomes. Just added, not yet integrated.",
+"summary": "Lookout towers in many biomes. Kept from towns, with finds and contracts of the pack.",
 "needs": [],
 "bundles": 0,
-"status": "new",
-"integrations": [],
+"status": null,
+"integrations": [
+{
+"id": "dungeon-levels",
+"name": "Dungeons know how dangerous they are"
+},
+{
+"id": "dungeon-distance",
+"name": "Dungeons keep away from towns"
+},
+{
+"id": "finds",
+"name": "Finds that belong there"
+},
+{
+"id": "towers",
+"name": "Towers and castles find their place"
+},
+{
+"id": "tower-gliders",
+"name": "The glider in the tower"
+}
+],
 "configuration": [],
 "neededBy": []
 },
@@ -10482,11 +10512,28 @@
 "editions": [
 "Adventure"
 ],
-"summary": "Further tower designs for Towers of the Wild. Just added, not yet integrated.",
+"summary": "Further tower designs for Towers of the Wild, also in the Nether and the End. Kept from towns, with finds and contracts of the pack.",
 "needs": [],
 "bundles": 0,
-"status": "new",
-"integrations": [],
+"status": null,
+"integrations": [
+{
+"id": "dungeon-levels",
+"name": "Dungeons know how dangerous they are"
+},
+{
+"id": "dungeon-distance",
+"name": "Dungeons keep away from towns"
+},
+{
+"id": "finds",
+"name": "Finds that belong there"
+},
+{
+"id": "towers",
+"name": "Towers and castles find their place"
+}
+],
 "configuration": [],
 "neededBy": []
 },
@@ -10505,11 +10552,28 @@
 "editions": [
 "Adventure"
 ],
-"summary": "More towers. Just added, not yet integrated.",
+"summary": "More towers, also in the Nether and the End. Kept from towns, with finds and contracts of the pack.",
 "needs": [],
 "bundles": 0,
-"status": "new",
-"integrations": [],
+"status": null,
+"integrations": [
+{
+"id": "dungeon-levels",
+"name": "Dungeons know how dangerous they are"
+},
+{
+"id": "dungeon-distance",
+"name": "Dungeons keep away from towns"
+},
+{
+"id": "finds",
+"name": "Finds that belong there"
+},
+{
+"id": "towers",
+"name": "Towers and castles find their place"
+}
+],
 "configuration": [],
 "neededBy": []
 },
@@ -10737,7 +10801,7 @@
 "summary": "Shared code for the Valhelsia mods.",
 "needs": [],
 "bundles": 0,
-"status": "new",
+"status": null,
 "integrations": [],
 "configuration": [],
 "neededBy": [
@@ -10760,12 +10824,12 @@
 "editions": [
 "Adventure"
 ],
-"summary": "Chairs, tables, stools and curtains. Just added, not yet integrated.",
+"summary": "Chairs, tables, stools and curtains in every wood.",
 "needs": [
 "valhelsia_core"
 ],
 "bundles": 0,
-"status": "new",
+"status": null,
 "integrations": [],
 "configuration": [],
 "neededBy": []
@@ -10785,13 +10849,46 @@
 "editions": [
 "Adventure"
 ],
-"summary": "Castles, forges, towers and player houses. Just added, not yet integrated.",
+"summary": "Castles, forges, towers, cave dungeons and player houses. The castle ruin and the cave dungeon end with an obelisk.",
 "needs": [
 "valhelsia_core"
 ],
 "bundles": 0,
-"status": "new",
-"integrations": [],
+"status": null,
+"integrations": [
+{
+"id": "dungeon-levels",
+"name": "Dungeons know how dangerous they are"
+},
+{
+"id": "dungeon-distance",
+"name": "Dungeons keep away from towns"
+},
+{
+"id": "obelisks",
+"name": "The obelisk at the end"
+},
+{
+"id": "palette",
+"name": "Buildings of many stones"
+},
+{
+"id": "finds",
+"name": "Finds that belong there"
+},
+{
+"id": "towers",
+"name": "Towers and castles find their place"
+},
+{
+"id": "braziers",
+"name": "Braziers warm you"
+},
+{
+"id": "valhelsia-recipes",
+"name": "Sleeping bags are not carpets"
+}
+],
 "configuration": [],
 "neededBy": []
 },
@@ -11383,6 +11480,10 @@
 {
 "id": "dungeon-distance",
 "name": "Dungeons keep away from towns"
+},
+{
+"id": "towers",
+"name": "Towers and castles find their place"
 }
 ],
 "configuration": [],

@@ -25,15 +25,15 @@
   },
   {
    "name": "Mods whose data the pack changes, named in the catalogue",
-   "total": 96,
-   "documented": 96,
+   "total": 99,
+   "documented": 99,
    "missing": [],
    "kind": "by hand"
   },
   {
    "name": "Integrations with every field filled",
-   "total": 83,
-   "documented": 83,
+   "total": 87,
+   "documented": 87,
    "missing": [],
    "kind": "by hand"
   },
@@ -53,22 +53,22 @@
   },
   {
    "name": "Recipes added, changed or removed",
-   "total": 1078,
-   "documented": 1078,
+   "total": 1097,
+   "documented": 1097,
    "missing": [],
    "kind": "generated"
   },
   {
    "name": "Chests with additional finds",
-   "total": 230,
-   "documented": 230,
+   "total": 243,
+   "documented": 243,
    "missing": [],
    "kind": "generated"
   },
   {
    "name": "Building pieces with varied blocks or furnishings",
-   "total": 1311,
-   "documented": 1311,
+   "total": 1370,
+   "documented": 1370,
    "missing": [],
    "kind": "described as a group"
   },
@@ -88,17 +88,24 @@
   },
   {
    "name": "Crops with a season",
-   "total": 360,
-   "documented": 351,
+   "total": 378,
+   "documented": 369,
    "missing": [],
    "kind": "generated"
   },
   {
-   "name": "Crops with measured days and yield",
-   "total": 360,
-   "documented": 168,
+   "name": "Crops with days and yield, or none to give",
+   "total": 378,
+   "documented": 378,
    "missing": [],
    "kind": "generated"
+  },
+  {
+   "name": "Crops measured in the game",
+   "total": 378,
+   "documented": 168,
+   "missing": [],
+   "kind": "measured"
   },
   {
    "name": "Prices",
@@ -109,15 +116,15 @@
   },
   {
    "name": "Contract tasks",
-   "total": 4711,
-   "documented": 4711,
+   "total": 4719,
+   "documented": 4719,
    "missing": [],
    "kind": "generated"
   },
   {
    "name": "Kinds of dungeon with an obelisk",
-   "total": 14,
-   "documented": 14,
+   "total": 16,
+   "documented": 16,
    "missing": [],
    "kind": "by hand and generated"
   },
@@ -145,10 +152,10 @@
  ],
  "gaps": [
   "13 mods do not state an author in their file, 0 no licence. Their project page is linked instead.",
-  "192 of 360 crops have no measured days or yield, mostly trees, bushes and wild plants.",
-  "291 pieces of gear have no numbers. They came after the last session in the game that read them.",
+  "127 of 378 crops, mostly trees, bushes and wild plants, have days and yields worked out from the mods' files. They were not measured in the game.",
+  "291 pieces of gear carry numbers from their mods' files. They came after the last session in the game that read them. 0 have no numbers at all.",
   "57 structures of the installed mods have no landscape or no placement in this pack and are left out.",
-  "The six mods added on 27 December 2026 have a page each, but no integration to tell of yet. The structure table shows their towers with the mods' own distances.",
+  "The towers and Valhelsia mods of 27 December 2026 are joined to the pack, but only checked outside the game so far.",
   "Special Drops' own effects, the spells of each class and every branch of the skill trees are not listed. The game shows them.",
   "Screenshots of farms, kitchens, towns and dungeons are missing. Their places are marked on the start page.",
   "Frame rates, memory and multiplayer were never measured, so there are no figures for them."

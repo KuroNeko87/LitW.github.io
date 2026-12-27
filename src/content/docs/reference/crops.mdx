@@ -5,7 +5,13 @@ pagefind: true
 ---
 import RefTable from '../../../components/RefTable.astro';
 
-*Days* counts from seed to harvest in ordinary, watered ground in the right season. Rich soil is faster, dry ground waits. An empty field means that it was not measured: trees, bushes and wild plants mostly.
+*Days* counts from seed to harvest in ordinary, watered ground in the right season. For bushes, vines and fruit on trees it is the time until you can pick again. Rich soil is faster, dry ground waits.
+
+Click a name to see where its numbers come from:
+
+- **Measured:** read in the game.
+- **Worked out:** calculated from the mod's growth rules and its harvest list. An average, not tested in the game. For 155 of the 168 measured crops the same sum gives the measured harvest.
+- **No harvest:** saplings and stems, which give nothing themselves. Look for their fruit.
 
 <RefTable name="crops" show="name,seasons,days,yield,mod" sort="name" />
 

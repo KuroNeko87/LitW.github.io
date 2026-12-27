@@ -1750,7 +1750,7 @@
    "jewelry"
   ],
   "before": "Boards had a few vanilla monsters.",
-  "now": "316 tasks on seven decrees: hunting, undead, dungeons, Nether, great beasts, arcane supplies and curiosities.",
+  "now": "324 tasks on seven decrees: hunting, undead, dungeons, Nether, great beasts, arcane supplies and curiosities.",
   "effect": "A reason to go where you have not been.",
   "how": [
    "Data pack"
@@ -1887,7 +1887,11 @@
    "mr_dungeons_andtaverns",
    "mr_epic_structuresdungeons",
    "mr_grim_kingdomsloststructuresruins",
-   "t_and_t"
+   "t_and_t",
+   "totw_modded",
+   "totw_additions",
+   "mr_towers_ofthewildmoddedextratowers",
+   "valhelsia_structures"
   ],
   "before": "Dungeon Difficulty knew only vanilla's buildings.",
   "now": "The modded ones are sorted into five levels.",
@@ -1917,10 +1921,14 @@
    "legendaryshrines",
    "mr_epic_structuresigloo",
    "mr_epic_structureswitchhuts",
-   "mr_epic_structuresjungletemples"
+   "mr_epic_structuresjungletemples",
+   "totw_modded",
+   "totw_additions",
+   "mr_towers_ofthewildmoddedextratowers",
+   "valhelsia_structures"
   ],
   "before": "New buildings knew nothing about the towns.",
-  "now": "Nineteen kinds keep 6 to 10 chunks away.",
+  "now": "Twenty-nine kinds keep 5 to 10 chunks away.",
   "effect": "Villages stay peaceful.",
   "how": [
    "Data pack"
@@ -1975,10 +1983,11 @@
    "mr_epic_structuresjungletemples",
    "mr_dungeons_andtaverns",
    "mr_grim_kingdomsloststructuresruins",
+   "valhelsia_structures",
    "litw_integration"
   ],
   "before": "The obelisk could not be found anywhere, and Bountiful could not ask for a cleared dungeon.",
-  "now": "An obelisk stands in the last room of 14 kinds of dungeon. It sleeps while a monster is near, and in the labyrinth and the Temple of Duality while their masters live. Waking it gives its own reward and credits everyone within 24 blocks.",
+  "now": "An obelisk stands in the last room of 16 kinds of dungeon. It sleeps while a monster is near, and in the labyrinth and the Temple of Duality while their masters live. Waking it gives its own reward and credits everyone within 24 blocks.",
   "effect": "A clear end to an expedition.",
   "how": [
    "Our mod",
@@ -2032,6 +2041,7 @@
    "twigs",
    "chipped",
    "stoneworks",
+   "valhelsia_structures",
    "litw_integration"
   ],
   "before": "Every ruin of a kind looked the same, in vanilla blocks.",
@@ -2317,10 +2327,14 @@
    "mazusleatherworks",
    "numismaticoverhaul",
    "relics_rpgs",
-   "arsenal"
+   "arsenal",
+   "totw_modded",
+   "totw_additions",
+   "mr_towers_ofthewildmoddedextratowers",
+   "valhelsia_structures"
   ],
   "before": "Chests held what their own mod knew and nothing of the rest of the pack.",
-  "now": "230 kinds of chest may hold up to two further things by theme: metal and hammer heads in a smithy, runes and books with a wizard, warm clothes in the ice.",
+  "now": "243 kinds of chest may hold up to two further things by theme: metal and hammer heads in a smithy, runes and books with a wizard, warm clothes in the ice.",
   "effect": "Each place tells you what it was. Nothing was taken out of any chest.",
   "how": [
    "Data pack"
@@ -2334,5 +2348,101 @@
   ],
   "status": "Awaiting the game test",
   "limits": "Chests of bosses keep their own things."
+ },
+ {
+  "id": "towers",
+  "name": "Towers and castles find their place",
+  "area": "Dungeons",
+  "mods": [
+   "totw_modded",
+   "totw_additions",
+   "mr_towers_ofthewildmoddedextratowers",
+   "valhelsia_structures",
+   "yungsapi"
+  ],
+  "before": "Towers and Valhelsia's buildings stood where their mods liked, also next to a town. Two mods bring nearly the same tower to the Nether and to the End.",
+  "now": "They stay away from towns and also stand in the biome mods' deserts, swamps and jungles. The twin towers are further apart, so that both together are as frequent as one was.",
+  "effect": "More to discover, without a tower on every hill.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "worldgen/structure_set",
+   "tags/worldgen/biome"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": "Valhelsia puts its own rooms and hut in place of Minecraft's monster rooms and swamp huts."
+ },
+ {
+  "id": "braziers",
+  "name": "Braziers warm you",
+  "area": "Survival and temperature",
+  "mods": [
+   "valhelsia_structures",
+   "legendarysurvivaloverhaul"
+  ],
+  "before": "Valhelsia's braziers burned without any warmth.",
+  "now": "The brazier warms and the soul brazier cools, as much as those of Decorative Blocks.",
+  "effect": "A lit brazier is of use in winter.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "legendarysurvivaloverhaul/temperature"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "tower-gliders",
+  "name": "The glider in the tower",
+  "area": "Storage and travel",
+  "mods": [
+   "totw_modded",
+   "reliable_gliders"
+  ],
+  "before": "The towers' chests looked for gliders of mods that are not in the pack, so that part stayed empty.",
+  "now": "They hold a glider of Reliable Gliders.",
+  "effect": "A tower is now a good place to find one, and to jump from.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/items/gliders"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "valhelsia-recipes",
+  "name": "Sleeping bags are not carpets",
+  "area": "Interface and performance",
+  "mods": [
+   "valhelsia_structures"
+  ],
+  "before": "19 recipes asked for exactly what other recipes ask for, so only one of each pair could be made. The bees of the farm house were never found because of a wrong path.",
+  "now": "Sleeping bags need a string, glazed jars a clay ball, bone piles are cut from a block. The bees are back.",
+  "effect": "Everything the mod shows can be made.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes",
+   "structures/mobs"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
  }
 ]

@@ -227,7 +227,7 @@ mr_epic_structuresvillages | c epic-villages | Villages | Structures | Turns the
 mr_epic_structureswitchhuts | c epic-structures-witch-huts | Structures | | Crooked witch houses in the swamps.
 mr_grim_kingdomsloststructuresruins | c grim-kingdoms-lost-structures-ruins | Structures | Exploration | Fifteen castles and lodges of the frozen north.
 mr_lithosphere | m lithosphere | World generation | | Continents, long rivers and wide valleys. The pack narrows its seas.
-mr_towers_ofthewildmoddedextratowers | m towers-of-the-wild-modded-extra-towers | Structures | Exploration | Further tower designs for Towers of the Wild. Just added, not yet integrated.
+mr_towers_ofthewildmoddedextratowers | m towers-of-the-wild-modded-extra-towers | Structures | Exploration | Further tower designs for Towers of the Wild, also in the Nether and the End. Kept from towns, with finds and contracts of the pack.
 mr_vb_xru | m vb-x-ru | Biomes | | Lets Vanilla Backport's features appear in Regions Unexplored.
 mrpgc_skill_tree | c mrpgc-skill-tree | RPG systems | | Skill tree branches for the added classes.
 naturalist | m naturalist | Wildlife | | Bears, deer, birds, butterflies and snails that behave like animals.
@@ -335,16 +335,16 @@ terrablender | m terrablender | Libraries and dependencies | World generation | 
 texelspaintings | c texels-paintings | Decoration | | Landscape paintings.
 thermal_foundation | c thermal-foundation | Craftsmanship | | Tin, lead, silver, nickel and their alloys. Its machine parts are switched off.
 tools_complement | c tools-complement | Craftsmanship | Weapons, Armour | Tools and armour in the additional metals.
-totw_additions | m towers-of-the-wild-additions | Structures | Exploration | More towers. Just added, not yet integrated.
-totw_modded | m totw-modded | Structures | Exploration | Lookout towers in many biomes. Just added, not yet integrated.
+totw_additions | m towers-of-the-wild-additions | Structures | Exploration | More towers, also in the Nether and the End. Kept from towns, with finds and contracts of the pack.
+totw_modded | m totw-modded | Structures | Exploration | Lookout towers in many biomes. Kept from towns, with finds and contracts of the pack.
 tradingpost | c trading-post | Trading | | One block to trade with every villager nearby.
 travelerstitles | m travelers-titles | Interface | Exploration | Shows the name of a land as you enter it.
 twigs | c twigs | Nature and vegetation | Building | Twigs, pebbles, shells and stones such as schist and rhyolite.
 txnilib | m txnilib | Libraries and dependencies | | Shared code for lighting mods.
 unusual_furniture | c unusual-furniture | Furniture | Decoration | Benches, curtains, coffee tables and odd pieces.
 valhelsia_core | c valhelsia-core | Libraries and dependencies | | Shared code for the Valhelsia mods.
-valhelsia_furniture | c valhelsia-furniture | Furniture | Decoration | Chairs, tables, stools and curtains. Just added, not yet integrated.
-valhelsia_structures | c valhelsia-structures | Structures | Exploration | Castles, forges, towers and player houses. Just added, not yet integrated.
+valhelsia_furniture | c valhelsia-furniture | Furniture | Decoration | Chairs, tables, stools and curtains in every wood.
+valhelsia_structures | c valhelsia-structures | Structures | Exploration | Castles, forges, towers, cave dungeons and player houses. The castle ruin and the cave dungeon end with an obelisk.
 vanillabackport | m vanillabackport | Biomes | Wildlife, Building | Features of later Minecraft versions, such as the pale garden and copper tools.
 verdantvibes | c verdantvibes | Nature and vegetation | Decoration | House plants and creepers, from monstera to ivy.
 via_romana | c via-romana | Transportation | Exploration | Rewards built roads with quick travel between the signposts along them.

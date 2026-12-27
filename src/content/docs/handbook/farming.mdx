@@ -8,6 +8,8 @@ import Flow from '../../../components/Flow.astro';
 
 Dew Drop Farmland replaces Minecraft's random growth. Each morning the game looks at every plant once. If the soil was moist and the season fits, the plant grows one stage. Then the soil dries and waits for you.
 
+**Not every plant keeps to it.** About 40 are not on their mods' lists of crops, so they grow by chance during the day as well: alfalfa, aloe, canola, sorghum, soybeans, sugar beets, thistle, the ferns and others. They are ripe after about two days instead of seven. This is calculated from the files, not measured. The [crop table](/reference/crops/) shows the days for each.
+
 <Flow steps={[['Water', 'Can, bucket, rain or sprinkler'], ['Morning', 'Moist soil and right season?'], ['Growth', 'One stage, two on rich soil'], ['Ripe', 'After about seven days'], ['Harvest', 'With a chance of quality']]} />
 
 This makes a farm predictable. Wheat takes seven watered days, whether you watch it or not.
