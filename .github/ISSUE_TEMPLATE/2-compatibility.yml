@@ -1,0 +1,33 @@
+name: Compatibility problem
+description: Two mods do not work together, or something is missing between them.
+labels: [compatibility]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options: [Rewilded, Adventure Edition, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Which mods?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should work together, and what happens instead?
+    validations:
+      required: true
+  - type: textarea
+    id: items
+    attributes:
+      label: Items, blocks or creatures concerned
+      description: Their IDs help. Press F3 and H in the game to see them.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste the part around the error, or attach logs/latest.log or the crash report. It can contain your user name and folder names, so look through it first.

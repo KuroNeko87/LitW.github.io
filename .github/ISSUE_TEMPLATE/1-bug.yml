@@ -1,0 +1,35 @@
+name: Bug report
+description: Something is broken, or the game crashes.
+labels: [bug]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options: [Rewilded, Adventure Edition, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be made to happen again?
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Mods, shaders or settings you changed
+      description: Write "none" if you changed nothing.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste the part around the error, or attach logs/latest.log or the crash report. It can contain your user name and folder names, so look through it first.

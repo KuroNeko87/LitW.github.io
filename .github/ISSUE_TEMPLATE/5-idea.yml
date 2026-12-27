@@ -1,0 +1,28 @@
+name: Suggestion
+description: An idea for the pack or the website.
+labels: [idea]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options: [Rewilded, Adventure Edition, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: How does it fit a relaxing pack about nature and home?
+      description: See the page What Rewilded is.
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: Did you think of other ways?

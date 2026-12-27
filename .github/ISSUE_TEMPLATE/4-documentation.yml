@@ -1,0 +1,22 @@
+name: Correction for the website
+description: A mistake, a gap or a wrong credit on the website.
+labels: [documentation]
+body:
+  - type: textarea
+    id: page
+    attributes:
+      label: Which page?
+      description: Its address or title.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: For example what you saw in the game.

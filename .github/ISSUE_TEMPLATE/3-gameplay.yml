@@ -1,0 +1,27 @@
+name: Gameplay issue
+description: A price, a recipe, a season or a fight that does not feel right.
+labels: [gameplay]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options: [Rewilded, Adventure Edition, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you notice?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it bother you, and what would feel better?
+    validations:
+      required: true
+  - type: textarea
+    id: world
+    attributes:
+      label: How long have you played this world, and what were you doing?
