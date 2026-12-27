@@ -1,0 +1,74 @@
+---
+title: How things are joined
+description: Eight ways to make two mods work together, from the gentlest to the last resort.
+---
+import Flow from '../../../components/Flow.astro';
+
+## The order
+
+Every problem was tried from the top of this list. A later step was taken only when the earlier ones could not do it.
+
+| | Step | Example from the pack |
+|---|---|---|
+| 1 | **What the mod already offers** | Overgeared reads forging recipes from any mod's data |
+| 2 | **Settings** | Sea trenches, the weight of landscapes, milder cold |
+| 3 | **Tags** | One shared tag for the tomatoes of every mod, crops and their seasons |
+| 4 | **Data packs** | Thirst, warmth, nutrition, prices, contracts |
+| 5 | **Recipes and loot** | Metal gear on the anvil, finds in 230 kinds of chest |
+| 6 | **Scripts** | Food values and stack sizes, through KubeJS |
+| 7 | **Our own mod** | Wind chill, coins for monsters, a start on land |
+| 8 | **Mixins** | Food quality through a kitchen that knows nothing of it |
+
+A step further down costs more: it breaks more easily with an update, and is harder to understand. Data can be read by anyone.
+
+## Why code was needed at all
+
+| Problem | Why data could not do it |
+|---|---|
+| Wind chill | No mod offers wind as a value for temperature. The survival mod does have a place where other mods can join, and that is what we use |
+| Quality through kitchens | Most stations make a fresh item and forget what went in |
+| Shipping Bin paying twice | A fault in its own calculation |
+| Crops ripening in a day on some soils | Each soil had its own clock |
+| Parrot nests that cannot exist | The mod asks for a rule its own nest breaks |
+| Obelisks at the end of a dungeon | The buildings are in the mods' own files, which must not be copied |
+| Credit for kills | The game forgets who struck when a monster dies of its burns |
+
+## Who owns what
+
+For each system **one mod decides**. Others may read from it or add to it, but none runs a rival version. That was the most useful rule of the whole project.
+
+| System | Decides | Others take part |
+|---|---|---|
+| Body temperature, thirst | Legendary Survival Overhaul | Our wind chill, clothing and food mods |
+| Seasons | Serene Seasons | All crops, fish, weather |
+| Snow and wind | Hoarfrost and Living Wind | Our wind chill takes the stronger one, never the sum |
+| Nutrition | Dynamic Nutrition | All food |
+| Reward for variety | Spice of Life: Apple Pie | |
+| Food quality | Quality Food | All kitchens, prices, contracts |
+| Daily growth | Dew Drop Farmland | Our pace for all other soils |
+| Trees | Dynamic Trees | Both landscape mods, HarvestCraft |
+| Hides and leather | Mazu's Leatherworks | All animals |
+| Weapons and armour of metal | Overgeared | Mazu's Furnaces, Thermal's metals |
+| Weapon experience | Weapon Leveling | All weapons |
+| Prices | Selling Bin's list | Shipping Bin, bounties |
+| Money | Numismatic Overhaul | Both bins, bounties, monsters |
+| Swings | Better Combat | All melee weapons |
+| Spells, skills *(Adventure)* | Spell Engine | Nine class mods, all weapons |
+| Danger of a place *(Adventure)* | Dungeon Difficulty | All dungeon mods |
+
+## From source to game
+
+<Flow steps={[['Lists', 'Short files written by hand'], ['Builders', 'Programs read the installed mods and write data'], ['Checks', 'Does every item, tag and method exist?'], ['Test copy', 'The game tests itself'], ['Release list', 'The very files that passed'], ['The pack', 'And this website']]} />
+
+## Data packs
+
+| Pack | Contents | Edition |
+|---|---|---|
+| `litw_rewilded` | Seasons, thirst, warmth, nutrition, prices, contracts, forging, leather, wildlife | Both |
+| `litw_towns` | Where towns may stand, distances between buildings | Both |
+| `smaller_seas` | Land and sea | Both, private: it is an edited copy of Lithosphere's settings |
+| `litw_ruins` | 165 ruins of the original Life in the Woods | Both, private: other people built them |
+| `litw_rewilded_adventure` | Contracts, skills, forging, finds, dungeon levels, warmth | Adventure |
+| `litw_towns_adventure` | Distance between villages | Adventure |
+
+More: [our mod](/technical/mod/), [data and scripts](/technical/data/), [testing](/technical/testing/).

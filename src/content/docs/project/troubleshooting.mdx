@@ -1,0 +1,81 @@
+---
+title: Troubleshooting
+description: First what can go wrong with any setup, then what is known to be wrong with this one.
+---
+## The game does not start
+
+| You see | Likely cause | Do this |
+|---|---|---|
+| *Missing or unsupported mandatory dependencies* | A library is missing or has the wrong version | Read the name in the message. The [mod page](/mods/) says who needs it |
+| *Found a duplicate mod* | Two versions of one file in the `mods` folder | Delete the older one. Often `litw_integration` after an update |
+| *UnsupportedClassVersionError*, or it closes at once | Wrong Java | Use Java 17, 64-bit |
+| *Out of memory* | The maximum is too low | Raise it in the launcher. The pack was developed with 12 GB |
+| *Conflicting collector combinations* | Two garbage collectors in the Java options | Keep one of `-XX:+UseG1GC` and `-XX:+UseShenandoahGC` |
+| A long wait at the first start | Normal. All settings are written once | Give it five minutes or more |
+
+If you added a mod yourself, take it out again first. The file `logs/latest.log` or the newest one in `crash-reports` names the culprit, mostly near *Caused by*.
+
+## It runs, but not well
+
+| | Do this |
+|---|---|
+| It stutters at regular intervals | Look at the memory with F3. Near the limit, raise it a little |
+| Few frames | Shaders off, then Distant Horizons' quality, then particles |
+| It freezes for minutes after a command | `/locate biome` does that. Wait, or close the game. Do not use it for rare landscapes |
+| Slow while you explore | New land costs the most. Chunky (Rewilded) or Chunksmith (Adventure) make it ahead of time |
+
+## In a world
+
+| | Reason |
+|---|---|
+| Crops do not grow | Wrong season, dry ground, or no light. They wait and do not die of it. See [farming](/handbook/farming/) |
+| No sword at the crafting table | Metal gear is [forged](/handbook/smithing/) |
+| Something cannot be sold | It has no [price](/reference/prices/), on purpose for metal, gems and weapons |
+| The Shipping Bin paid nothing | It pays the next morning, and only if there is room for the coins |
+| A backpack will not go into another | On purpose |
+| An obelisk stays cold | A monster is still near, or its master lives. See [dungeons](/adventure/dungeons/) |
+| A change does not show in an old world | Some things are fixed when a world or a piece of land is made. See [updating](/start/updating/) |
+| A key does nothing or two things | Look under *Key Binds* for red entries. The pack's own [keys](/start/keys/) do not clash, but yours may |
+| Straight edges in the land | New settings beside old land. Only new worlds are free of it |
+
+## Shaders and drawing
+
+Shaders run through Oculus. If a block or creature looks wrong, try without a shader first, and say so in a report. Snow on trees can show a faint grid where areas meet. It is harmless and fades with new snow.
+
+## Confirmed problems
+
+Seen in the game or in the code. They are open.
+
+| Problem | Edition | Way around |
+|---|---|---|
+| `/locate biome` can freeze the game | Both | Globe or atlas |
+| [Hollows](/adventure/monsters/) struck with a plain weapon vanish and pay nothing | Adventure | Magic or tipped arrows |
+| Special Drops have fixed chances and come from vanilla monsters only | Adventure | None |
+| Twelve kinds of dungeon have no obelisk | Adventure | Take a contract for another |
+| One room of the Dungeons and Taverns mansion does not load | Both | None needed. The room is missing |
+| Beautify's botanist houses do not appear | Both | None |
+| Supplementaries and Vanilla Backport both change the zombie horse, and one of them loses | Both | None. No effect has been seen |
+| Snow on trees misses the edges of areas | Both | Fades with new snow |
+| Dungeons and Taverns' nether towers ignore one distance rule | Both | None |
+
+## Possible, but not confirmed
+
+Read from code or simply never tried. If you see one, please report it.
+
+- On a dedicated server, some parts may behave differently. None was tried.
+- Wares' villager task may not work.
+- Several players at one obelisk, or one contract carried by two.
+- A Vinery press or an electric stove may lose food quality in rare cases.
+- Mods that you add yourself.
+
+## Reporting a problem
+
+Open an [issue on GitHub](https://github.com/KuroNeko87/LitW.github.io/issues/new/choose) and choose the form that fits. A good report has:
+
+1. the edition,
+2. what you did, what happened, and what you expected,
+3. whether it happens again,
+4. mods, shaders or settings you changed,
+5. the log, from `logs/latest.log` or `crash-reports`.
+
+A log can contain your user name and folder names. Look through it before you post it.

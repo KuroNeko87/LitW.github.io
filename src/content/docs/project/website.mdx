@@ -1,0 +1,47 @@
+---
+title: About this website
+description: Where its facts come from, how to refresh them, and what it does not cover.
+---
+import cover from '../../../../public/data/coverage.json';
+import Flow from '../../../components/Flow.astro';
+
+## Where the facts come from
+
+<Flow steps={[['Installed mods', 'Names, versions, recipes, values'], ['Our data', 'What the pack changes'], ['Test results', 'Numbers from the running game'], ['Generator', 'Writes the reference files'], ['Pages', 'Text by hand, tables by machine']]} />
+
+- **Written by hand:** the handbooks, the [catalogue](/integrations/), the [configuration](/technical/configuration/), one sentence for each mod.
+- **Written by a program:** all tables under *References*, the facts on the mod pages, the numbers of mods.
+- Where an old document and the installed files disagreed, the files won.
+
+## Coverage
+
+Measured by a program on {cover.date}. The full report is [a JSON file](/data/coverage.json).
+
+<table><thead><tr><th>Subject</th><th>In the pack</th><th>Documented</th></tr></thead><tbody>{cover.areas.map((a) => <tr><td>{a.name}</td><td>{a.total.toLocaleString('en')}</td><td>{a.documented.toLocaleString('en')}</td></tr>)}</tbody></table>
+
+### What is missing
+
+<ul>{cover.gaps.map((g) => <li>{g}</li>)}</ul>
+
+## Refreshing it after an update
+
+The generator needs the project's private workspace and the installed mod files, so only the maintainer can run it. Anyone can build the site from the files in the repository.
+
+```sh
+npm ci
+npm run generate -- --workspace <workspace> --jars <mods> --vanilla <client.jar> --forge <forge.jar>
+npm run build
+npm run check
+```
+
+1. **generate** writes the reference data and the coverage report.
+2. New mods appear with a warning until they have a line in `data/mods.txt`.
+3. New work goes into `data/integrations.json` and `data/configuration.json`.
+4. **check** looks for broken links, duplicates, missing descriptions, missing editions, unknown item names and stale data. The site is not published if it finds any.
+5. A push to `main` builds and publishes the site.
+
+The [README](https://github.com/KuroNeko87/LitW.github.io#readme) has the details.
+
+## Translations
+
+All text lies in one folder for one language. Another one can be added beside it without changes to the pages.

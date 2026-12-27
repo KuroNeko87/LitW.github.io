@@ -1,0 +1,63 @@
+---
+title: LitW Integration
+description: The small mod of our own that does what data cannot.
+---
+import RefTable from '../../../components/RefTable.astro';
+
+| | |
+|---|---|
+| Mod ID | `litw_integration` |
+| Author | KuroNeko87 |
+| Minecraft, loader | 1.20.1, Forge 47 |
+| Java | 17 |
+| Version in Rewilded | 0.5.8 |
+| Version in Adventure Edition | 0.7.0 |
+| Mixins | 56 |
+| Licence | All rights reserved. **Not published.** This page describes it, the source is not part of this website |
+
+It depends firmly on Minecraft only. Each part looks whether the mod it serves is installed, and sleeps if not. The parts for Adventure Edition also need their two settings files, so the same jar would change nothing about monsters or buildings in Rewilded.
+
+## Modules
+
+| Module | Does | Joins at | Edition |
+|---|---|---|---|
+| `cold` | Wind chill: which wind, how much shelter, how many degrees | A temperature modifier in Legendary Survival Overhaul's own registry | Both |
+| `StartOnLand` | Looks once at the starting point of a new world | Event when the world's spawn is made | Both |
+| `EmptyPackIngredient` | A recipe ingredient that accepts only an *empty* pack | Forge's ingredient registry | Both |
+| `Packs` | One key for every worn or carried pack | The key of Sophisticated Backpacks, a network message | Both |
+| `DailyGrowth`, `Soils` | One stage a day everywhere, two on rich soil, dry ground waits, fertilisers work | Crop growth, block events | Both |
+| `quality` | Food quality through about 20 kinds of station, dishes, cakes, hoppers and broken stations | Mixins, Quality Food's own queue | Both |
+| `Meals` | Which foods can be asked for by contracts | Bountiful's data | Both |
+| `Hides` | Hides from carcasses | Loot of Livestock Overhaul | Both |
+| `Shipping` | The Shipping Bin's price list and coins | Mixins in Shipping Bin, Selling Bin's data | Both |
+| `Bounties` | Quality in contracts, one creature under two names | Mixins in Bountiful | Both |
+| `Adventure` | Coins, kill credit, class bonus of armour | Death event, attribute event | Adventure |
+| `Places` | Obelisks, other blocks, furnishings while a building is placed | Mixins in the game's structure loader | Adventure |
+| `Cleared` | Credit when an obelisk wakes, sleep while a boss lives | Mixin in Legendary Additions | Adventure |
+| `Shrines`, `ShrineButtons` | Remembers shrines you have visited, choice on the death screen | Shrine block, Forge screen events, network messages | Adventure |
+
+## Settings
+
+`config/litw_integration.properties` holds the switches and strengths for wind chill, among them `wind_chill=false` to turn the wind off. Two further files, `config/litw/adventure.json` and `config/litw/structures.json`, are generated from the lists of the project and hold the coins of each monster, the bonus of each piece of armour, and what each building piece gets.
+
+## Mixins
+
+A mixin changes a method inside another mod while the game loads. It is the last resort, and each of these has one narrow job.
+
+<RefTable name="mixins" show="name,does,target" sort="name" />
+
+## How it is built
+
+The mod is compiled against small stand-ins for the classes it uses, so that no Minecraft or mod code lies in the project. That has a price: a mistake in a stand-in would show only in the game. So three checks run after each build:
+
+1. **Every call** into Minecraft, Forge and other mods is looked up in the real files.
+2. **Every mixin** is looked up in the mod it changes: does the method exist, is the place inside it there?
+3. **The real mixin library** applies the changes to the real classes, and the result is compared.
+
+Then a harness runs the logic of the mod outside the game: bags, meals, contracts, soils, cold, coins, obelisks, shrines.
+
+These checks were born from a crash. Version 0.5.0 emptied a method in Crock Pot, and opening one closed the game. It was found in the test copy and never reached the pack.
+
+## Versions
+
+See the [changelog](/project/changelog/).

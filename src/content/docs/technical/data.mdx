@@ -1,0 +1,63 @@
+---
+title: Data and scripts
+description: What the pack's own data looks like, how it is made, and how it gets into the game.
+---
+import Flow from '../../../components/Flow.astro';
+
+## Lists written by hand
+
+A person decides, a program does the copying. The lists are short, the results are thousands of files.
+
+| List | Decides | Becomes |
+|---|---|---|
+| Food balance | A category and a corridor for each kind of food | Values of 3,284 foods |
+| Prices | Raw goods and margins | 3,455 prices |
+| Contracts | Tasks, worth, decrees | 4,360 tasks |
+| Monsters | Bronze and kind | 170 prices, contracts |
+| Finds | Themes and their contents | 230 changed chests |
+| Places | Kind, landscape, palette, objective | 1,311 building pieces |
+| Kits | Contents | 16 starting kits |
+
+## How a value is found
+
+For food, for example, a builder
+
+1. reads the item from the mod's own data, or from the running game where code sets it,
+2. finds all recipes and the cheapest way to it,
+3. compares it with its category and moves it only if it is far outside,
+4. checks that no recipe gives back more than went in,
+5. writes the data file, and a report of what moved and why.
+
+## Registries
+
+| Registry | Fields |
+|---|---|
+| Food | Category, hunger, saturation, thirst, warmth, five nutrition groups, stack, stations |
+| Gear | Kind, role, school, material, damage, speed, reach, armour, durability, skill, bonus, origin |
+| Prices | Bronze, origin of the price, what raises it |
+| Crops | Seasons, days, yield, soil |
+| Structures | Spacing, separation, distance to towns, level, objective |
+
+The public form of these is under *References*. Every table there offers its data as JSON.
+
+## Scripts in the game
+
+KubeJS is used where a value is fixed when the game starts, or where a hint for the player is needed.
+
+| Script | Does |
+|---|---|
+| `litw_food_balance` | Hunger and saturation |
+| `litw_food_stacks` | Stack sizes by kind of food |
+| `litw_heated_metals` | Hot ingots for metals that had none |
+| `litw_hide_tech` | Hides machine parts without use in the recipe viewer |
+| `litw_backpacks` | Hints for pack recipes |
+
+## Into the pack
+
+<Flow steps={[['Test copy', 'New files only here'], ['Test', 'In the running game'], ['Compare', 'SHA-256 of what passed'], ['Approve', 'Every difference by name'], ['Install', 'The very same files'], ['Verify', 'Read back and compare']]} />
+
+- **What was tested is what gets installed,** never a new build of it.
+- **A release list** names every file with its SHA-256. A checker compares the pack with it and says what is missing, changed or there twice.
+- **Going back:** the files a version replaces are kept in a folder of their own, with a note on what to copy where. A world setting comes back only in a new world.
+
+This began after an accident: three tags had been cut out of a data pack unseen, and packs could be put inside each other. Since then the packer lists every file that disappears.

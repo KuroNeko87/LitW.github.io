@@ -1,0 +1,77 @@
+---
+title: Testing
+description: What was tried in the game, what was only calculated, and what nobody has looked at.
+---
+## Four kinds of evidence
+
+| | What it is | How much to trust it |
+|---|---|---|
+| **Measured in the game** | A script inside the running game did it and read the result | Holds for the version tested |
+| **Checked outside the game** | Programs compared data and code with the installed mods | It will load. Whether it feels right is open |
+| **Simulated** | A model of the game's rules, run many times | As good as its comparison with the real thing |
+| **Calculated** | Arithmetic from known values | A plan, not a result |
+
+This site names the kind wherever it matters.
+
+## Results in the game
+
+| Date | Suite | Result | Covers |
+|---|---|---|---|
+| 24 Dec 2026 | Towns | 47 towns, none in water | Rules for sites, distances |
+| 24 Dec 2026 | Backpacks | Passed | 36 recipes by hand, shift-click and recipe book, nesting |
+| 24 Dec 2026 | Loot Addict | Passed | Tables, pots, nests after a fix |
+| 24 Dec 2026 | Survival | Passed | Wind chill, shelter, winter |
+| 26 Dec 2026 | Crops | **110 of 110** | Days, yields, soils, water, fertilisers, inheritance over ten harvests |
+| 26 Dec 2026 | Kitchens | **56 of 56** | 171 dishes placed, eaten, broken, piled; quality at the stations |
+| 26 Dec 2026 | Food | **42 of 42** | Values, 3,372 stack sizes, eating, healing |
+| 26 Dec 2026 | Outdoors | **27 of 27** | Clothes, wildlife, hides, prices, coins, contracts |
+| 26 Dec 2026 | Outdoors in Adventure Edition 0.6.0 | **27 of 27** | The same, with the new mods |
+| 26 Dec 2026 | Adventure 0.6.0 | **14 of 17** | Skills, bonuses, 132 monsters, coins, contracts |
+
+The three of Adventure Edition: a list named 29 weapons that are not in the game, some items were tested in the hand instead of on the head, and [hollows](/adventure/monsters/) vanish instead of dying. Lists and test were corrected. **The corrected version has not run yet.**
+
+Tests failed often on the way: 185 of 210, then 200 of 208, then 203 of 208, then all. Each found real faults. The [changelog](/project/changelog/) tells them.
+
+## Measured
+
+| | Value |
+|---|---|
+| First start, writes all settings | 251 seconds |
+| A later start | 128 seconds |
+| Healing at rest | 4 health in 20 seconds for 2 food points |
+| Healing with full vitamins | 9 health in 20 seconds |
+| 128 leather in the Shipping Bin | 19 silver, 20 bronze |
+| Building blocks Every Compat adds | 20,160, or 44% of all blocks *(23 December 2026)* |
+
+The start times are from one computer and one session, before the last mods were added. They are no promise for yours.
+
+## Simulated
+
+| | Runs | Compared with the game |
+|---|---|---|
+| Land, seas, landscapes | 5 seeds, 24.5 km square | 95.8% of 71,930 samples agree in five real worlds |
+| Starting points | 150 seeds | One of five test worlds started in the sea, as predicted |
+| Sites of towns | 10,434 real sites | 47 towns built, none in water |
+| Quality over generations | A model of the odds | Ten harvests in the game |
+
+## Outside the game
+
+Run for each version:
+
+- **Mod list:** every dependency there, no mod twice.
+- **Names:** every item, block, creature and tag in our data exists.
+- **Recipes:** no recipe gives back more than it takes, no two fight over the same shape.
+- **Chests:** every entry can be drawn, nothing original is lost.
+- **Money:** no way through recipes and traders ends with more than it began.
+- **Our mod:** every call and every mixin exists in the real files. For 0.7.0: 114 places, none missing.
+- **Test scripts:** run against a pretend game first, so that a slip in the test does not cost a session.
+
+## Still to do
+
+| | |
+|---|---|
+| Adventure 0.7.0 | Obelisks, finds, buildings, new gear, distances, shrines, kits |
+| Rewilded | All suites once more before a release |
+| Speed | Memory and frames with and without the many patterned blocks |
+| Small things | Vinery's press, the electric stove, tooltips |
+| Not planned | Dedicated servers, groups of players |
