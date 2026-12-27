@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-27",
+ "command": "npm run generate",
+ "areas": [
+  {
+   "name": "Installed mods, both editions",
+   "total": 366,
+   "documented": 366,
+   "missing": [],
+   "kind": "by hand and generated"
+  },
+  {
+   "name": "Mods only in Rewilded",
+   "total": 2,
+   "documented": 2,
+   "missing": [],
+   "kind": "by hand and generated"
+  },
+  {
+   "name": "Mods only in Adventure Edition",
+   "total": 117,
+   "documented": 117,
+   "missing": [],
+   "kind": "by hand and generated"
+  },
+  {
+   "name": "Mods whose data the pack changes, named in the catalogue",
+   "total": 96,
+   "documented": 96,
+   "missing": [],
+   "kind": "by hand"
+  },
+  {
+   "name": "Integrations with every field filled",
+   "total": 83,
+   "documented": 83,
+   "missing": [],
+   "kind": "by hand"
+  },
+  {
+   "name": "Own data packs, scripts and world settings",
+   "total": 18,
+   "documented": 18,
+   "missing": [],
+   "kind": "by hand"
+  },
+  {
+   "name": "Changed settings explained",
+   "total": 42,
+   "documented": 42,
+   "missing": [],
+   "kind": "by hand"
+  },
+  {
+   "name": "Recipes added, changed or removed",
+   "total": 1078,
+   "documented": 1078,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Chests with additional finds",
+   "total": 230,
+   "documented": 230,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Building pieces with varied blocks or furnishings",
+   "total": 1311,
+   "documented": 1311,
+   "missing": [],
+   "kind": "described as a group"
+  },
+  {
+   "name": "Weapons, shields and armour in the registry",
+   "total": 1636,
+   "documented": 1636,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Foods in the registry",
+   "total": 3284,
+   "documented": 3284,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Crops with a season",
+   "total": 360,
+   "documented": 351,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Crops with measured days and yield",
+   "total": 360,
+   "documented": 168,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Prices",
+   "total": 3455,
+   "documented": 3455,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Contract tasks",
+   "total": 4711,
+   "documented": 4711,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Kinds of dungeon with an obelisk",
+   "total": 14,
+   "documented": 14,
+   "missing": [],
+   "kind": "by hand and generated"
+  },
+  {
+   "name": "Modules of LitW Integration",
+   "total": 16,
+   "documented": 16,
+   "missing": [],
+   "kind": "by hand"
+  },
+  {
+   "name": "Mixins of LitW Integration",
+   "total": 56,
+   "documented": 56,
+   "missing": [],
+   "kind": "generated"
+  },
+  {
+   "name": "Known open problems",
+   "total": 12,
+   "documented": 12,
+   "missing": [],
+   "kind": "by hand"
+  }
+ ],
+ "gaps": [
+  "13 mods do not state an author in their file, 0 no licence. Their project page is linked instead.",
+  "192 of 360 crops have no measured days or yield, mostly trees, bushes and wild plants.",
+  "291 pieces of gear have no numbers. They came after the last session in the game that read them.",
+  "57 structures of the installed mods have no landscape or no placement in this pack and are left out.",
+  "The six mods added on 27 December 2026 have a page each, but no integration to tell of yet. The structure table shows their towers with the mods' own distances.",
+  "Special Drops' own effects, the spells of each class and every branch of the skill trees are not listed. The game shows them.",
+  "Screenshots of farms, kitchens, towns and dungeons are missing. Their places are marked on the start page.",
+  "Frame rates, memory and multiplayer were never measured, so there are no figures for them."
+ ]
+}

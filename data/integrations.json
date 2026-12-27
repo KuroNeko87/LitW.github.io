@@ -1,0 +1,2338 @@
+[
+ {
+  "id": "wind-chill",
+  "name": "Wind chill",
+  "area": "Survival and temperature",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "hoarfrost",
+   "livingwind",
+   "litw_integration"
+  ],
+  "before": "A heavy blizzard cost no more warmth than a few gentle flakes. The survival mod knew nothing about wind.",
+  "now": "Wind takes warmth away when it is cold, by at most 6 degrees. It uses the stronger of the blizzard's and the ambient wind, and walls, trees and closed rooms give shelter.",
+  "effect": "In a storm you look for shelter. In summer and indoors nothing changes.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "litw_integration: cold package",
+   "config/litw_integration.properties"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Thermometers do not show the wind. A wall standing alone in the wind was not measured in the game."
+ },
+ {
+  "id": "server-snow",
+  "name": "Winter snow on servers",
+  "area": "Survival and temperature",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "sereneseasons",
+   "litw_integration"
+  ],
+  "before": "On a dedicated server winter snow in temperate land counted as rain and soaked players.",
+  "now": "The survival mod asks the seasons what is really falling.",
+  "effect": "Snow is snow, alone or with friends.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "SurvivalSnowMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": "No dedicated server has been tested."
+ },
+ {
+  "id": "milder-winter",
+  "name": "Milder winters",
+  "area": "Survival and temperature",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "sereneseasons",
+   "hoarfrost"
+  ],
+  "before": "Midwinter was close to deadly even on a calm day, so weather could not matter.",
+  "now": "Winter, snow and wetness cost less warmth, and body temperature moves more slowly.",
+  "effect": "About four minutes to find shelter in a blizzard without winter clothes. With a full winter set there is no danger in temperate land.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "legendarysurvivaloverhaul-common.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "In snowy land, a heavy blizzard on a midwinter night is still stronger than the best clothes. Light a fire."
+ },
+ {
+  "id": "warm-stoves",
+  "name": "Stoves that warm the room",
+  "area": "Survival and temperature",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "bakery",
+   "brewery",
+   "candlelight",
+   "farm_and_charm",
+   "refurbished_furniture",
+   "mazusfurnaces",
+   "overgeared",
+   "kaleidoscope_cookery",
+   "handcrafted",
+   "growthcraft",
+   "hybrid_delights",
+   "ends_delight"
+  ],
+  "before": "Twelve of 29 appliances gave no warmth while burning.",
+  "now": "Every stove, oven, kiln, roaster and lit cooking pot warms its surroundings while it burns.",
+  "effect": "A kitchen is the warmest room in the house.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "temperature/blocks"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": "Fireplaces without a lit state give no warmth, because they could never go out."
+ },
+ {
+  "id": "clothing-warmth",
+  "name": "Clothes that count",
+  "area": "Clothing and leather",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "accents",
+   "wardrobe",
+   "medievalembroidery",
+   "kaleidoscope_cookery",
+   "vinery",
+   "candlelight",
+   "herbalbrews",
+   "tools_complement",
+   "alexsmobs"
+  ],
+  "before": "Most hats, scarves and work clothes were only decoration.",
+  "now": "91 garments protect against cold or heat, by the measure the pack's own winter clothes set.",
+  "effect": "Fur hats and scarves for winter, straw hats and light clothes for summer.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "temperature/items"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Costumes, masks and special suits stay without a value."
+ },
+ {
+  "id": "adventure-warmth",
+  "name": "Warm armour for adventurers",
+  "area": "Clothing and leather",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "wizards",
+   "paladins",
+   "rogues",
+   "archers",
+   "bards_rpg",
+   "berserker_rpg",
+   "samurai_rpg",
+   "stormcaller",
+   "elemental_wizards_rpg",
+   "more_rpg_classes",
+   "fantasy_armor",
+   "armor_series__norsemen",
+   "armory_rpgs",
+   "archers_expansion"
+  ],
+  "before": "Robes and class armour had no temperature at all.",
+  "now": "444 pieces warm or cool, and 48 keep powder snow from freezing the wearer.",
+  "effect": "No need to change clothes between a journey and a fight.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "temperature/items"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": "The pieces of the second lot of mods await the game test."
+ },
+ {
+  "id": "healing",
+  "name": "Kinder healing",
+  "area": "Survival and temperature",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "dynamicnutrition_monolith"
+  ],
+  "before": "Natural healing took 200 seconds and 30 food points for a full bar.",
+  "now": "A full bar takes 80 seconds and 10 food points. A varied diet shortens it to about 45 seconds.",
+  "effect": "Minor wounds are not worth worrying about. Broken limbs still need a bandage, herbs, a medkit or a good night's sleep.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "legendarysurvivaloverhaul-common.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "AppleSkin's preview follows Minecraft's own healing and does not show this."
+ },
+ {
+  "id": "thirst",
+  "name": "Drinks that quench thirst",
+  "area": "Food and drink",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "pamhc2foodcore",
+   "pamhc2foodextended",
+   "brewery",
+   "vinery",
+   "herbalbrews",
+   "farm_and_charm",
+   "kaleidoscope_tavern",
+   "growthcraft",
+   "youkaisfeasts",
+   "rustic",
+   "aquaculturedelight",
+   "oceansdelight",
+   "starcatcher_delight",
+   "pamhc2trees"
+  ],
+  "before": "Only 97 of 352 drinks and 12 of 160 soups helped against thirst.",
+  "now": "347 drinks and 157 soups do, and so does juicy fruit. One value for each kind of drink, on the survival mod's scale.",
+  "effect": "Whatever looks like a drink works like one.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "thirst/consumables"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Strong alcohol may make you thirsty."
+ },
+ {
+  "id": "food-temperature",
+  "name": "Warm soup, cold lemonade",
+  "area": "Food and drink",
+  "mods": [
+   "legendarysurvivaloverhaul",
+   "farmersdelight",
+   "pamhc2foodextended",
+   "herbalbrews",
+   "kaleidoscope_cookery",
+   "crockpot",
+   "brewery",
+   "aquaculturedelight",
+   "oceansdelight",
+   "starcatcher_delight",
+   "pamhc2trees"
+  ],
+  "before": "69 foods had a temperature.",
+  "now": "496 have: soup, stew and coffee warm you, juice and salad cool a little, ice cream cools most.",
+  "effect": "Choose a meal to suit the weather.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "temperature/consumables"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "nutrition",
+  "name": "Nutrition by hand where it was wrong",
+  "area": "Food and drink",
+  "mods": [
+   "dynamicnutrition_monolith",
+   "pamhc2crops",
+   "farmersdelight",
+   "kaleidoscope_cookery",
+   "youkaisfeasts",
+   "dragncrops",
+   "growthcraft"
+  ],
+  "before": "Nutrition is worked out by the mod itself. It took sushi for pure starch and lentils for something without protein.",
+  "now": "248 foods and drinks have corrected shares. Dishes made with them follow.",
+  "effect": "A balanced meal is what you would expect it to be.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "data/litw/nutrition"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "food-standard",
+  "name": "One standard for all kitchens",
+  "area": "Food and drink",
+  "mods": [
+   "pamhc2foodcore",
+   "pamhc2foodextended",
+   "kubejs",
+   "farmersdelight",
+   "kaleidoscope_cookery",
+   "bakery",
+   "candlelight",
+   "crockpot",
+   "youkaisfeasts",
+   "culinarycompat"
+  ],
+  "before": "HarvestCraft's dishes filled more than twice as much as others. 175 of the 200 strongest foods were its own.",
+  "now": "Every food belongs to a category with a range for hunger and saturation. Only foods far outside it moved: 1,532 of 3,284.",
+  "effect": "Every kitchen is worth using. More work in the kitchen still means a better meal.",
+  "how": [
+   "Script"
+  ],
+  "files": [
+   "kubejs/startup_scripts/litw_food_balance.js"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Dishes eaten from a placed plate follow their own code and were not rebalanced."
+ },
+ {
+  "id": "saturation-effect",
+  "name": "No bottomless cans",
+  "area": "Food and drink",
+  "mods": [
+   "dragncrops",
+   "youkaisfeasts",
+   "alexsmobsdelight",
+   "kubejs"
+  ],
+  "before": "23 foods had an effect that fills the whole hunger bar, among them a can of carrots.",
+  "now": "They keep their hunger and other effects and lose this one.",
+  "effect": "Cans are handy provisions, not a replacement for cooking.",
+  "how": [
+   "Script",
+   "Our mod"
+  ],
+  "files": [
+   "litw_food_balance.js",
+   "StoredEffectsMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "stack-sizes",
+  "name": "Sensible stacks of food",
+  "area": "Food and drink",
+  "mods": [
+   "kubejs",
+   "sophisticatedbackpacks",
+   "storagedrawers",
+   "litw_integration"
+  ],
+  "before": "A mod limited food stacks by hunger value, so good food took more space than bad food.",
+  "now": "That mod is gone. 64 for ingredients, fruit, snacks and preserves, 32 for drinks and dishes, 16 for cakes, pies and feasts.",
+  "effect": "A harvest fits into a chest, and a journey needs fewer trips to the pantry.",
+  "how": [
+   "Script",
+   "Our mod"
+  ],
+  "files": [
+   "litw_food_stacks.js"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Different qualities take separate slots."
+ },
+ {
+  "id": "shared-ingredients",
+  "name": "Shared ingredients",
+  "area": "Food and drink",
+  "mods": [
+   "pamhc2foodcore",
+   "farmersdelight",
+   "farm_and_charm",
+   "bakery",
+   "kaleidoscope_cookery",
+   "growthcraft",
+   "medievalembroidery",
+   "dragncrops",
+   "brewery",
+   "vinery",
+   "rustic",
+   "pantrywork"
+  ],
+  "before": "Each mod brought its own flour, dough, butter, cheese and salt, and many recipes accepted only one.",
+  "now": "Thirty-one families of ingredients are shared. About a thousand recipes accept more than before.",
+  "effect": "Any flour bakes bread. Grow the tomato you like.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/items"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": "Recipes that name one exact item are unchanged. Seven items stay out on purpose because they would make recipes ambiguous."
+ },
+ {
+  "id": "kaledelights-items",
+  "name": "Items that no longer vanish",
+  "area": "Food and drink",
+  "mods": [
+   "kaledelights_compat",
+   "sophisticatedbackpacks",
+   "aquaculture",
+   "refurbished_furniture",
+   "farmersdelight"
+  ],
+  "before": "A clean-up list turned useful items into nothing: feeding upgrades, a lunch bag, pizzas, sushi.",
+  "now": "Eleven of them are kept, and two fish rolls have their recipes back.",
+  "effect": "What you find in the recipe viewer can really be made.",
+  "how": [
+   "Settings",
+   "Data pack"
+  ],
+  "files": [
+   "KaledelightsCompat/unify.omniconf"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "quality-steps",
+  "name": "Gentler steps of quality",
+  "area": "Food quality",
+  "mods": [
+   "quality_food"
+  ],
+  "before": "Diamond quality gave 2.5 times the hunger and more than four times the saturation. One dish made all others pointless.",
+  "now": "Hunger rises by 1.2, 1.3 and 1.4. Effects last longer as before.",
+  "effect": "Better ingredients make a better meal, and an elaborate dish still beats a simple one.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "defaultconfigs/quality_food-server.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "quality-kitchens",
+  "name": "Quality through every kitchen",
+  "area": "Food quality",
+  "mods": [
+   "quality_food",
+   "farm_and_charm",
+   "candlelight",
+   "bakery",
+   "crockpot",
+   "brewery",
+   "youkaisfeasts",
+   "refurbished_furniture",
+   "growthcraft",
+   "vinery",
+   "dragncrops",
+   "kaleidoscope_cookery",
+   "litw_integration"
+  ],
+  "before": "Quality survived in a few stations and disappeared in most. A diamond tomato became an ordinary stew.",
+  "now": "Pots, stoves, bowls, mincers, ovens, grills and boards pass it on by Quality Food's own rule.",
+  "effect": "A good harvest is worth carrying into any kitchen.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "quality package",
+   "Quality*Mixin classes"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Wine, tea and tavern drinks keep grades of their own. Vinery's press and the electric stove were not reached by the test."
+ },
+ {
+  "id": "quality-dishes",
+  "name": "Quality on the table",
+  "area": "Food quality",
+  "mods": [
+   "quality_food",
+   "farmersdelight",
+   "bakery",
+   "candlelight",
+   "farm_and_charm",
+   "supplementaries",
+   "carryon",
+   "kaleidoscope_cookery",
+   "litw_integration",
+   "natures_delight"
+  ],
+  "before": "Dishes set down as blocks forgot their quality.",
+  "now": "210 dishes remember it when they are placed, served, eaten and picked up again. An untouched cake or pie comes back whole.",
+  "effect": "Lay the table with your best.",
+  "how": [
+   "Our mod",
+   "Data pack"
+  ],
+  "files": [
+   "Dishes.java"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Different qualities do not go on one pile. Dishes of several blocks cannot be carried in the hands."
+ },
+ {
+  "id": "iron-seeds",
+  "name": "A way up from iron seeds",
+  "area": "Food quality",
+  "mods": [
+   "quality_food",
+   "litw_integration"
+  ],
+  "before": "A field sown only with iron seeds could never get better.",
+  "now": "Iron seeds can give gold, by the same step the mod uses from gold to diamond.",
+  "effect": "Every farm can reach top quality by choosing its best seeds.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "SeedQualityMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "daily-growth",
+  "name": "Crops that stood still",
+  "area": "Farming",
+  "mods": [
+   "dew_drop_farmland_growth",
+   "medievalembroidery",
+   "dragncrops",
+   "farm_and_charm",
+   "brewery",
+   "kaleidoscope_cookery",
+   "regions_unexplored",
+   "natures_spirit",
+   "litw_integration"
+  ],
+  "before": "Fourteen crops, rice, wild cane and cactus never grew, and nothing grew on peat, silt or other mods' farmland.",
+  "now": "All of them grow: at most one stage a day, only in season or under glass, only on moist soil.",
+  "effect": "Plant wherever the land looks fertile.",
+  "how": [
+   "Our mod",
+   "Data pack"
+  ],
+  "files": [
+   "DailyGrowth",
+   "tags/blocks"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "What already grew today is not remembered over a restart."
+ },
+ {
+  "id": "crop-seasons",
+  "name": "A season for every crop",
+  "area": "Farming",
+  "mods": [
+   "sereneseasons",
+   "pamhc2crops",
+   "rustic",
+   "growthcraft",
+   "seasonal_lets_do"
+  ],
+  "before": "None of HarvestCraft's 94 crops knew a season.",
+  "now": "111 more crops have one. The same crop has the same season in every mod.",
+  "effect": "Plan the garden year. Hardy cabbages, leeks and parsnips feed you in winter.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/blocks/sereneseasons"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Magical and Nether plants have none."
+ },
+ {
+  "id": "rich-soil",
+  "name": "Rich soil worth having",
+  "area": "Farming",
+  "mods": [
+   "farmersdelight",
+   "dew_drop_farmland_growth",
+   "quality_food",
+   "litw_integration"
+  ],
+  "before": "Rich soil ripened wheat in one day, even in winter, but could not be watered by hand.",
+  "now": "It allows up to two stages a day in season, gives a quarter more quality, and cans, buckets and sprinklers reach it.",
+  "effect": "A lasting investment that shortens a week to four days.",
+  "how": [
+   "Our mod",
+   "Data pack"
+  ],
+  "files": [
+   "RichSoilMixin",
+   "Soils.java"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "fertilisers",
+  "name": "Fertilisers that do something",
+  "area": "Farming",
+  "mods": [
+   "dew_drop_farmland_growth",
+   "quality_food",
+   "litw_integration"
+  ],
+  "before": "The quality fertilisers had no effect without a setting, and bountiful fertiliser was empty and had no recipe.",
+  "now": "Quality fertilisers raise the chance of quality by 1.15, 1.5 and 2. Bountiful soil doubles one ripe harvest in four.",
+  "effect": "Improve each plot once for what you want from it.",
+  "how": [
+   "Settings",
+   "Data pack",
+   "Our mod"
+  ],
+  "files": [
+   "quality_food-server.toml",
+   "fertiliser recipes"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "One improvement for each plot. Fertiliser goes on ordinary farmland, not on rich soil."
+ },
+ {
+  "id": "dry-farmland",
+  "name": "Fields that wait for you",
+  "area": "Farming",
+  "mods": [
+   "dew_drop_farmland_growth",
+   "farm_and_charm",
+   "aquaculture",
+   "regions_unexplored",
+   "natures_spirit",
+   "litw_integration"
+  ],
+  "before": "One missed morning turned dry farmland into dirt and threw the crop out.",
+  "now": "Dry soil stops growing and waits. Soil, fertiliser and plant stay.",
+  "effect": "Leave for a long journey and come back to your field.",
+  "how": [
+   "Settings",
+   "Our mod"
+  ],
+  "files": [
+   "dew_drop_farmland_growth-server.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "watering",
+  "name": "Cans and sprinklers everywhere",
+  "area": "Farming",
+  "mods": [
+   "dew_drop_watering_cans",
+   "dew_drop_farmland_growth",
+   "farmersdelight",
+   "farm_and_charm",
+   "regions_unexplored",
+   "natures_spirit",
+   "litw_integration"
+  ],
+  "before": "Watering cans worked only on their own mod's soil.",
+  "now": "They also water rich soil, peat, silt, cultivated and fertilised farmland.",
+  "effect": "One can for the whole farm.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "WateringCanMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "rustic-plants",
+  "name": "Olives, ironwood and herbs in new lands",
+  "area": "World",
+  "mods": [
+   "rustic",
+   "dynamictrees",
+   "regions_unexplored",
+   "natures_spirit",
+   "dtru",
+   "dtnatures_spirit"
+  ],
+  "before": "Rustic's trees and herbs grew only in Minecraft's own biomes. Tree add-ons replaced its list.",
+  "now": "They also grow in fitting landscapes of the two biome mods, as rarely as before.",
+  "effect": "Keep your eyes open in every wood.",
+  "how": [
+   "Tree configuration",
+   "Data pack"
+  ],
+  "files": [
+   "trees/litw/world_gen/default.json"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "flour-mill",
+  "name": "Create mills the pack's grain",
+  "area": "Farming",
+  "mods": [
+   "create",
+   "crockpot",
+   "farm_and_charm",
+   "pamhc2crops",
+   "kaleidoscope_cookery"
+  ],
+  "before": "The millstone knew only wheat.",
+  "now": "It grinds the grain, corn and grist of all food mods, and its flour works in every kitchen.",
+  "effect": "A working mill for your village. Create itself is unchanged.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes: create:milling"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "hides",
+  "name": "Every hide through the workshop",
+  "area": "Clothing and leather",
+  "mods": [
+   "mazusleatherworks",
+   "dragnlivestock",
+   "dragnloextras",
+   "dragnpets",
+   "naturalist",
+   "alexsmobs",
+   "wardrobe",
+   "youkaisfeasts",
+   "litw_integration"
+  ],
+  "before": "Livestock Overhaul's animals gave ready leather or nothing, so the leather workshop stood empty.",
+  "now": "Carcasses give one raw hide with the last cut. Pigs, goats, sheep, llamas, wolves, foxes and ocelots leave theirs too.",
+  "effect": "From the pasture to the drying frame to a coat.",
+  "how": [
+   "Our mod",
+   "Data pack"
+  ],
+  "files": [
+   "Hides.java",
+   "loot_tables/entities"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Shortcuts of other mods, such as smelting a hide, still work."
+ },
+ {
+  "id": "foreign-hides",
+  "name": "Hides of other mods",
+  "area": "Clothing and leather",
+  "mods": [
+   "mazusleatherworks",
+   "naturalist",
+   "alexsmobs",
+   "wardrobe"
+  ],
+  "before": "Furs and hides of other mods had no use in the workshop.",
+  "now": "Eleven kinds can be turned into raw hides, and goat hide into the fur that Wardrobe's winter clothes need.",
+  "effect": "Nothing you bring home from the hunt is wasted.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes/hides"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "armour-conflict",
+  "name": "One way to make armour",
+  "area": "Metalwork",
+  "mods": [
+   "overgeared",
+   "mazusleatherworks"
+  ],
+  "before": "Two mods replaced the same twelve armour recipes, and load order decided which won.",
+  "now": "Armour is made on the anvil. The linings of the leather mod are off, because they expect armour from the table.",
+  "effect": "Predictable recipes.",
+  "how": [
+   "Settings",
+   "Data pack"
+  ],
+  "files": [
+   "mazusleatherworks-common.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "forging",
+  "name": "Metal is forged",
+  "area": "Metalwork",
+  "mods": [
+   "overgeared",
+   "tools_complement",
+   "weaponmod",
+   "thermal_foundation",
+   "kubejs"
+  ],
+  "before": "Weapons and tools of other mods could be made at the crafting table, around the anvil.",
+  "now": "138 recipes moved to the anvil with the same metal and shape. Four further metals can be heated.",
+  "effect": "Smithing is a craft with a result you can be proud of.",
+  "how": [
+   "Data pack",
+   "Script"
+  ],
+  "files": [
+   "recipes/forging",
+   "litw_heated_metals.js"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Kitchen knives, guns, bows and anything without metal are made as before."
+ },
+ {
+  "id": "forging-adventure",
+  "name": "Forging for adventurers",
+  "area": "Metalwork",
+  "mods": [
+   "overgeared",
+   "spartanweaponry",
+   "spartanshields",
+   "overgearedspartan",
+   "paladins",
+   "rogues",
+   "archers",
+   "wizards",
+   "berserker_rpg",
+   "samurai_rpg",
+   "weaponmod",
+   "create"
+  ],
+  "before": "New mods brought hundreds of metal weapons with table recipes.",
+  "now": "258 more recipes are forged, 21 bows and crossbows need hammered plates, 13 diamond pieces are upgrades at the smithing table.",
+  "effect": "One craft for all metal, whoever made the design.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes/forging"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": "Staffs, wands, instruments, jewellery, cloth, fur, wood and stone keep their own methods. Neptunium stays at the crafting table."
+ },
+ {
+  "id": "alloys",
+  "name": "Alloys without machines",
+  "area": "Metalwork",
+  "mods": [
+   "thermal_foundation",
+   "tools_complement",
+   "mazusfurnaces",
+   "overgeared"
+  ],
+  "before": "Alloys needed a fire charge from the Nether or machines.",
+  "now": "Bronze, electrum, constantan and invar are made in Mazu's bloomery and hotter furnaces. Machine parts and their ores are switched off.",
+  "effect": "Ten metals, no technology.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes/bloomery",
+   "recipes/iron_furnace"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "furnace-ingredient",
+  "name": "Recipes that need a furnace",
+  "area": "Metalwork",
+  "mods": [
+   "mazusfurnaces",
+   "overgeared",
+   "chipped",
+   "brick_and_mortar",
+   "sophisticatedbackpacks",
+   "refurbished_furniture"
+  ],
+  "before": "Mazu's Furnaces takes the plain furnace away, and ten recipes could no longer be made.",
+  "now": "The furnace can be crafted as an ingredient. For smelting, build a kiln.",
+  "effect": "Nothing hangs on a missing block.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "mazusfurnaces-common.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "broken-gear",
+  "name": "Broken gear can be mended",
+  "area": "Metalwork",
+  "mods": [
+   "weaponleveling",
+   "overgeared",
+   "tools_complement",
+   "weaponmod",
+   "medievalembroidery"
+  ],
+  "before": "Two mods disagreed about what happens at zero durability.",
+  "now": "Weapon Leveling keeps the broken piece. Its lists now cover the weapons, tools and armour of the other mods.",
+  "effect": "A favourite sword stays with you.",
+  "how": [
+   "Settings",
+   "Data pack"
+  ],
+  "files": [
+   "overgeared-common.toml",
+   "tags/items/weaponleveling"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "backpack-recipes",
+  "name": "Backpacks that take some craft",
+  "area": "Storage and travel",
+  "mods": [
+   "sophisticatedbackpacks",
+   "wardrobe",
+   "farmersdelight",
+   "overgeared",
+   "camping",
+   "mazusleatherworks",
+   "litw_integration"
+  ],
+  "before": "The largest backpack was also the cheapest, so the others had no place.",
+  "now": "The first Sophisticated pack needs hardened leather, canvas and an iron plate, or any empty full-size pack of another mod. Later sizes need plates.",
+  "effect": "Four families of packs, each with a reason. All sizes stayed.",
+  "how": [
+   "Data pack",
+   "Our mod"
+  ],
+  "files": [
+   "data batch 9",
+   "EmptyPackIngredient"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "A pack must be empty to be used as an ingredient."
+ },
+ {
+  "id": "nesting",
+  "name": "No pack inside a pack",
+  "area": "Storage and travel",
+  "mods": [
+   "sophisticatedbackpacks",
+   "camping",
+   "wardrobe",
+   "mazusleatherworks",
+   "storagedrawers",
+   "supplementaries",
+   "litw_integration"
+  ],
+  "before": "Packs could be put into each other without end.",
+  "now": "No storage pack goes into another. What was already nested can be taken out.",
+  "effect": "Storage keeps its meaning.",
+  "how": [
+   "Data pack",
+   "Settings",
+   "Our mod"
+  ],
+  "files": [
+   "tags/items/storage_packs"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "The Inception upgrade of Sophisticated Backpacks works as its author intended."
+ },
+ {
+  "id": "bag-copy",
+  "name": "A bag that copied its contents",
+  "area": "Storage and travel",
+  "mods": [
+   "mazusleatherworks",
+   "litw_integration"
+  ],
+  "before": "Swapping an open leather bag with the number keys could copy or erase what was in it.",
+  "now": "The open bag stays in its place.",
+  "effect": "Your belongings are safe.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "LeatherworksBackpackMenuMixin and three more"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "one-pack-key",
+  "name": "One key for every pack",
+  "area": "Storage and travel",
+  "mods": [
+   "camping",
+   "sophisticatedbackpacks",
+   "wardrobe",
+   "mazusleatherworks",
+   "curios",
+   "litw_integration"
+  ],
+  "before": "Each mod had its own key, and a worn Wardrobe pack could not be opened at all.",
+  "now": "B opens whichever pack you have.",
+  "effect": "Nothing to remember.",
+  "how": [
+   "Our mod",
+   "Settings"
+  ],
+  "files": [
+   "PackKeyMixin",
+   "WardrobePackMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "two-atlases",
+  "name": "Two atlases, one minimap",
+  "area": "Storage and travel",
+  "mods": [
+   "ryus_atlas",
+   "map_atlases",
+   "supplementaries"
+  ],
+  "before": "Two atlases drew two minimaps and shared a key.",
+  "now": "Ryu's Atlas is for travelling. Map Atlases is for lecterns, wall maps and sharing; its minimap and keys are off.",
+  "effect": "Pick the map that suits the moment.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "map_atlases-client.toml",
+   "options.txt"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "keys",
+  "name": "Keys that do not fight",
+  "area": "Storage and travel",
+  "mods": [
+   "fieldguide",
+   "ryus_atlas",
+   "mazusleatherworks",
+   "map_atlases",
+   "dungeonconfig",
+   "elixirum",
+   "oculus"
+  ],
+  "before": "Several mods shared B, G, K, M and R.",
+  "now": "Every key has one job. The list is on the keys page.",
+  "effect": "Press and get what you expect.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "options.txt"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "keys-adventure",
+  "name": "Keys for adventurers",
+  "area": "Storage and travel",
+  "mods": [
+   "combatroll",
+   "puffish_skills",
+   "spartanweaponry",
+   "adventureloot",
+   "weaponmaster_ydm",
+   "slimpatch",
+   "faunify",
+   "oculus",
+   "elixirum"
+  ],
+  "before": "The new mods added a second round of clashes.",
+  "now": "Roll X, skill tree semicolon, Spartan quiver apostrophe, dungeon pouch full stop, sheathed weapons right bracket. R belongs to villagers.",
+  "effect": "Fight and talk with different keys.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "options.txt"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "world-mix",
+  "name": "More plains, smaller seas",
+  "area": "World",
+  "mods": [
+   "mr_lithosphere",
+   "terrablender",
+   "regions_unexplored",
+   "natures_spirit"
+  ],
+  "before": "Some seeds were almost all sea. Plains covered only 6.7% of the land.",
+  "now": "Narrower seas and different shares of the biome mods. Average land rose from 47% to about 70% in the model, plains to 10.2%.",
+  "effect": "Room for a homestead near the start, with as many kinds of landscape as before.",
+  "how": [
+   "Settings",
+   "Data pack"
+  ],
+  "files": [
+   "terrablender.toml",
+   "natures_spirit-common.toml",
+   "ru-common.toml",
+   "smaller_seas"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Seeds still differ a lot. Applies to new worlds."
+ },
+ {
+  "id": "start-on-land",
+  "name": "Worlds that begin on land",
+  "area": "World",
+  "mods": [
+   "mr_lithosphere",
+   "litw_integration"
+  ],
+  "before": "One seed in four started in the sea.",
+  "now": "When a world is created, the start moves to the nearest walkable land.",
+  "effect": "No swimming on the first morning.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "StartOnLand"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "dry-towns",
+  "name": "Towns out of the river",
+  "area": "World",
+  "mods": [
+   "t_and_t",
+   "mr_dungeons_andtaverns",
+   "natures_spirit",
+   "lithostitched",
+   "yungsapi",
+   "vanillabackport",
+   "verdantvibes"
+  ],
+  "before": "4 of 14 towns stood in a river, and other buildings stood inside towns.",
+  "now": "Each site is checked for water and slopes, by kind of town. 26 kinds of building keep 5 to 11 chunks away.",
+  "effect": "Riverside towns, not river towns.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "litw_towns.zip"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Existing land does not change."
+ },
+ {
+  "id": "wildlife",
+  "name": "Animals for empty landscapes",
+  "area": "World",
+  "mods": [
+   "naturalist",
+   "alexsmobs",
+   "dragnlivestock",
+   "dragnpets",
+   "dragnreptiles",
+   "natures_spirit",
+   "regions_unexplored"
+  ],
+  "before": "34 biomes of the two landscape mods had hardly any animals.",
+  "now": "28 of them now have 13 to 16 kinds that suit the land. The number of animals stays about the same.",
+  "effect": "Moose in the cold woods, hummingbirds over the lavender.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "biome_modifier/wildlife"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Burnt woodland and five caves are quiet on purpose."
+ },
+ {
+  "id": "double-animals",
+  "name": "Animals that existed twice",
+  "area": "World",
+  "mods": [
+   "alexsmobs",
+   "naturalist",
+   "alexsmobsnaturalistcompat"
+  ],
+  "before": "Elephants, rhinos, rattlesnakes, catfish and brown bears came from two mods at once.",
+  "now": "Each lives once. Alligators keep to swamps and crocodiles to rivers and mangroves.",
+  "effect": "A world with its own logic.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/worldgen/biome"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Other shared species, such as tigers and sharks, still exist in two mods."
+ },
+ {
+  "id": "snowy-redwoods",
+  "name": "A forgotten forest",
+  "area": "World",
+  "mods": [
+   "natures_spirit"
+  ],
+  "before": "The snowy redwood forest was missing from every list, so nothing lived there.",
+  "now": "It is an overworld forest like its neighbours.",
+  "effect": "Snow, giants and tracks.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/worldgen/biome/is_overworld.json"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "calm-wolves",
+  "name": "Wolves that mind their business",
+  "area": "World",
+  "mods": [
+   "dragnpets"
+  ],
+  "before": "Wild packs attacked on sight.",
+  "now": "They leave you alone unless you start it.",
+  "effect": "Walk through the forest.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "livestock-overhaul-pets-common.toml"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "loot-addict",
+  "name": "Pots, urns and nests repaired",
+  "area": "World",
+  "mods": [
+   "lootaddict",
+   "litw_integration",
+   "dynamictrees"
+  ],
+  "before": "The released 1.20.1 file has no pack description and 50 data files for a later game version. None of its content loaded.",
+  "now": "A repaired copy with the same code and art. Parrot nests also grow on living trees.",
+  "effect": "Things to discover off the path.",
+  "how": [
+   "Repaired data",
+   "Our mod",
+   "Data pack"
+  ],
+  "files": [
+   "ParrotNestMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "The repaired copy is for the private pack. The author's file needs the fix."
+ },
+ {
+  "id": "ruins",
+  "name": "Ruins of the original pack",
+  "area": "World",
+  "mods": [
+   "minecraft",
+   "natures_spirit"
+  ],
+  "before": "The buildings that made the original memorable did not exist in modern versions.",
+  "now": "165 ruins and buildings, converted from their 2016 files, stand in landscapes like their old ones. They are places without monsters or treasure.",
+  "effect": "A quiet greeting from Life in the Woods.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "litw_ruins (private)"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Built by others for the original pack. Used privately and not distributed; publishing them would need the builders' permission."
+ },
+ {
+  "id": "metals-world",
+  "name": "Technology stays underground",
+  "area": "World",
+  "mods": [
+   "thermal_foundation"
+  ],
+  "before": "Oil sand, rubberwood and cinnabar generated for machines that are not in the pack.",
+  "now": "They no longer generate, and 87 recipes for machine parts are off.",
+  "effect": "No clutter without a purpose.",
+  "how": [
+   "Data pack",
+   "Script"
+  ],
+  "files": [
+   "litw_hide_tech.js"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "fish-seasons",
+  "name": "Fish have a favourite season",
+  "area": "Fishing",
+  "mods": [
+   "starcatcher",
+   "sereneseasons"
+  ],
+  "before": "The same fish bit all year.",
+  "now": "48 fish bite twice as often in their best season and about half as often in the opposite one.",
+  "effect": "A reason to go fishing again in autumn. No fish ever becomes impossible.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "starcatcher/fish"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "fish-cutting",
+  "name": "Every fish on the cutting board",
+  "area": "Fishing",
+  "mods": [
+   "farmersdelight",
+   "starcatcher",
+   "hybrid_aquatic",
+   "aquaculture",
+   "alexsmobs"
+  ],
+  "before": "46 fish could not be cut.",
+  "now": "They give meat by size, with bone meal.",
+  "effect": "Any catch becomes dinner.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes: farmersdelight:cutting"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "price-list",
+  "name": "One price list for both bins",
+  "area": "Economy",
+  "mods": [
+   "selling_bin",
+   "shippingbin",
+   "numismaticoverhaul",
+   "quality_food",
+   "vinery",
+   "brewery",
+   "starcatcher",
+   "litw_integration"
+  ],
+  "before": "Two selling mods with two price lists. One paid twice for overlapping trades and had endless money loops.",
+  "now": "About 3,450 goods have one price worked out from the effort of making them. The Shipping Bin pays a fifth more for the wait.",
+  "effect": "Sell what you like to make.",
+  "how": [
+   "Data pack",
+   "Our mod"
+  ],
+  "files": [
+   "selling_bin_value.json",
+   "Shipping.java"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "Prices are provisional until the pack has been played for a while. They do not fall when you sell a lot."
+ },
+ {
+  "id": "coins-only",
+  "name": "Coins are the only money",
+  "area": "Economy",
+  "mods": [
+   "numismaticoverhaul",
+   "bountiful",
+   "extrabounties",
+   "starcatcher",
+   "selling_bin",
+   "litw_integration"
+  ],
+  "before": "Emeralds, coins and item rewards existed side by side.",
+  "now": "Bins, bounties and traders use bronze, silver and gold.",
+  "effect": "One purse for everything.",
+  "how": [
+   "Data pack",
+   "Our mod"
+  ],
+  "files": [
+   "selling_bin_currencies.json",
+   "StarcatcherPricesMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "quality-prices",
+  "name": "Quality has a price",
+  "area": "Economy",
+  "mods": [
+   "selling_bin",
+   "quality_food",
+   "shippingbin"
+  ],
+  "before": "The Selling Bin's quality prices did nothing because of one spelling mistake.",
+  "now": "Iron, gold and diamond goods sell for 1.25, 1.5 and 2 times as much. Wine pays by age, beer by grade, fish by size.",
+  "effect": "Care on the farm pays at the market.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "selling_bin_value.json"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "bounties",
+  "name": "Contracts for every trade",
+  "area": "Economy",
+  "mods": [
+   "bountiful",
+   "extrabounties",
+   "quality_food",
+   "farmersdelight",
+   "starcatcher",
+   "mazusleatherworks",
+   "litw_integration"
+  ],
+  "before": "Boards asked for a few vanilla goods and paid in emeralds, gear or items.",
+  "now": "4,044 new tasks for food, quality, fish, hides, flowers and building material, on seven new decrees and the old ones. All pay in coins.",
+  "effect": "Your homestead is always wanted by someone.",
+  "how": [
+   "Data pack",
+   "Our mod"
+  ],
+  "files": [
+   "bounty_pools",
+   "BountyQualityMixin"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "With the best name at both a trader and a board, a few goods can be passed on at a small profit."
+ },
+ {
+  "id": "food-buyers",
+  "name": "Villagers' goods are no goldmine",
+  "area": "Economy",
+  "mods": [
+   "numismaticoverhaul",
+   "selling_bin",
+   "chefsdelight"
+  ],
+  "before": "Some goods could be bought cheaply from villagers and sold for more.",
+  "now": "Nothing a villager sells is worth more in a bin than his best discount.",
+  "effect": "Trade is a pleasure, not a loop.",
+  "how": [
+   "Price model"
+  ],
+  "files": [
+   "tests/test_economy.py"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": ""
+ },
+ {
+  "id": "monster-coins",
+  "name": "Monsters leave coins",
+  "area": "Monsters and contracts",
+  "mods": [
+   "numismaticoverhaul",
+   "litw_integration",
+   "alexsmobs",
+   "dungeonnowloading",
+   "ddenizens",
+   "dungeons2",
+   "savage_and_ravage",
+   "slimpatch",
+   "villagerpatrols"
+  ],
+  "before": "No mod paid for a won fight.",
+  "now": "170 monsters have a price, all other hostile ones are paid by strength. Peaceful animals, guards and friendly knights never pay.",
+  "effect": "Adventure feeds you as well as farming does.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "config/litw/adventure.json"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": "Hollows vanish instead of dying when struck with a plain weapon, and then pay nothing."
+ },
+ {
+  "id": "kill-credit",
+  "name": "Every way of winning counts",
+  "area": "Monsters and contracts",
+  "mods": [
+   "bountiful",
+   "spell_engine",
+   "kambrik",
+   "litw_integration"
+  ],
+  "before": "Bountiful missed monsters that died of fire, poison or a helper's blow.",
+  "now": "Blade, arrow, spell, fire, poison, pets and summoned helpers count, once each.",
+  "effect": "Play the class you like.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "BountyKindMixin",
+   "Adventure.java"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": "A helper counts only while its master is within 12 blocks."
+ },
+ {
+  "id": "hunting-contracts",
+  "name": "Hunting contracts",
+  "area": "Monsters and contracts",
+  "mods": [
+   "bountiful",
+   "ddenizens",
+   "dungeons2",
+   "dungeonnowloading",
+   "special_drops",
+   "lootr",
+   "runes",
+   "jewelry"
+  ],
+  "before": "Boards had a few vanilla monsters.",
+  "now": "316 tasks on seven decrees: hunting, undead, dungeons, Nether, great beasts, arcane supplies and curiosities.",
+  "effect": "A reason to go where you have not been.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "bounty_pools/litw"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": "No repeatable contract needs a rare Special Drop."
+ },
+ {
+  "id": "skills",
+  "name": "A skill for every weapon",
+  "area": "Weapons and magic",
+  "mods": [
+   "spell_engine",
+   "bettercombat",
+   "spartanweaponry",
+   "spartan_compat",
+   "weaponmod",
+   "medievalembroidery",
+   "fantasy_weapons",
+   "archeryexp",
+   "aquaculture",
+   "tools_complement"
+  ],
+  "before": "Only weapons of the RPG Series had skills.",
+  "now": "793 weapons have one that suits their kind. 11 with an ability of their own are left alone.",
+  "effect": "A farmer's forged spear fights like a spear.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "spell_assignments"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": "Kitchen and farm tools have none."
+ },
+ {
+  "id": "class-armour",
+  "name": "Armour with a leaning",
+  "area": "Weapons and magic",
+  "mods": [
+   "spell_power",
+   "ranged_weapon_api",
+   "medievalembroidery",
+   "fantasy_armor",
+   "armor_series__norsemen",
+   "alexsmobs",
+   "hybrid_aquatic",
+   "savage_and_ravage",
+   "litw_integration"
+  ],
+  "before": "Armour of other mods was worthless to a mage or an archer.",
+  "now": "271 pieces carry a small bonus: plate for melee, light armour for archery, themed sets for their school of magic.",
+  "effect": "Dress as you like without falling behind. No class is ever required.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "config/litw/adventure.json"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": "The bonus does not add to one the piece already has."
+ },
+ {
+  "id": "fighting-styles",
+  "name": "A fighting style for every weapon",
+  "area": "Weapons and magic",
+  "mods": [
+   "bettercombat",
+   "fantasy_weapons",
+   "villagerpatrols",
+   "spartan_compat",
+   "weaponmod",
+   "aquaculture"
+  ],
+  "before": "Weapons without a style swung like bare hands.",
+  "now": "288 weapons got the reach and swing of their kind.",
+  "effect": "Halberds sweep, daggers sting.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "weapon_attributes"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": ""
+ },
+ {
+  "id": "fantasy-numbers",
+  "name": "Fantasy Weapons evened out",
+  "area": "Weapons and magic",
+  "mods": [
+   "fantasy_weapons"
+  ],
+  "before": "The strengths of these weapons lay far apart for no visible reason.",
+  "now": "All 73 do about 16 damage a second and differ in style.",
+  "effect": "Choose the one that looks right.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "fantasy_weapons-server.toml"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "dungeon-levels",
+  "name": "Dungeons know how dangerous they are",
+  "area": "Dungeons",
+  "mods": [
+   "dungeon_difficulty",
+   "dungeoncrawl",
+   "dungeons_plus",
+   "dungeonnowloading",
+   "dungeons2",
+   "mr_dungeons_andtaverns",
+   "mr_epic_structuresdungeons",
+   "mr_grim_kingdomsloststructuresruins",
+   "t_and_t"
+  ],
+  "before": "Dungeon Difficulty knew only vanilla's buildings.",
+  "now": "The modded ones are sorted into five levels.",
+  "effect": "A ruin by the road is an outing, a citadel is an expedition.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/worldgen/structure"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": ""
+ },
+ {
+  "id": "dungeon-distance",
+  "name": "Dungeons keep away from towns",
+  "area": "Dungeons",
+  "mods": [
+   "yungsapi",
+   "dungeoncrawl",
+   "dungeons_plus",
+   "mr_epic_structuresdungeons",
+   "mr_grim_kingdomsloststructuresruins",
+   "legendaryshrines",
+   "mr_epic_structuresigloo",
+   "mr_epic_structureswitchhuts",
+   "mr_epic_structuresjungletemples"
+  ],
+  "before": "New buildings knew nothing about the towns.",
+  "now": "Nineteen kinds keep 6 to 10 chunks away.",
+  "effect": "Villages stay peaceful.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "worldgen/structure_set"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "dungeon-lands",
+  "name": "Castles in more landscapes",
+  "area": "Dungeons",
+  "mods": [
+   "mr_grim_kingdomsloststructuresruins",
+   "mr_epic_structuresdungeons",
+   "mr_epic_structuresigloo",
+   "mr_epic_structuresjungletemples",
+   "mr_epic_structureswitchhuts",
+   "regions_unexplored",
+   "natures_spirit"
+  ],
+  "before": "The new buildings stood mostly in Minecraft's own biomes.",
+  "now": "They also stand in fitting landscapes of the two biome mods.",
+  "effect": "A frozen keep in the boreal taiga.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags/worldgen/biome"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "obelisks",
+  "name": "The obelisk at the end",
+  "area": "Dungeons",
+  "mods": [
+   "legendary_additions",
+   "bountiful",
+   "dungeons2",
+   "dungeonnowloading",
+   "mr_epic_structuresdungeons",
+   "mr_epic_structuresjungletemples",
+   "mr_dungeons_andtaverns",
+   "mr_grim_kingdomsloststructuresruins",
+   "litw_integration"
+  ],
+  "before": "The obelisk could not be found anywhere, and Bountiful could not ask for a cleared dungeon.",
+  "now": "An obelisk stands in the last room of 14 kinds of dungeon. It sleeps while a monster is near, and in the labyrinth and the Temple of Duality while their masters live. Waking it gives its own reward and credits everyone within 24 blocks.",
+  "effect": "A clear end to an expedition.",
+  "how": [
+   "Our mod",
+   "Data pack"
+  ],
+  "files": [
+   "config/litw/structures.json",
+   "Places.java",
+   "Cleared.java"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": "Twelve places have no fitting floor for one, and dungeons built by code have none."
+ },
+ {
+  "id": "empty-chests",
+  "name": "Chests that were always empty",
+  "area": "Dungeons",
+  "mods": [
+   "t_and_t",
+   "mr_dungeons_andtaverns",
+   "lootintegrations"
+  ],
+  "before": "15 kinds of chest asked for a loot table that does not exist.",
+  "now": "They hold something fitting now.",
+  "effect": "No more disappointment after a climb.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "loot_tables"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "palette",
+  "name": "Buildings of many stones",
+  "area": "Dungeons",
+  "mods": [
+   "mr_dungeons_andtaverns",
+   "t_and_t",
+   "mr_epic_structuresdungeons",
+   "dungeons_plus",
+   "arts_and_crafts",
+   "twigs",
+   "chipped",
+   "stoneworks",
+   "litw_integration"
+  ],
+  "before": "Every ruin of a kind looked the same, in vanilla blocks.",
+  "now": "In newly built land, patches of stone, brick, planks and logs become other kinds of the same material. 164 building parts get furnishings along the walls.",
+  "effect": "The same tower twice never looks the same. Shape and layout stay exactly as built.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "config/litw/structures.json"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": "Land you have already visited does not change. Dungeons that work by their blocks are left alone."
+ },
+ {
+  "id": "villages-apart",
+  "name": "Villages with room to breathe",
+  "area": "World",
+  "mods": [
+   "mr_epic_structuresvillages",
+   "slimpatch",
+   "t_and_t",
+   "villagerpatrols"
+  ],
+  "before": "Larger villages on top of the others would have crowded the land.",
+  "now": "Villages keep about 44 chunks between them, at least 20.",
+  "effect": "A town is an event again.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "litw_towns_adventure.zip"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "two-names",
+  "name": "Creatures with two names",
+  "area": "Monsters and contracts",
+  "mods": [
+   "ddenizens",
+   "dungeons2",
+   "slimpatch",
+   "villagerpatrols",
+   "gmm",
+   "litw_integration"
+  ],
+  "before": "Two mods bring the same orcs and ghouls, and Villagers Reborn replaces pillagers by its own.",
+  "now": "Both versions pay the same and count for the same contract.",
+  "effect": "An orc is an orc.",
+  "how": [
+   "Our mod"
+  ],
+  "files": [
+   "adventure.json: same"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested, corrected since",
+  "limits": ""
+ },
+ {
+  "id": "night-orcs",
+  "name": "Orcs keep to the night",
+  "area": "Monsters and contracts",
+  "mods": [
+   "ddenizens",
+   "gmm"
+  ],
+  "before": "Orcs, their shamans and headless ones walked about in daylight.",
+  "now": "They appear only at night.",
+  "effect": "Days belong to the farm.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "gmm/mob_config"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "free-diamonds",
+  "name": "Free diamonds, stopped",
+  "area": "Monsters and contracts",
+  "mods": [
+   "entityblockdrops",
+   "entityfishingdrops",
+   "entitylootdrops"
+  ],
+  "before": "Three mods write working examples at their first start: diamonds from any block or monster, gold from cod.",
+  "now": "The examples are empty. Your own rules go into the same files.",
+  "effect": "Treasure is found, not leaked.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "config/Entity*Drops"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": "Rewilded has only Entity Loot Drops, and its example is still active there: 5% diamonds from overworld monsters."
+ },
+ {
+  "id": "shrines",
+  "name": "Choose where you wake",
+  "area": "Storage and travel",
+  "mods": [
+   "legendaryshrines",
+   "litw_integration"
+  ],
+  "before": "One shrine at a time, and the link broke after 1,000 blocks.",
+  "now": "Every shrine you visit is remembered. On the death screen you go through them with two arrows and pick one.",
+  "effect": "Death costs you a walk you can choose.",
+  "how": [
+   "Our mod",
+   "Settings"
+  ],
+  "files": [
+   "Shrines.java",
+   "legendaryshrines-server.toml"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": "Only shrines of the dimension you died in. No travel between shrines."
+ },
+ {
+  "id": "starting-kits",
+  "name": "Sixteen ways to begin",
+  "area": "Storage and travel",
+  "mods": [
+   "starterkit",
+   "fieldguide",
+   "mazusleatherworks",
+   "aquaculture",
+   "farmersdelight",
+   "wizards",
+   "bards_rpg"
+  ],
+  "before": "A bare start in a pack this large leaves you searching for the first step.",
+  "now": "Seven kits for living here and nine for adventuring. Gear only, no class to stay in, nothing forged.",
+  "effect": "Begin as an angler, a cook or an apprentice of fire.",
+  "how": [
+   "Settings"
+  ],
+  "files": [
+   "config/serilum/starterkit"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": ""
+ },
+ {
+  "id": "seasonal-menu",
+  "name": "A title screen with seasons",
+  "area": "Interface and performance",
+  "mods": [
+   "fancymenu",
+   "melody"
+  ],
+  "before": "The plain title screen.",
+  "now": "A log cabin drawn for this pack, in one of four seasonal scenes each time.",
+  "effect": "You are home before the world has loaded.",
+  "how": [
+   "Own artwork",
+   "Settings"
+  ],
+  "files": [
+   "config/fancymenu"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "lootr-contracts",
+  "name": "A chest for each player",
+  "area": "Dungeons",
+  "mods": [
+   "lootr",
+   "bountiful"
+  ],
+  "before": "Exploration contracts count untouched chests, so in a group only the first player could fulfil them.",
+  "now": "Lootr gives every player his own contents, and the contract counts for each of them.",
+  "effect": "Explore together.",
+  "how": [
+   "Works as it is"
+  ],
+  "files": [],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": "Read from the code. Several players were not tested."
+ },
+ {
+  "id": "broken-tags",
+  "name": "Lists that failed to load",
+  "area": "Interface and performance",
+  "mods": [
+   "livingwind",
+   "cozy_home",
+   "crockpot",
+   "medievalembroidery",
+   "alexsmobs"
+  ],
+  "before": "Eleven lists of items or animals failed completely because one entry did not exist.",
+  "now": "Ten are repaired.",
+  "effect": "Foxes walk on powder snow again, and wind moves the grass.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "tags"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Tested in the game",
+  "limits": ""
+ },
+ {
+  "id": "recipe-duplicates",
+  "name": "One shape, one result",
+  "area": "Interface and performance",
+  "mods": [
+   "tools_complement",
+   "vanillabackport",
+   "farmersdelight",
+   "twigs",
+   "livingwind",
+   "vinery",
+   "farm_and_charm"
+  ],
+  "before": "Copper tools, iron knives and other things could be made twice from the same shape.",
+  "now": "16 clashes with the metal mods are settled.",
+  "effect": "The grid gives what the recipe viewer shows.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "recipes"
+  ],
+  "editions": [
+   "Rewilded",
+   "Adventure"
+  ],
+  "status": "Checked outside the game",
+  "limits": "168 pairs between other mods remain, nearly all of them decorative blocks."
+ },
+ {
+  "id": "finds",
+  "name": "Finds that belong there",
+  "area": "Dungeons",
+  "mods": [
+   "lootintegrations",
+   "overgeared",
+   "runes",
+   "jewelry",
+   "legendarysurvivaloverhaul",
+   "farmersdelight",
+   "mazusleatherworks",
+   "numismaticoverhaul",
+   "relics_rpgs",
+   "arsenal"
+  ],
+  "before": "Chests held what their own mod knew and nothing of the rest of the pack.",
+  "now": "230 kinds of chest may hold up to two further things by theme: metal and hammer heads in a smithy, runes and books with a wizard, warm clothes in the ice.",
+  "effect": "Each place tells you what it was. Nothing was taken out of any chest.",
+  "how": [
+   "Data pack"
+  ],
+  "files": [
+   "loot_tables/finds",
+   "lootintegrations/loot"
+  ],
+  "editions": [
+   "Adventure"
+  ],
+  "status": "Awaiting the game test",
+  "limits": "Chests of bosses keep their own things."
+ }
+]

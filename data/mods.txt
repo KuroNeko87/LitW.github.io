@@ -1,0 +1,367 @@
+# id | project (m = Modrinth, c = CurseForge) | category | further categories | what it does in this pack
+accents | m accents | Clothing | Decoration | Scarves, hoods, hats and belts sewn at their own station and worn in Curios slots. Seventeen scarves and several hoods keep you warm here.
+additional_lights | c additional-lights | Decoration | Building | Torches, lamps and fire bowls in many materials, for lighting that matches the walls behind it.
+additional_rpg_jewelry | c additional-rpg-jewelry | RPG systems | Magic | More rings and necklaces for the RPG Series, with new gems.
+adventureloot | c adventure-loot | Interface | Exploration | A pouch that gathers what you find in a dungeon so you can sort it afterwards instead of in the middle of a fight. Opened with the full stop key.
+afterwear | c afterwear | Craftsmanship | Weapons | Gear wears down gradually and can be mended in more ways.
+alexsmobs | m alexs-mobs | Wildlife | Monsters | Nearly ninety animals and creatures, from crows and moose to deep sea and Nether oddities. The largest single source of wildlife here.
+alexsmobsdelight | c alexs-mobs-delight | Cooking | Wildlife | Meals made from the meat and finds of Alex's Mobs.
+alexsmobsnaturalistcompat | m alexs-mobs-naturalist-compat | Wildlife | | Meant to remove animals that two mods share. Its lists are written for a mod that is not installed, so our own data pack does that job.
+allurement | c allurement | Combat | Quality of life | New enchantments, and small conveniences such as enchanted horse armour.
+almanac | m almanac | Libraries and dependencies | | Shared code for Let Me Despawn and Dungeon Config.
+amendments | m amendments | Decoration | Quality of life | Lets ordinary blocks do more: lanterns hang on walls, cauldrons mix, skulls carry candles.
+ancient_remnants | m ancient-remnants | Structures | Exploration | Weathered monoliths and monuments, each tied to certain biomes.
+appleskin | c appleskin | Interface | Nutrition | Shows what a food restores before you eat it. Its healing preview follows Minecraft's rule, not the pack's.
+aquaculture | m aquaculture | Fishing | Wildlife | Dozens of fish by biome, fishing rods with hooks and bait, and neptunium gear for patient anglers.
+aquaculturedelight | m aquaculture-delight | Cooking | Fishing | Cuts and cooks Aquaculture's fish the Farmer's Delight way.
+arcanelanterns | c arcane-lanterns | Decoration | Quality of life | Lanterns with a small helpful effect on their surroundings.
+archers | c archers | RPG systems | Combat | The archer: bows, crossbows, light armour and marksman skills.
+archers_expansion | c archers-expansion | RPG systems | Combat | Three further paths for archers, with their own gear and skills.
+archeryexp | m archery-expansion | Weapons | Combat | More tiers of bows, new arrows and ten bow enchantments.
+architectury | m architectury-api | Libraries and dependencies | | Lets mods share one code base between loaders.
+archivist | m archivist-api | Libraries and dependencies | | Data loading for Obscuria's mods.
+armor_model_api | c armor-model-api | Libraries and dependencies | | Three-dimensional armour models for the RPG Series.
+armor_series__norsemen | c armor-series-norsemen | Armour | | Nordic armour sets. Warm, levelled and given a small class bonus like other armour.
+armory_rpgs | c armory-rpg-series | Armour | RPG systems | Further armour sets for the RPG Series classes.
+arsenal | c arsenal-rpg-series | Weapons | RPG systems | Rare weapons with passive abilities of their own, found in dungeons.
+arts_and_crafts | c artsandcrafts | Decoration | Building | Dyed plaster, chalk, soapstone, terracotta pots and the cork tree.
+athena | c athena | Libraries and dependencies | | Connected textures for Chipped and its relatives.
+awcapi | c advanced-wall-climber-api | Libraries and dependencies | | Lets creatures climb walls and ceilings smoothly.
+backported_wolves | m backported-wolves | Wildlife | | The wolf breeds of later Minecraft versions, each in its own land.
+backported_wolves_regions_unexplored_compat | - | Wildlife | | Gives the wolf breeds homes in the biomes of Regions Unexplored. Rewilded only.
+baguettelib | m baguettelib | Libraries and dependencies | | Extra events for other mods.
+bakery | m lets-do-bakery-farmcharm-compat | Cooking | Building | Breads, cakes, cupcakes and a full bakery to make them in. Its cakes keep their quality in this pack.
+balm | m balm | Libraries and dependencies | | Shared code for Crafting Tweaks and Nether Portal Fix.
+bards_rpg | c bard-more-rpg-classes | RPG systems | Magic | The bard: lutes and other instruments whose music strengthens friends and troubles enemies.
+barteringstation | c bartering-station | Trading | | A block for bartering with piglins without standing beside them.
+beautify | c beautify-decorate | Decoration | Building | Blinds, hanging pots, rope, candelabra and a botanist who trades in them.
+berserker_rpg | c berserker-rpg-class | RPG systems | Combat | The berserker: heavy axes, furs and rage.
+bettas | c dragns-bettas-aquatics | Wildlife | Fishing | Fighting fish to breed for colour, aquarium pieces and a swamp of their own.
+bettercombat | c better-combat-by-daedelus | Combat | | Weapons swing in arcs, combine into sequences and may be held in both hands. Every weapon in the pack is matched to a style.
+bettertridents | c better-tridents | Weapons | Quality of life | Makes tridents repairable, reliable and worth enchanting.
+blueprint | c blueprint | Libraries and dependencies | | Shared code for Savage & Ravage, Allurement and Woodworks.
+botarium | m botarium | Libraries and dependencies | | Item, fluid and energy storage for other mods.
+bots_lib | m bots-lib | Libraries and dependencies | | Shared code for Dew Drop's mods.
+bountiful | c bountiful | Bounties | Economy | Bounty boards in villages. Every contract here pays in coins, and thousands of tasks come from the pack's own goods.
+brewery | m lets-do-brewery-farmcharm-compat | Cooking | Agriculture | Hops, beer brewing with quality grades, and beer festivals.
+brick_and_mortar | c brick-and-mortar | Building | | Many brick patterns and mortars, fired in a kiln.
+camping | m lets-do-camping | Storage | Transportation | Tents, sleeping bags, a grill and backpacks that can be set down.
+candlelight | m lets-do-candlelight-farmcharm-compat | Cooking | Furniture | Dinner for two: pasta, steaks, tables, candles and formal dress.
+carryon | c carry-on | Transportation | Quality of life | Pick up chests, animals and dishes with empty hands. Cheese wheels keep their quality on the way.
+catalogue | c catalogue | Interface | | A clearer list of installed mods.
+chefsdelight | m chefs-delight | Cooking | Trading | Adds cook and chef villagers who trade in food.
+chipped | c chipped | Building | Decoration | Hundreds of patterns for ordinary blocks, cut at themed work tables.
+chunksmith | m chunksmith | Performance | World generation | Generates land ahead of time, so exploring stays smooth.
+chunky | m chunky | Performance | World generation | Generates land ahead of time, so exploring stays smooth. Rewilded only; Adventure Edition uses Chunksmith.
+citadel | m citadel | Libraries and dependencies | | Animations and shared code for Alex's Mobs.
+cloth_config | m cloth-config | Libraries and dependencies | Interface | Settings screens for many mods.
+clumps | c clumps | Performance | Quality of life | Merges experience orbs so many of them do not slow the game.
+cofh_core | c cofh-core | Libraries and dependencies | | Shared code for Thermal Foundation and Tools' Complement.
+collective | c collective | Libraries and dependencies | | Shared code for Starter Kit.
+colorwheel | m colorwheel | Visual enhancements | Performance | Lets shaders and Create's moving parts work together.
+colorwheel_patcher | m colorwheel-patcher | Visual enhancements | | Adapts supported shader packs to Colorwheel automatically.
+combatroll | c combat-roll | Combat | | A dodge roll with its own enchantments. On the X key in Adventure Edition.
+configured | c configured | Interface | | Change mod settings inside the game.
+connectiblechains | c reconnectible-chains | Decoration | Building | Chains and ropes hung in curves between fence posts.
+corgilib | m corgilib | Libraries and dependencies | | Shared code for Enhanced Celestials.
+cosmeticarmorreworked | c cosmetic-armor-reworked | Clothing | Interface | A second set of armour slots for looks only. What you wear underneath still protects and warms you.
+cozy_home | c cozy-home | Furniture | Decoration | Rustic beds, lamps, fireplaces, clocks and seating.
+craftingtweaks | m crafting-tweaks | Quality of life | Interface | Buttons that rotate, balance and clear the crafting grid.
+crash_assistant | c crash-assistant | Quality of life | | Collects the right files when the game crashes.
+create | c create | Craftsmanship | Agriculture, Building | Windmills, water wheels and moving machinery. Left as its authors made it; its mills also grind this pack's grain.
+create_furnitures | c create-new-furnitures | Furniture | | Furniture in the brass and andesite look of Create.
+creativecore | c creativecore | Libraries and dependencies | | Shared code for CreativeMD's mods.
+cristellib | m cristel-lib | Libraries and dependencies | Structures | Structure settings for Towns and Towers.
+critical_strike | c critical-strike | Combat | RPG systems | Critical chance and critical damage as attributes that gear can raise.
+crittersandcompanions | m critters-and-companions | Wildlife | | Otters, red pandas, ferrets, koi, dragonflies and other companions.
+crockpot | c crock-pot | Cooking | Nutrition | Throw four things into a pot and see what comes out. It keeps ingredient quality here.
+culinarycompat | m culinary-compat | Cooking | | Extra links between the food mods.
+cupboard | c cupboard | Libraries and dependencies | | Shared code for Loot Integrations.
+curios | m curios | Libraries and dependencies | Clothing | Slots for backpacks, scarves, rings and atlases.
+dataanchor | m data-anchor | Libraries and dependencies | | Attaches extra data to creatures, chunks and worlds.
+days_in_the_middle_ages | c minecraft-middle-ages | Weapons | Decoration, Armour | A small mix of medieval and Viking gear and furnishings.
+ddenizens | c dungeon-denizens | Monsters | Exploration | Orcs, ghouls, headless ones and beholders. Three kinds appear only at night here.
+decorative_blocks | c decorative-blocks | Building | Decoration | Beams, supports, chandeliers and braziers for halls and barns.
+decorative_winter | c decorative-winter | Decoration | | Snow-dusted and festive blocks for winter builds.
+deepblue | c deep-blue-a-bettas-aquatics-addon | Wildlife | Fishing | More fish and tank life for DragN's Bettas.
+dew_drop_farmland_growth | m sturdy-farmland-growth-edition | Agriculture | | Crops grow one stage each morning on watered soil instead of at random. The heart of the pack's farming.
+dew_drop_watering_cans | c watering-cans-dew-drop | Agriculture | | Watering cans and sprinklers for Dew Drop's farmland, and in this pack for other mods' soils too.
+diagonalfences | c diagonal-fences | Building | | Fences also connect across corners.
+diagonalwalls | c diagonal-walls | Building | | Walls also connect across corners.
+difficulty_enhancement | c difficulty-enhancement | Quality of life | Combat | Asks for a difficulty when a world begins. No choice is made for you.
+distanthorizons | m distanthorizons | Visual enhancements | Performance | Draws simplified land far beyond the normal view distance.
+doaddonfluids | m lets-do-addon-fluids | Cooking | | Turns the drinks and juices of Let's Do into fluids.
+dragncrops | c dragns-crop-overhaul | Agriculture | Cooking | New crops, berry bushes, wild plants and canned food.
+dragnlivestock | c dragns-livestock-overhaul | Wildlife | Agriculture | Farm animals with breeds, genders and inherited traits, replacing the ordinary ones.
+dragnloextras | c dragns-lo-scraps-extras | Wildlife | Cooking | Butchering: animals leave a carcass to be cut. In this pack the last cut gives a raw hide.
+dragnpets | c dragns-livestock-overhaul-pets-addon | Wildlife | | Dogs, cats, foxes and ocelots with breeds and manners. Wild packs leave you alone here.
+dragnreptiles | c dragns-lo-reptiles | Wildlife | | Snakes, lizards and turtles to find and keep.
+dtnatures_spirit | c dynamic-trees-for-natures-spirit | Dynamic Trees | | Living, growing versions of the trees of Nature's Spirit.
+dtphc2 | c dynamic-trees-pams-harvestcraft-2 | Dynamic Trees | Agriculture | Living, growing versions of Pam's fruit trees.
+dtru | m dynamic-trees-ru | Dynamic Trees | | Living, growing versions of the trees of Regions Unexplored.
+dungeon_difficulty | c dungeon-difficulty | Combat | Exploration | Stronger monsters and better finds in harder places. The pack assigns modded dungeons to five levels.
+dungeonblocks | c dungeonblocks | Building | Structures | Stone details, sconces and gargoyles used by Dungeons2 and free for building.
+dungeonconfig | c dungeonconfig | Structures | Interface | A screen for the spacing of structures.
+dungeoncrawl | c dungeon-crawl | Structures | Exploration | Large procedural dungeons that go down several floors.
+dungeonnowloading | c dungeon-now-loading | Structures | Monsters | Crafted dungeons with puzzles and bosses, among them a labyrinth and the Temple of Duality.
+dungeons2 | c dungeons2 | Structures | Exploration | Classic underground dungeons of connected rooms, ending in a boss chamber.
+dungeons_plus | c dungeons-plus | Structures | Exploration | Towers, ruins, a snowy temple, a sunken garden and more, each with its own finds.
+dynamicnutrition_monolith | c dynamic-nutrition | Nutrition | Survival | Five nutrients worked out from recipes. A varied diet heals you faster.
+dynamictrees | c dynamictrees | Dynamic Trees | Nature and vegetation | Trees grow from seeds, branch naturally and fall as a whole.
+dynamictreesplus | c dynamictreesplus | Dynamic Trees | | Cacti and huge mushrooms that grow like Dynamic Trees.
+elemental_wizards_rpg | c elemental-wizards-rpg-class | RPG systems | Magic | Spells and robes for water, earth and air.
+elixirum | m ars-elixirum | Magic | Craftsmanship | Free potion making: ingredients have essences, and you discover and bottle your own mixtures.
+embeddium | m embeddium | Performance | | Faster rendering. The base for the pack's graphics mods.
+enchantinginfuser | m enchanting-infuser | Craftsmanship | Quality of life | Choose the enchantments you want instead of gambling for them.
+ends_delight | m ends-delight | Cooking | | Food from the End, with its own stove.
+enhancedcelestials2core | m enhanced-celestials-2-core | Visual enhancements | Weather and seasons | The framework for special moons.
+enhancedcelestials2defaultlunarevents | m enhanced-celestials-2-default-lunar-events | Weather and seasons | | Harvest, blue and blood moons that change the night.
+enhancedcelestials2shaders | m enhanced-celestials-2-shader-support | Visual enhancements | | Lets shaders colour the special moons correctly.
+entity_model_features | c entity-model-features | Visual enhancements | | Lets resource packs give creatures new models.
+entity_texture_features | c entity-texture-features-fabric | Visual enhancements | | Varied, glowing and blinking creature textures from resource packs.
+entityblockdrops | c entity-block-drops | Quality of life | | Custom drops for blocks by configuration. Its example rules, which gave free diamonds, are emptied.
+entityculling | m entityculling | Performance | | Skips drawing creatures and block details you cannot see.
+entityfishingdrops | c entityfishingdrops | Quality of life | Fishing | Custom fishing finds by configuration. Its example rules are emptied.
+entitylootdrops | c entity-loot-drops | Quality of life | | Custom drops for creatures by configuration. Its example rules are emptied in Adventure Edition.
+euphoria_patcher | m euphoria-patches | Visual enhancements | | Extends Complementary shaders with further options.
+everycomp | m every-compat | Building | Furniture | Makes furniture, windows and patterns in the woods of every other mod: 20,160 blocks when last counted.
+extrabounties | c extra-bounties | Bounties | | More boards and contracts. Their pay is in coins here.
+fancymenu | m fancymenu | Interface | | Draws the pack's own title screen, one of four seasonal scenes each time.
+fancytabsections | m fancytabsections | Libraries and dependencies | | Sections in creative tabs, for wd's mods.
+fantasy_armor | c fantasy-armor | Armour | | Thirty knightly and fantastic armour sets. They have warmth, levels and a class bonus.
+fantasy_weapons | c fantasy-weapons-medieval-series | Weapons | | Seventy-three ornate weapons. Their numbers are evened out so that looks decide.
+farm_and_charm | m lets-do-farm-charm | Cooking | Agriculture | The country kitchen of Let's Do: stove, pot, roaster, mincer, and fields with their own fertiliser.
+farmersdelight | m farmers-delight | Cooking | Agriculture | Cutting board, cooking pot, skillet and rich soil. The shared language of the pack's kitchens.
+faunify | c faunify | Wildlife | | More small wildlife, some of which rides on your shoulder.
+ferritecore | c ferritecore | Performance | | Uses less memory for blocks and models.
+fetzisdisplays | m fetzis-displays | Decoration | | Display items on stands and in cases.
+fieldguide | c field-guide | Exploration | Interface | A journal that fills with the animals and plants you discover. Opened with J.
+firelight | m firelight | Visual enhancements | | Firelight flickers softly around torches, candles and campfires.
+fishermens_trap | c fishermans-trap | Fishing | | Traps that catch fish while you do something else.
+fowlplay | c fowlplay | Wildlife | | Birds with real calls and behaviour, from robins to penguins.
+fragmentum | c fragmentum | Libraries and dependencies | | Shared code for Obscuria's mods.
+framedblocks | m framedblocks | Building | | Slopes, corners and panels that take on the look of any block.
+framework | c framework | Libraries and dependencies | | Shared code for MrCrayfish's mods.
+furnish | c furnish | Furniture | Decoration | Simple furniture, mailboxes, curtains and awnings.
+furniture | m lets-do-furniture | Furniture | | Furniture in the style of the Let's Do series.
+fusion | m fusion-connected-textures | Libraries and dependencies | Visual enhancements | Connected textures for Rechiseled.
+gazebo | c gazebos | Structures | RPG systems | Small pavilions in the wild where RPG gear may be found.
+geckolib | m geckolib | Libraries and dependencies | | Animated models for creatures and armour.
+glitchcore | m glitchcore | Libraries and dependencies | | Shared code for Serene Seasons.
+gmm | c gottschs-monster-manual | Monsters | | Creatures from classic role-playing books, used by the dungeon mods.
+gottschcore | c gottschcore | Libraries and dependencies | | Shared code for Dungeons2 and its relatives.
+growthcraft | c growthcraft-community-edition | Cooking | Agriculture | Slow crafts: cider, mead, wine, sake, cheese, bees and rice paddies.
+guardvillagers | c guard-villagers | Villages | Combat | Guards who defend villages. They never count as monsters here.
+handcrafted | m handcrafted | Furniture | Decoration | Cushioned chairs, tables, shelves, crockery and trophies in every wood.
+hapi | m hybrid-api | Libraries and dependencies | | Shared code for Hybrid Aquatic.
+hearth_and_home | m hearth-and-home | Building | Decoration | Lattices, parapets and seasonal blocks for homely houses.
+herbalbrews | m lets-do-herbalbrews | Cooking | | Tea and coffee: plants, drying, kettles and herbal mixtures.
+hoarfrost | c hoarfrost-snow-blizzards | Weather and seasons | Survival | Snow from gentle flakes to heavy blizzards. The pack turns its wind into wind chill.
+hybrid_aquatic | m hybrid-aquatic | Wildlife | Biomes, Fishing | Living oceans: reefs, trenches, sharks, crabs and hundreds of small details.
+hybrid_delights | m hybrid-delights | Cooking | Fishing | Seafood kitchens built on Hybrid Aquatic.
+immersivelanterns | m immersive-lanterns | Visual enhancements | | Lanterns worn on the belt, swinging as you walk.
+immersiveoverlays | c immersive-overlays | Interface | | Shows position and time only while you carry a compass or clock.
+inventoryprofilesnext | m inventory-profiles-next | Quality of life | Interface | Sorts chests and refills the hand.
+item_descriptions | c item-descriptions | Interface | | A line of explanation for nearly every block and item.
+jade | m jade | Interface | | Names what you look at.
+jadeaddons | m jade-addons-forge | Interface | | Teaches Jade about more mods.
+jei | m jei | Interface | | Recipe viewer. The best companion to this website.
+jewelry | c jewelry | RPG systems | Magic | Gems, rings and necklaces with attributes.
+jinxedlib | c jinxedlib | Libraries and dependencies | | Shared code for Arts & Crafts.
+kaledelights_compat | c kaledelights-compat | Cooking | | Joins Kaleidoscope Cookery to the Farmer's Delight family. Several items it used to delete are kept.
+kaleidoscope_cookery | m kaleidoscope-cookery | Cooking | | Chinese home cooking: wok, stockpot, millstone and hundreds of dishes.
+kaleidoscope_tavern | m kaleidoscopetavern | Cooking | Furniture | Tavern drinks aged in barrels, with their own grades.
+kambrik | c kambrik | Libraries and dependencies | | Shared code for Bountiful.
+keeper_wisps | c keeper-wisps | Quality of life | | Little spirits guard your belongings and experience after you die.
+konkrete | m konkrete | Libraries and dependencies | | Shared code for FancyMenu.
+kotlinforforge | m kotlin-for-forge | Libraries and dependencies | | Runs mods written in Kotlin.
+kubejs | m kubejs | Libraries and dependencies | | Runs the pack's scripts for food values, stack sizes and heated metals.
+legendary_additions | m legendary-additions | Exploration | Structures | Brings the obelisk that marks a completed dungeon.
+legendaryblockentities | m legendary-block-entities | Performance | | Draws chests, signs and beds faster.
+legendaryshrines | c legendary-shrines | Exploration | Structures | Shrines where you can wake after death. Here every shrine you visit is remembered.
+legendarysurvivaloverhaul | m legendary-survival-overhaul | Survival | | Body temperature, thirst and injuries. Tuned to be a companion, not a threat.
+letmedespawn | m lmd | Performance | | Monsters that picked something up may still disappear.
+letsdocompat | m lets-do-addon-compat | Cooking | | Links the Let's Do series to other mods.
+libipn | m libipn | Libraries and dependencies | | Shared code for Inventory Profiles Next.
+libtooltips | m libtooltips | Libraries and dependencies | | Tooltips for wd's mods.
+lithostitched | m lithostitched | Libraries and dependencies | World generation | Placement rules for structures. The pack uses it to keep towns out of rivers.
+livingwind | m living-wind | Weather and seasons | Visual enhancements | Wind that moves grass and leaves and grows stronger with height. Feeds the wind chill.
+loot_journal | m loot-journal | Interface | | Shows what you just picked up.
+lootaddict | c loot-addict | Exploration | Decoration | Pots, urns, bone piles and nests to break open. The pack uses a repaired copy, because the released file loads no content.
+lootintegrations | c loot-integrations | Structures | | Adds finds to other mods' chests. The pack's own finds use it.
+lootintegrations_ati | c loot-integrations-ati-structures-epic-structures | Structures | | Finds for Epic Structures.
+lootintegrations_dnt | c loot-integrations-dungeons-and-taverns | Structures | | Finds for Dungeons and Taverns.
+lootintegrations_dungeonsplus | c loot-integrations-dungeons-plus | Structures | | Finds for Dungeons Plus.
+lootintegrations_vanilla | c vanilla-loot-addon-for-loot-integrations | Structures | | Finds for Minecraft's own structures.
+lootr | m lootr | Exploration | Quality of life | Every player has his own contents in each treasure chest.
+maestro | m maestro-music | Audio | | Minecraft's music fades and changes with what happens around you.
+map_atlases | m map-atlases-forge | Exploration | Interface | Real maps bound into an atlas, for lecterns, walls and sharing.
+mazusfurnaces | c mazus-furnaces | Craftsmanship | | Replaces the plain furnace with a path of kilns, bloomery, iron furnace and Nether forge.
+mazusfurnaces_overgeared_compat | c mazus-furnace-overgeared-compatibility-mod | Craftsmanship | | Heats metal for the anvil in Mazu's furnaces.
+mazusleatherworks | c mazus-leatherworks | Leatherworking | Storage | Hides are scraped, soaked, tanned and sewn into packs, clothing and fittings.
+mcwbridges | m macaws-bridges | Building | | Bridges that connect themselves.
+mcwdoors | m macaws-doors | Building | | Doors in many styles.
+mcwfences | m macaws-fences-and-walls | Building | | Fences, hedges and gates.
+mcwholidays | m macaws-holidays | Decoration | | Festive decorations.
+mcwlights | m macaws-lights-and-lamps | Decoration | | Lamps, tiki torches and lanterns.
+mcwpaths | m macaws-paths-and-pavings | Building | | Paving for gardens and village streets.
+mcwroofs | m macaws-roofs | Building | | Proper pitched roofs in every material.
+mcwstairs | m macaws-stairs | Building | | Staircases, railings and balconies.
+mcwtrpdoors | m macaws-trapdoors | Building | | Trapdoors in many styles.
+mcwwindows | m macaws-windows | Building | | Windows, shutters, blinds and curtains.
+medievalembroidery | c medieval-embroidery | Clothing | Weapons, Decoration | Medieval clothes, food, decorations, stone armour with magic leanings and some mythical beasts.
+melody | m melody | Libraries and dependencies | Audio | Background music for FancyMenu.
+memoryleakfix | m memoryleakfix | Performance | | Closes several memory leaks of the game.
+mezz_config | m mezzconfig | Libraries and dependencies | | Settings for JEI.
+midnightlib | c midnightlib | Libraries and dependencies | | Settings for other mods.
+modelfix | m modelfix | Visual enhancements | | Removes the thin gaps in item models.
+modernfix | c modernfix | Performance | | Faster loading and lower memory use.
+moonlight | m moonlight | Libraries and dependencies | | Shared code for Supplementaries, and the folder through which the pack's data packs load in every world.
+more_relics | c more-relics-more-rpg-content | RPG systems | | Further trinkets with triggered effects.
+more_rpg_classes | c more-rpg-library | RPG systems | Libraries and dependencies | Attributes, runes and furs shared by the added classes.
+mr_dungeons_andtaverns | m dungeons-and-taverns | Structures | Exploration | Taverns, wells, camps, ruined towns, hideouts and forts. Many keep a respectful distance from villages.
+mr_epic_structuresdungeons | c epic-structures-dungeons | Structures | Exploration | Dungeons in plains, desert and ice, in three sizes, with standing stones above.
+mr_epic_structuresigloo | c epic-structures-igloo | Structures | | Larger igloos for the frozen lands.
+mr_epic_structuresjungletemples | c epic-structures-jungle-temples | Structures | Exploration | Great overgrown temples in the jungle.
+mr_epic_structuresvillages | c epic-villages | Villages | Structures | Turns the five vanilla villages into larger towns. The pack sets them further apart.
+mr_epic_structureswitchhuts | c epic-structures-witch-huts | Structures | | Crooked witch houses in the swamps.
+mr_grim_kingdomsloststructuresruins | c grim-kingdoms-lost-structures-ruins | Structures | Exploration | Fifteen castles and lodges of the frozen north.
+mr_lithosphere | m lithosphere | World generation | | Continents, long rivers and wide valleys. The pack narrows its seas.
+mr_towers_ofthewildmoddedextratowers | m towers-of-the-wild-modded-extra-towers | Structures | Exploration | Further tower designs for Towers of the Wild. Just added, not yet integrated.
+mr_vb_xru | m vb-x-ru | Biomes | | Lets Vanilla Backport's features appear in Regions Unexplored.
+mrpgc_skill_tree | c mrpgc-skill-tree | RPG systems | | Skill tree branches for the added classes.
+naturalist | m naturalist | Wildlife | | Bears, deer, birds, butterflies and snails that behave like animals.
+natures_delight | m natures-delight | Cooking | Nature and vegetation | Dishes from the plants of Nature's Spirit.
+natures_spirit | m natures-spirit | Biomes | Nature and vegetation, Building | Some seventy landscapes with their trees, flowers and wood types.
+neruina | m neruina | Quality of life | Performance | Stops one broken creature or block from crashing the whole world.
+netherportalfix | m netherportalfix | Quality of life | | Portals bring you back to where you came from.
+numismaticoverhaul | c numismatic-overhaul-reforged-again | Economy | | Bronze, silver and gold coins with a purse and shops. The only money in the pack.
+o123456789 | c o123456789-backport | Interface | | Clearer item counts in the inventory.
+obscure_tooltips | m obscure-tooltips | Interface | | Item tooltips with frames and models.
+oceansdelight | m oceans-delight | Cooking | Fishing | Tentacles, elder guardian slabs and other sea dishes.
+oculus | m oculus | Visual enhancements | | Shader support for Embeddium.
+oelib | c oelib | Libraries and dependencies | | Shared code for One Enough Item.
+oneenoughitem | c one-enough-item | Quality of life | | Can merge duplicate items from different mods.
+overgeared | c overgeared | Craftsmanship | Weapons, Armour | Smithing on the anvil: heat metal, strike at the right moment, and the result has a quality of its own.
+overgearedspartan | c overgeared-spartan | Craftsmanship | Weapons | Forging recipes and blueprints for Spartan Weaponry.
+overgearedspartan_shld | c overgeared-spartan-shields | Craftsmanship | Armour | Forging recipes for Spartan Shields.
+paladins | c paladins-and-priests | RPG systems | Magic | Holy warriors and healers, with hammers, shields and healing spells.
+pamhc2crops | c pams-harvestcraft-2-crops | Agriculture | | Ninety-four garden crops found in wild gardens. The pack gives each of them its season.
+pamhc2foodcore | c pams-harvestcraft-2-food-core | Cooking | | The basic kitchen of HarvestCraft, brought to the pack's shared food standard.
+pamhc2foodextended | c pams-harvestcraft-2-food-extended | Cooking | | Hundreds more HarvestCraft dishes, from burgers to feasts.
+pamhc2trees | c pams-harvestcraft-2-trees | Agriculture | Nature and vegetation | Fruit and nut trees.
+pamhc2tweak | m pams-harvestcraft-2-tweak | Agriculture | | Small corrections for HarvestCraft.
+pantrywork | m pantrywork | Cooking | | A shared vocabulary of ingredients across food mods.
+particlerain | c particle-rain | Weather and seasons | Visual enhancements | Rain, snow, dust and mist as drifting particles.
+particular | c particular-reforged | Visual enhancements | | Fireflies, falling leaves, water splashes and other quiet effects.
+patchouli | c patchouli | Libraries and dependencies | Interface | In-game guide books.
+petrichor | c petrichor-rain-storms | Weather and seasons | Visual enhancements | Drizzle to thunderstorm, with puddles and delayed thunder.
+platform | m platform | Libraries and dependencies | | Shared code for Vanilla Backport.
+playeranimator | c playeranimator | Libraries and dependencies | | Player animations for Better Combat and spells.
+polytone | m polytone | Libraries and dependencies | Visual enhancements | Lets resource packs change colours, particles and sounds.
+puffish_skills | c puffish-skills | RPG systems | Libraries and dependencies | The screen and rules behind the skill trees.
+puzzleslib | m puzzles-lib | Libraries and dependencies | | Shared code for Fuzs' mods.
+quality_food | m quality-food | Food quality | Agriculture, Cooking | Iron, gold and diamond quality for crops and food. The pack carries it through nearly every kitchen.
+radiantgear | c radiant-gear | Visual enhancements | | Items worn in Curios slots give light.
+rallyguard | c rally-of-the-guard-guardvillagers-forge | Villages | Combat | Hire village guards and send them on patrol.
+ranged_weapon_api | c ranged-weapon-api | Libraries and dependencies | Combat | Damage and draw speed as attributes for bows.
+rechiseled | m rechiseled | Building | Decoration | Connected patterns for blocks, made with a chisel.
+rechiseled_chipped | m rechiseled-chipped | Building | | Lets the chisel make Chipped's patterns too.
+redeco | c redeco | Furniture | Decoration | Simple vanilla-style furniture.
+refurbished_furniture | c refurbished-furniture | Furniture | Cooking | Kitchens, bathrooms, living rooms and electricity for them. Its kitchen keeps food quality here.
+regions_unexplored | m regions-unexplored | Biomes | Nature and vegetation, Building | Some seventy landscapes from redwoods to baobab savanna, with their woods and stones.
+reliable_advancements | c reliable-advancements | Interface | | A better screen for advancements.
+reliable_gliders | c reliable-gliders | Transportation | | Gliders worn on the back, in place of a backpack.
+relics_rpgs | c relics-rpg | RPG systems | | Trinkets that trigger in battle.
+resourcefulconfig | c resourceful-config | Libraries and dependencies | | Settings for other mods.
+resourcefullib | m resourceful-lib | Libraries and dependencies | | Shared code for Chipped and Handcrafted.
+rhino | m rhino | Libraries and dependencies | | The script engine of KubeJS.
+rogues | c rogues-and-warriors | RPG systems | Combat | Rogues with daggers and stealth, warriors with heavy weapons and shouts.
+runes | c rune-crafting | Magic | Craftsmanship | Runes as fuel for spells, and an altar to make them.
+rustic | c rustic-recrafted | Agriculture | Building, Magic | Olives, ironwood, herbs, crushing tubs, brewing and rustic building pieces.
+rusticpancakes | m rustic-pancakes | Cooking | | More kinds of pancakes to stack.
+rustling_leaves | c rustling-leaves | Visual enhancements | Audio | Leaves on the ground move and rustle when you walk through them.
+rustlingcombat | c rustling-leaves-x-combat-roll | Visual enhancements | | Rolls and swings stir up fallen leaves.
+ryus_atlas | - | Exploration | Interface | A hand-drawn atlas for travelling. Information is earned by fitting a compass, a clock or a spyglass.
+salt | c salt | Cooking | Nature and vegetation | Salt caves, lamps and salted food.
+samurai_rpg | c samurai-rpg-series-addon | RPG systems | Weapons | The samurai: katanas, armour and quick draws.
+savage_and_ravage | c savage-and-ravage | Monsters | Combat | Illagers with more character, and the weapons they carry.
+sawmill | c sawmill | Building | Craftsmanship | One saw table for wood of every mod.
+scholar | c scholar | Interface | Decoration | Books that open on two pages, with formatting and colours.
+seasonal_lets_do | m seasonal-lets-do | Agriculture | Weather and seasons | Seasons for the crops of Let's Do.
+selling_bin | m wds-selling-bin | Economy | | Sell goods at once for coins. Holds the pack's price list.
+sereneseasons | m serene-seasons | Weather and seasons | Agriculture | Four seasons that change colours, weather and what may grow.
+sereneseasonsphc2trees | c serene-seasons-pams-harvestcraft-2-trees-compat | Agriculture | Weather and seasons | Seasons for Pam's fruit trees.
+shield_api | c shield-api | Libraries and dependencies | | Custom shields for the RPG Series.
+shippingbin | m shipping-bin | Economy | | Sell goods overnight. Pays a fifth more than the Selling Bin for the wait.
+shroomtopia | c shroomtopia | Nature and vegetation | Cooking | Mushrooms to gather, many of them edible.
+skill_tree_rpgs | c skill-tree | RPG systems | | A skill tree in which any class may be mixed with any other.
+skinlayers3d | m 3dskinlayers | Visual enhancements | | Hats and jackets of player skins get real depth.
+slimpatch | c villagers-reborn | Villages | | New looks and behaviour for villagers and illagers.
+smartbrainlib | c smartbrainlib | Libraries and dependencies | | Behaviour code for creatures.
+sodium_dynamic_lights | m sodium-dynamic-lights | Visual enhancements | | Torches light your way while you hold them.
+sodium_options_api | m sodium-options-api | Libraries and dependencies | | Settings pages for graphics mods.
+solapplepie | c spice-of-life-apple-pie-edition | Nutrition | | Rewards eating many different things with lasting bonuses.
+sootychimneys | c sooty-chimneys | Building | Decoration | Chimneys whose smoke drifts with the wind.
+sophisticated_jei_index | m sophisticated-jei-index | Interface | | Finds recipes with what is in your backpack.
+sophisticatedbackpacks | m sophisticated-backpacks | Storage | | Large backpacks with upgrades. Its recipes were rewritten so that the first pack takes some craft.
+sophisticatedcore | m sophisticated-core | Libraries and dependencies | | Shared code for Sophisticated Backpacks.
+sound_physics_remastered | m sound-physics-remastered | Audio | | Echo in caves, muffled sound behind walls.
+spartan_bc | c spartan-x-better-combat | Combat | Weapons | Fighting styles for Spartan Weaponry.
+spartan_compat | c spartan-compat | Weapons | | Spartan weapons in the metals of other mods.
+spartanshields | c spartan-shields | Armour | | Shields in many metals.
+spartanweaponry | c spartan-weaponry | Weapons | | Spears, halberds, daggers, longbows and throwing weapons in every metal.
+special_drops | c special-drops | Monsters | Exploration | Rare finds from vanilla monsters, in five rarities. Seventy-six can be handed in for coins.
+spell_engine | c spell-engine | Magic | Libraries and dependencies | Spells, weapon skills and the books and tables to learn them.
+spell_power | c spell-power | Magic | Libraries and dependencies | Schools of magic as attributes on gear.
+starcatcher | m starcatcher | Fishing | | A calm fishing minigame with well over a hundred fish, bait and trophies. Seasons shift the chances here.
+starcatcher_delight | m starcatchers-delight | Cooking | Fishing | Dishes from Starcatcher's fish.
+starterkit | c starter-kit | Quality of life | | Offers sixteen starting kits made for this pack.
+stoneworks | c stoneworks | Building | | Bricks, tiles and pillars for many stones.
+storagedrawers | m storagedrawers | Storage | | Drawers that show and hold one kind of thing in bulk.
+stormcaller | c stormcaller-rpg-series-plus | RPG systems | Magic | The stormcaller: lightning and wind.
+streamsreflowing | m streams-reflowing | World generation | | Real streams and rivers that flow downhill to the sea.
+structure_gel | c structure-gel-api | Libraries and dependencies | Structures | Shared code for Dungeons Plus.
+structure_layout_optimizer | c structure-layout-optimizer | Performance | Structures | Generates large structures faster.
+structure_pool_api | c structure-pool-api | Libraries and dependencies | Structures | Adds buildings of the RPG Series to villages.
+supermartijn642configlib | m supermartijn642s-config-lib | Libraries and dependencies | | Settings for Rechiseled.
+supermartijn642corelib | m supermartijn642s-core-lib | Libraries and dependencies | | Shared code for Rechiseled.
+supplementaries | m supplementaries | Decoration | Quality of life, Agriculture | Signposts, jars, flax, weather vanes, globes and countless small ideas.
+suppsquared | m supplementaries-squared | Decoration | | More colours and variants for Supplementaries.
+swinginglanterns | c swinging-lanterns | Visual enhancements | | Hanging lanterns sway.
+swingingsigns | c swinging-hanging-signs | Visual enhancements | | Hanging signs sway in the wind.
+t_and_t | m towns-and-towers | Villages | Structures | Villages and outposts for every landscape. The pack tests each site for water and slopes.
+terrablender | m terrablender | Libraries and dependencies | World generation | Lets several biome mods share one world. The pack sets how large each share is.
+texelspaintings | c texels-paintings | Decoration | | Landscape paintings.
+thermal_foundation | c thermal-foundation | Craftsmanship | | Tin, lead, silver, nickel and their alloys. Its machine parts are switched off.
+tools_complement | c tools-complement | Craftsmanship | Weapons, Armour | Tools and armour in the additional metals.
+totw_additions | m towers-of-the-wild-additions | Structures | Exploration | More towers. Just added, not yet integrated.
+totw_modded | m totw-modded | Structures | Exploration | Lookout towers in many biomes. Just added, not yet integrated.
+tradingpost | c trading-post | Trading | | One block to trade with every villager nearby.
+travelerstitles | m travelers-titles | Interface | Exploration | Shows the name of a land as you enter it.
+twigs | c twigs | Nature and vegetation | Building | Twigs, pebbles, shells and stones such as schist and rhyolite.
+txnilib | m txnilib | Libraries and dependencies | | Shared code for lighting mods.
+unusual_furniture | c unusual-furniture | Furniture | Decoration | Benches, curtains, coffee tables and odd pieces.
+valhelsia_core | c valhelsia-core | Libraries and dependencies | | Shared code for the Valhelsia mods.
+valhelsia_furniture | c valhelsia-furniture | Furniture | Decoration | Chairs, tables, stools and curtains. Just added, not yet integrated.
+valhelsia_structures | c valhelsia-structures | Structures | Exploration | Castles, forges, towers and player houses. Just added, not yet integrated.
+vanillabackport | m vanillabackport | Biomes | Wildlife, Building | Features of later Minecraft versions, such as the pale garden and copper tools.
+verdantvibes | c verdantvibes | Nature and vegetation | Decoration | House plants and creepers, from monstera to ivy.
+via_romana | c via-romana | Transportation | Exploration | Rewards built roads with quick travel between the signposts along them.
+villagerpatrols | c fantasy-knights-factions | Villages | Monsters, Weapons | Wandering knights, elves, dwarves and their enemies. The friendly ones are never counted as prey.
+vinery | m lets-do-vinery | Cooking | Agriculture | Vineyards, presses and wines that improve with age.
+wardrobe | c luckys-wardrobe | Clothing | Storage, Leatherworking | Everyday, summer and winter clothes, looms and wearable packs.
+wares | c wares | Trading | Economy | Delivery agreements: bring goods to a table, get paid by post.
+weaponleveling | c weapon-leveling | Combat | Weapons | Weapons and armour grow with use. Broken gear is kept and can be repaired.
+weaponmaster_ydm | c ydms-weapon-master | Visual enhancements | Weapons | Shows sheathed weapons on your back and belt. Looks only.
+weaponmod | m balkons-weaponmod-legacy | Weapons | | Halberds, flails, muskets and other classics.
+weatherglass | c weather-glass | Visual enhancements | Weather and seasons | Raindrops and frost on window panes.
+wizards | c wizards | RPG systems | Magic | Wizards of fire, frost and arcane magic, with staffs, robes and towers.
+wl_bc_compat | - | Combat | | Weapon levels count for Better Combat's area attacks.
+woodworks | c woodworks | Building | | Wooden chests, ladders, bookshelves and beehives in each wood.
+yet_another_config_lib_v3 | m yacl | Libraries and dependencies | | Settings screens for other mods.
+youkaisfeasts | m gensokyo-delight-youkais-feasts | Cooking | Biomes, Building | Japanese kitchens: tea ceremony, sushi, sake and sakura forests.
+yungsapi | m yungs-api | Libraries and dependencies | Structures | Distance rules between structures, which the pack uses heavily.
+yungscavebiomes | m yungs-cave-biomes | Biomes | World generation | Frosted caves and lost sandstone caves.
+zz_rpgseriescompat | c rpg-series-compat | RPG systems | | Small fixes between RPG Series mods.
+litw_integration | - | Pack integration | | The pack's own mod. It joins systems where data packs are not enough. Written for Rewilded and not distributed separately.

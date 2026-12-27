@@ -1,0 +1,34 @@
+{
+ "counts": {
+  "mods": 366,
+  "prices": 3455,
+  "foods": 3284,
+  "crops": 360,
+  "fish": 48,
+  "gear": 1636,
+  "clothing": 603,
+  "contracts": 4711,
+  "monsters": 170,
+  "finds": 296,
+  "chests": 230,
+  "structures": 241,
+  "biomes": 210,
+  "recipes": 1078,
+  "mixins": 56
+ },
+ "mods": {
+  "total": 366,
+  "rewilded": 249,
+  "adventure": 364,
+  "shared": 247
+ },
+ "integrations": 83,
+ "configuration": 42,
+ "recipes_removed": 531,
+ "structures_without_land": 57,
+ "inputs": {
+  "mods.txt": "3b882f89e2eacc010326cf6c7f765df45a2120985caa36206d6472d70f91748f",
+  "integrations.json": "8bb87f7047257905024a4443dec4d702bee787d4ba669ea7325e65620a737647",
+  "configuration.json": "ef0788436389a73b9bc95ffb183eca370433b3a4f34b1f51a686282cef061a59"
+ }
+}
