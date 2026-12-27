@@ -1,0 +1,7 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { to } from '../lib/base';
+---
+<Default><slot /></Default>
+<p class="end">A private fan project by KuroNeko87. Not affiliated with Mojang, Microsoft or the authors of the mods. <a href={to('/project/credits/')}>Credits</a></p>
+<style>.end { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .92rem; color: var(--soft); } a { color: inherit; }</style>

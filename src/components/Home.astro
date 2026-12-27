@@ -1,0 +1,83 @@
+---
+import meta from '../generated/meta.json';
+import list from '../../data/integrations.json';
+import Shot from './Shot.astro';
+import { to } from '../lib/base';
+const n = (x: number) => x.toLocaleString('en');
+const seasons = [
+  ['spring', 'Spring', 'Potatoes, carrots and strawberries go into the ground. The first bees are out.'],
+  ['summer', 'Summer', 'Wheat, corn and tomatoes ripen. Carry water, wear a hat, and fish in the long evenings.'],
+  ['autumn', 'Autumn', 'Pumpkins and beetroot come in. Fill the cellar, tan the hides, sew something warm.'],
+  ['winter', 'Winter', 'Snow, wind and a warm stove. Kale and leek still grow, and a greenhouse does the rest.'],
+];
+const ways = [
+  ['Grow', '/handbook/farming/', 'Four seasons, living soil and seeds that get better when you replant the best.'],
+  ['Cook', '/handbook/cooking/', `${n(meta.counts.foods)} foods from a dozen kitchens on one standard. Good ingredients make better meals.`],
+  ['Keep warm', '/handbook/survival/', 'Wind has a bite, walls give shelter, and a fur is worth its work.'],
+  ['Make', '/handbook/smithing/', 'Metal is heated, hammered and quenched. Leather is scraped, tanned and sewn.'],
+  ['Trade', '/economy/money/', 'Coins, two kinds of bins, and boards where neighbours ask for what you make.'],
+  ['Wander', '/world/generation/', `${meta.counts.biomes} landscapes, towns that stay out of the rivers, and an atlas that draws itself.`],
+];
+const refs = [['All mods', '/mods/', meta.mods.total], ['Weapons and armour', '/reference/gear/', meta.counts.gear], ['Food and drink', '/reference/foods/', meta.counts.foods], ['Prices', '/reference/prices/', meta.counts.prices], ['Crops', '/reference/crops/', meta.counts.crops], ['Clothing', '/reference/clothing/', meta.counts.clothing], ['Landscapes', '/world/biomes/', meta.counts.biomes], ['Towns and dungeons', '/world/structures/', meta.counts.structures], ['Contracts', '/reference/contracts/', meta.counts.contracts], ['Recipes changed', '/reference/recipes/', meta.counts.recipes]] as const;
+const book = [
+  ['Getting started', [['Installation', '/start/installation/'], ['Your first world', '/start/first-world/'], ['Keys', '/start/keys/'], ['Questions and answers', '/project/faq/']]],
+  ['Player handbook', [['Survival', '/handbook/survival/'], ['Farming', '/handbook/farming/'], ['Food quality', '/handbook/quality/'], ['Animals and fishing', '/handbook/animals/'], ['Leather and clothing', '/handbook/clothing/'], ['Storage and travel', '/handbook/storage/'], ['Building', '/handbook/building/']]],
+  ['Economy', [['Earning a living', '/economy/earning/'], ['Bounty boards', '/economy/bounties/']]],
+  ['Adventure Edition', [['Combat', '/adventure/combat/'], ['Classes and magic', '/adventure/magic/'], ['Monsters', '/adventure/monsters/'], ['Contracts', '/adventure/contracts/'], ['Dungeons and obelisks', '/adventure/dungeons/']]],
+  ['For pack makers', [['Catalogue of integrations', '/integrations/'], ['Configuration', '/technical/configuration/'], ['LitW Integration', '/technical/mod/'], ['Testing', '/technical/testing/']]],
+  ['The project', [['Changelog', '/project/changelog/'], ['Development history', '/project/history/'], ['Troubleshooting', '/project/troubleshooting/'], ['Credits', '/project/credits/']]],
+] as const;
+---
+<div class="home not-content">
+  <section class="view">
+    <div class="scene">
+      {seasons.map(([k], i) => <img class={`s-${k}`} src={to(`/img/scene-${k}.png`)} alt="" width="640" height="360" loading={i < 2 ? 'eager' : 'lazy'} />)}
+      <h1 id="_top"><img src={to('/img/logo.png')} alt="Life in the Woods: Rewilded" width="344" height="160" /></h1>
+    </div>
+    <div class="year"><div class="pick" role="group" aria-label="Show a season">{seasons.map(([k, t]) => <button type="button" data-s={k} aria-pressed="false">{t}</button>)}</div>
+      <p aria-live="polite">{seasons.map(([k, , d]) => <span class={`t-${k}`}>{d}</span>)}</p></div>
+  </section>
+  <section class="intro">
+    <p class="say">A Minecraft pack about a home in the woods: farming, cooking, crafts, trade and weather, joined with care so that several hundred mods feel like one game.</p>
+    <p class="go"><a class="btn" href={to('/start/first-world/')}>Start with your first world</a> <a href={to('/start/installation/')}>Installation and availability</a></p>
+    <p class="state"><strong>27 December 2026:</strong> a private project without a public download. Rewilded is finished and tested for this version, Adventure Edition is waiting for its next test. <a href={to('/about/status/')}>Project status</a></p>
+  </section>
+  <section><h2>Two editions, one home</h2><div class="two">
+    <a class="card rew leafcard" href={to('/about/philosophy/')}><h3>Rewilded</h3><p>The calm original. A garden, a workshop, a village, and a night you can sleep through. Survival adds atmosphere, not hurry.</p><p class="small">{meta.mods.rewilded} mods, Minecraft 1.20.1, Forge</p></a>
+    <a class="card adv leafcard" href={to('/about/editions/')}><h3>Adventure Edition</h3><p>Everything from Rewilded, and trouble for those who look for it: classes and spells, great dungeons, contracts for hunters. None of it is a duty.</p><p class="small">{meta.mods.adventure} mods, {meta.mods.shared} of them shared</p></a>
+  </div></section>
+  <section><h2>What a day holds</h2><ul class="ways">{ways.map(([t, h, d]) => <li><h3><a href={to(h)}>{t}</a></h3><p>{d}</p></li>)}</ul></section>
+  <section class="joined"><h2>Not a pile of mods</h2>
+    <p>Wheat of one mod is flour for another. A cook's pot remembers how good the tomatoes were. A blizzard from the weather mod is felt by the survival mod, and a scarf from a third one helps. Those meetings do not happen by themselves.</p>
+    <p><a href={to('/integrations/')}>{list.length} integrations are described one by one</a>, with what was wrong before, what was done, and how far it has been tested. <a href={to('/technical/architecture/')}>How things are joined</a> is for those who build packs themselves.</p>
+  </section>
+  <section><h2>Look something up</h2><ul class="refs">{refs.map(([t, h, c]) => <li><a href={to(h)}>{t}</a> <span>{n(c)}</span></li>)}</ul></section>
+  <section><h2>The handbook</h2><nav class="book" aria-label="Chapters">{book.map(([t, l]) => <div><h3>{t}</h3><ul>{l.map(([a, h]) => <li><a href={to(h)}>{a}</a></li>)}</ul></div>)}</nav></section>
+  <section><h2>Pictures</h2><div class="shots">
+    <figure class="real"><img src={to('/img/shot-flour.webp')} alt="The recipe viewer in the game. One recipe accepts the flour of five different mods." width="1200" height="785" loading="lazy" /><figcaption>From the game: one recipe, and the flour of five mods to choose from.</figcaption></figure>
+    <Shot name="farm" what="A farm through the seasons" /><Shot name="kitchen" what="A kitchen with stove, pot and set table" /><Shot name="town" what="A town by the river" /><Shot name="obelisk" what="The end of a dungeon, Adventure Edition" />
+  </div><p class="small">The landscape at the top is the pixel art of the pack's title screen, not a view from the game.</p></section>
+  <section class="thanks"><h2>Thanks</h2><p>To Phedran, whose <em>Life in the Woods</em> and <em>Renaissance</em> were the reason for this pack, and to the authors of all {meta.mods.total} mods. <a href={to('/project/credits/')}>Everyone by name</a>. Rewilded is made by KuroNeko87.</p></section>
+</div>
+<script>
+  const root = document.documentElement, box = document.querySelector<HTMLElement>('.home .view'), names = ['spring', 'summer', 'autumn', 'winter'];
+  const show = (s: string) => { box!.dataset.season = s; box!.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === s))); };
+  if (box) { show(names[root.dataset.theme === 'dark' ? 1 : 0]); box.querySelectorAll('button').forEach((b) => (b.onclick = () => show(b.dataset.s!))); }
+</script>
+<style>
+  .home { display: grid; gap: 3.4rem; color: var(--ink); } .home h2 { font-size: 2.1rem; line-height: 1.1; margin: 0 0 1rem; } .home p { margin: 0 0 .8rem; max-width: 44rem; } .home a { color: var(--moss-deep); text-underline-offset: .18em; }
+  .scene { position: relative; aspect-ratio: 16 / 7.6; overflow: hidden; border-radius: 4px 4px 0 0; border: 1px solid var(--line); border-bottom: 0; }
+  .scene > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; image-rendering: pixelated; opacity: 0; }
+  .view:not([data-season]) .s-spring, .view[data-season='spring'] .s-spring, .view[data-season='summer'] .s-summer, .view[data-season='autumn'] .s-autumn, .view[data-season='winter'] .s-winter { opacity: 1; }
+  .scene h1 { position: absolute; left: 5%; top: 9%; margin: 0; width: min(46%, 30rem); } .scene h1 img { width: 100%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 3px 0 rgb(20 25 15 / .35)); }
+  .year { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; align-items: center; background: var(--sheet); border: 1px solid var(--line); border-radius: 0 0 4px 4px; padding: .8rem 1rem; }
+  .pick { display: flex; } .pick button { font: 500 1.08rem 'Alegreya', Georgia, serif; color: var(--ink); background: none; border: 0; border-bottom: 2px solid var(--line); padding: .35rem .8rem; cursor: pointer; } .pick button[aria-pressed='true'] { border-color: var(--gold); color: var(--moss-deep); font-weight: 700; }
+  .year p { margin: 0; flex: 1 1 20rem; } .year p span { display: none; } .view:not([data-season]) .t-spring, .view[data-season='spring'] .t-spring, .view[data-season='summer'] .t-summer, .view[data-season='autumn'] .t-autumn, .view[data-season='winter'] .t-winter { display: inline; }
+  .intro { margin-top: -1rem; } .say { font: 500 1.6rem/1.35 'Alegreya', Georgia, serif; text-wrap: pretty; } .home .btn { display: inline-block; background: var(--moss); color: var(--paper); padding: .6rem 1.2rem; border-radius: 3px; text-decoration: none; font-weight: 700; margin-right: 1rem; } .home .btn:hover { background: var(--moss-deep); } .state, .small { color: var(--soft); font-size: 1rem; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.2rem; } .home a.card { display: block; color: var(--ink); text-decoration: none; background: var(--sheet); border: 1px solid var(--line); border-top: 5px solid var(--moss); padding: 1.2rem 1.4rem .8rem; border-radius: 3px; } .home a.card.adv { border-top-color: var(--warn); } .card h3 { font-size: 1.6rem; margin: 0 0 .4rem; }
+  .ways { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.3rem 2.2rem; } .ways h3 { font-size: 1.4rem; margin: 0 0 .2rem; } .ways p { margin: 0; }
+  .refs { list-style: none; padding: 0; margin: 0; columns: 16rem; column-gap: 2.5rem; } .refs li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dotted var(--soft); padding: .35rem 0; break-inside: avoid; } .refs span { font-variant-numeric: tabular-nums; color: var(--soft); }
+  .book { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 1.4rem 2rem; } .book h3 { font-size: 1.25rem; margin: 0 0 .3rem; color: var(--bark); } .book ul { list-style: none; margin: 0; padding: 0; } .book li { padding: .12rem 0; }
+  .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-bottom: 1rem; } .shots figure { margin: 0; } .real { grid-column: 1 / -1; max-width: 46rem; } .real img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 3px; }
+  @media (max-width: 40rem) { .home { gap: 2.6rem; } .scene { aspect-ratio: 4 / 3.4; } .scene > img { object-position: 78% 60%; } .scene h1 { width: 66%; top: 6%; } .say { font-size: 1.35rem; } .shots { grid-template-columns: 1fr; } .pick button { padding: .35rem .55rem; } .home .btn { margin-bottom: .6rem; } }
+</style>

@@ -1,0 +1,5 @@
+---
+const { of } = Astro.props as { of: string };
+const cls = { Rewilded: 'rewilded', Adventure: 'adventure', 'Tested in the game': 'good', 'Tested, corrected since': 'good', 'Awaiting the game test': 'wait', 'Checked outside the game': 'wait' }[of] ?? '';
+---
+<span class={`mark ${cls}`}>{of === 'Adventure' ? 'Adventure Edition' : of}</span>

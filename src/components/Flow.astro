@@ -1,0 +1,4 @@
+---
+const { steps } = Astro.props as { steps: [string, string][] };
+---
+<ol class="flow">{steps.map(([a, b]) => <li><b>{a}</b>{b}</li>)}</ol>

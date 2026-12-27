@@ -1,0 +1,54 @@
+---
+/** A searchable, sortable, filterable table over one file of public/data. `show`: the columns of the row; everything else opens below it. */
+import fs from 'node:fs';
+import { to } from '../lib/base';
+interface Props { name: string; show: string; only?: string; link?: string; sort?: string }
+const { name, show, only, link, sort } = Astro.props;
+const d = JSON.parse(fs.readFileSync(`public/data/${name}.json`, 'utf8'));
+const src = to(`/data/${name}.json`);
+---
+<ref-table class="reft not-content" data-src={src} data-show={show} data-only={only} data-link={link && to(link)} data-sort={sort}>
+  {d.note && <p class="note">{d.note}</p>}
+  <div class="bar"><label class="find">Search {d.rows.length.toLocaleString('en')} entries<input type="search" autocomplete="off" /></label></div>
+  <div class="scroll" tabindex="0" role="region" aria-label={d.title}><table class="ref"><caption class="sr-only">{d.title}</caption><thead></thead><tbody><tr><td>Loading the table …</td></tr></tbody></table></div>
+  <div class="foot"><span aria-live="polite" class="count"></span><span><button class="pg" data-d="-1">Back</button> <button class="pg" data-d="1">Next</button></span><a href={src} download>Data as JSON</a></div>
+  <noscript><p>The table needs JavaScript. The same data is in <a href={src}>this file</a>.</p></noscript>
+</ref-table>
+<style>.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }</style>
+<script>
+  const SIZE = 50, fold = (s: unknown) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const el = (t: string, p: Record<string, unknown> = {}, ...c: (Node | string)[]) => { const e = Object.assign(document.createElement(t), p); e.append(...c); return e; };
+  class RefTable extends HTMLElement {
+    async connectedCallback() {
+      if (this.dataset.on) return; this.dataset.on = '1';
+      const body = this.querySelector('tbody')!, head = this.querySelector('thead')!, bar = this.querySelector('.bar')!, input = this.querySelector('input')!, count = this.querySelector('.count')!, pages = [...this.querySelectorAll<HTMLButtonElement>('button.pg')];
+      let d: any; try { d = await (await fetch(this.dataset.src!)).json(); } catch { body.replaceChildren(el('tr', {}, el('td', {}, 'The table could not be loaded. Reload the page to try again.'))); return; }
+      const col = d.columns, at = (k: string) => col.findIndex((c: any) => c.key === k), show = this.dataset.show!.split(',').map(at).filter(i => i >= 0), rest = col.map((_: any, i: number) => i).filter((i: number) => !show.includes(i));
+      let rows: any[][] = d.rows; const only = this.dataset.only?.split('='); if (only) { const i = at(only[0]); rows = rows.filter(r => [r[i]].flat().includes(only[1])); }
+      const hay = rows.map(r => fold(r.flat().join(' '))), url = new URLSearchParams(location.search), pick = new Map<number, string>(); let page = 0, by = -1, dir = 1; const s0 = this.dataset.sort; if (s0) { by = at(s0.replace('-', '')); dir = s0[0] === '-' ? -1 : 1; }
+      col.forEach((c: any, i: number) => {
+        if (!c.f || only?.[0] === c.key) return; const n = new Map<string, number>(); rows.forEach(r => [r[i]].flat().forEach(v => v != null && n.set(String(v), (n.get(String(v)) ?? 0) + 1))); if (n.size < 2) return;
+        const s = el('select') as HTMLSelectElement; s.append(el('option', { value: '' }, 'All')); [...n].sort((a, b) => c.n ? +a[0] - +b[0] : a[0].localeCompare(b[0])).forEach(([v, k]) => s.append(el('option', { value: v }, `${v} (${k})`)));
+        const u = url.get(c.key); if (u && n.has(u)) { s.value = u; pick.set(i, u); } s.onchange = () => { s.value ? pick.set(i, s.value) : pick.delete(i); page = 0; draw(); }; bar.append(el('label', {}, c.label, s));
+      });
+      input.value = url.get('q') ?? ''; input.oninput = () => { page = 0; draw(); }; pages.forEach(b => b.onclick = () => { page += +b.dataset.d!; draw(); this.scrollIntoView({ block: 'start' }); });
+      const text = (v: any, c: any) => v == null ? '' : Array.isArray(v) ? v.join(', ') : typeof v === 'number' ? v.toLocaleString('en') : String(v);
+      head.append(el('tr', {}, ...show.map(i => { const b = el('button', { type: 'button' }, col[i].label), th = el('th', { scope: 'col', className: col[i].n ? 'num' : '' }, b); (b as HTMLButtonElement).onclick = () => { dir = by === i ? -dir : col[i].n ? -1 : 1; by = i; page = 0; draw(); }; (th as any).i = i; return th; })));
+      const draw = () => {
+        const q = fold(input.value).split(/\s+/).filter(Boolean); let l = rows.map((r, i) => [r, i] as const).filter(([r, i]) => q.every(w => hay[i].includes(w)) && [...pick].every(([c, v]) => [r[c]].flat().map(String).includes(v)));
+        if (by >= 0) l = [...l].sort(([a], [b]) => { const x = a[by], y = b[by]; if (x == null || y == null) return x == null ? (y == null ? 0 : 1) : -1; return dir * (typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y))); });
+        head.querySelectorAll('th').forEach((t: any) => t.i === by ? t.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending') : t.removeAttribute('aria-sort'));
+        const last = Math.max(0, Math.ceil(l.length / SIZE) - 1); page = Math.min(Math.max(page, 0), last); const part = l.slice(page * SIZE, page * SIZE + SIZE);
+        body.replaceChildren(...(part.length ? part.map(([r]) => {
+          const tr = el('tr', {}, ...show.map(i => { const c = col[i], t = text(r[i], c);
+            if (!c.k) return el('td', { className: c.n ? 'num' : '' }, t);
+            if (this.dataset.link) return el('td', { className: 'key' }, el('a', { href: `${this.dataset.link}${r[at('id')]}/` }, t));
+            const b = el('button', { type: 'button' }, t) as HTMLButtonElement; b.setAttribute('aria-expanded', 'false');
+            b.onclick = () => { if (tr.classList.toggle('open')) { const dl = el('dl'); rest.forEach((k: number) => { const v = text(r[k], col[k]); if (v !== '') dl.append(el('dt', {}, col[k].label), el('dd', {}, v)); }); tr.after(el('tr', { className: 'more' }, el('td', { colSpan: show.length }, dl))); b.setAttribute('aria-expanded', 'true'); } else { tr.nextElementSibling?.remove(); b.setAttribute('aria-expanded', 'false'); } };
+            return el('td', { className: 'key' }, b); })); return tr; }) : [el('tr', {}, el('td', { colSpan: show.length }, 'Nothing matches. Try fewer letters or set the filters back to All.'))]));
+        count.textContent = l.length ? `${(page * SIZE + 1).toLocaleString('en')} to ${(page * SIZE + part.length).toLocaleString('en')} of ${l.length.toLocaleString('en')}` : 'No entries'; pages[0].disabled = page === 0; pages[1].disabled = page >= last;
+      }; draw();
+    }
+  }
+  customElements.define('ref-table', RefTable);
+</script>

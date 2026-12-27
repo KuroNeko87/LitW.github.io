@@ -1,0 +1,11 @@
+---
+import list from '../../data/configuration.json';
+import mods from '../generated/mods.json';
+import Mark from './Mark.astro';
+import { to } from '../lib/base';
+const { area } = Astro.props as { area: string }; const name = (i: string) => mods.find((m: any) => m.id === i)?.name;
+const shown = (v: any) => (v === null || v === '' ? 'Not recorded' : v);
+---
+{list.filter((x) => x.area === area).map((x) => <div class="entry"><h3>{x.setting}</h3>
+  <p class="marks">{x.editions.map((e) => <Mark of={e} />)}</p>
+  <dl class="facts"><dt>Mod</dt><dd>{name(x.mod) ? <a href={to(`/mods/${x.mod}/`)}>{name(x.mod)}</a> : x.mod}</dd><dt>Was</dt><dd>{shown(x.was)}</dd><dt>Now</dt><dd><strong>{shown(x.now)}</strong></dd><dt>Why</dt><dd>{x.why}</dd><dt>In play</dt><dd>{x.impact}</dd><dt>Takes effect</dt><dd>{x.needs}</dd></dl></div>)}

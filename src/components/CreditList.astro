@@ -1,0 +1,5 @@
+---
+import mods from '../generated/mods.json';
+import { to } from '../lib/base';
+---
+<div class="scroll"><table><thead><tr><th>Mod</th><th>Author</th><th>Licence</th></tr></thead><tbody>{mods.map((m: any) => <tr><td><a href={m.page ?? to(`/mods/${m.id}/`)}>{m.name}</a></td><td>{m.authors ?? 'See the project page'}</td><td>{m.licence ?? 'See the project page'}</td></tr>)}</tbody></table></div>

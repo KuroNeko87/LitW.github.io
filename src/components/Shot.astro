@@ -1,0 +1,15 @@
+---
+/** A screenshot of the pack. Until public/img/shots/<name>.webp exists, a marked placeholder stands in its place. */
+import fs from 'node:fs';
+import { to } from '../lib/base';
+const { name, what } = Astro.props as { name: string; what: string };
+const there = fs.existsSync(`public/img/shots/${name}.webp`);
+---
+<figure class="shot">
+  {there ? <img src={to(`/img/shots/${name}.webp`)} alt={what} loading="lazy" /> : <div class="empty" role="img" aria-label={`Placeholder. A screenshot is still to come: ${what}`}><span>Screenshot to come</span></div>}
+  <figcaption>{what}</figcaption>
+</figure>
+<style>
+  .shot { margin: 0; } .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .empty { aspect-ratio: 16 / 9; display: grid; place-items: center; border: 1px dashed var(--soft); border-radius: 3px; color: var(--soft); background: repeating-linear-gradient(135deg, var(--tint) 0 14px, var(--sheet) 14px 28px); } .empty span { background: var(--sheet); padding: .2rem .7rem; }
+</style>
