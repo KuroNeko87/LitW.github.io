@@ -1,0 +1,106 @@
+---
+title: Survival
+description: Warmth, water, food and wounds. Four things to look after, none of them in a hurry.
+---
+import Flow from '../../../components/Flow.astro';
+
+Legendary Survival Overhaul adds a body temperature, thirst and injuries. Its original numbers are strict. Here they are milder, and other mods feed into them: seasons, blizzards, wind, stoves, clothes, soup.
+
+## Body temperature
+
+<Flow steps={[['The land', 'Biome, height, time of day'], ['The season', 'Winter takes up to 8 degrees'], ['The weather', 'Snow, rain, wind'], ['Around you', 'Fires, stoves, shade, water'], ['On you', 'Clothes, food, drink']]} />
+
+All of this adds up to a target. Your body moves toward it slowly, at most 0.4 degrees every two and a half seconds. That gives you time: from comfortable to harmful takes about four minutes even in a blizzard.
+
+| Target | You feel |
+|---|---|
+| Around 20 | Comfortable |
+| 8 to 12 | Cold. Unpleasant, not dangerous |
+| Below 5 | Frostbite. Your health suffers |
+| Above 30 | Hot. Drink more, seek shade |
+
+### Wind chill
+
+Wind takes warmth away when it is already cold. It costs nothing at 16 degrees or more, its full share at 8 or less, and never more than 6 degrees. The game takes the stronger of two winds: Hoarfrost's in a snowstorm and Living Wind's, which grows with height.
+
+Shelter helps in steps. In a closed room there is none. Behind a wall or among trees there is less. A cabin with open windows on the windward side is draughty.
+
+Measured in the game on 24 December 2026, forest at height 141, peak of midwinter, in the open:
+
+| Weather | Wind chill |
+|---|---|
+| Snowfall and light blizzard | −2.5 |
+| Blizzard | −2.7 |
+| Heavy blizzard | −4.3 at dawn, −6 at midnight |
+| Closed cabin | none |
+| Summer | none |
+
+Without winter clothes the damage limit was reached after about 250 seconds.
+
+### What warms you
+
+- **Fire and stoves.** Campfires, and every stove, oven, kiln, roaster and cooking pot while it burns. A lit stove adds 6 to 7.5 degrees, a pot 3. Fireplaces that cannot go out give none.
+- **Clothes.** See [leather and clothing](/handbook/clothing/) and the [full list](/reference/clothing/).
+- **Warm food and drink.** Soup, stew and coffee more than tea.
+- **Staying dry.** Wetness costs up to 8 degrees. Step out of the river before the evening.
+
+### What cools you
+
+Shade, water, light clothes and straw hats, juice and salad, iced drinks and above all ice cream.
+
+## Thirst
+
+Nearly everything that looks like a drink restores water: 347 drinks and 157 soups.
+
+| Kind | Water |
+|---|---|
+| Juice, beer, mead | 8 |
+| Tea, wine | 7 |
+| Smoothies | 6 |
+| Coffee | 5 |
+| Thin soup | 4 |
+| Thick stew, spirits | 3 |
+| Juicy fruit | 2 |
+| Tomato, cucumber, lettuce | 1 |
+
+Water straight from a pond can make you ill. Purify it, or use what falls from the sky. Alcohol may leave you thirstier than before.
+
+## Hunger and nutrition
+
+**Hunger** works as you know it. What changes is what you eat. Dynamic Nutrition tracks five nutrients: carbohydrates, protein, fat, vitamins and minerals. It works out each dish from its recipe. Repeating the same dish gives less each time.
+
+**Spice of Life: Apple Pie** counts how many different things you have eaten lately and rewards variety with lasting bonuses. Both ask the same of you: cook something else today.
+
+The values of every food are in the [food reference](/reference/foods/), and [food and cooking](/handbook/cooking/) explains the kitchens.
+
+## Healing
+
+| | Plain Minecraft | This pack |
+|---|---|---|
+| Needs a full stomach | Yes | No, any food at all |
+| From empty to full, at rest | 80 seconds, or 10 with a full bar and saturation | 80 seconds |
+| Cost | 30 points of food | 10 points of food |
+| With plenty of vitamins | | About 45 seconds, no extra food |
+
+*Measured in the game on 26 December 2026.* Comfort meals and healing potions work as usual. AppleSkin shows healing by Minecraft's rule, so its preview is not right here.
+
+## Injuries
+
+Falls and blows hurt parts of the body: head, chest, arms, legs, feet. A hurt part limits how much health rest can give back. With four broken limbs, rest stops at 6 of 20 health (measured).
+
+A part that is completely broken does not mend by itself. Use a **bandage**, **healing herbs**, a **medkit**, a night in bed or a comfort meal. This is the one place where the pack insists on medicine.
+
+## Through the year
+
+| Season | Watch out for | Take along |
+|---|---|---|
+| Spring | Cold nights, rain | A scarf, a dry change of plans |
+| Summer | Heat in the open, thirst | Straw hat, light shirt, a full canteen, fruit |
+| Autumn | The first cold evenings | Finish your winter clothes now |
+| Winter | Snow, wind, short days | A full winter set, soup, wood for the stove |
+
+**Rain** soaks you, and wet clothes are cold ones. **In the mountains** it is colder and the wind stronger, in every season. **In a blizzard,** walk with the wind, look for trees or dig in, and light a fire once you are out of the wind. In snowy land on a midwinter night, no clothes are enough. Stay by the stove.
+
+## After death
+
+Keeper Wisps gather what you carried, backpack and worn things included, and wait for you where you fell. Nothing disappears. In Adventure Edition you may also choose a [shrine](/handbook/storage/#shrines) to wake at.

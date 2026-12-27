@@ -1,0 +1,34 @@
+---
+title: Updating and backups
+description: Copy the world first. Then change whatever you like.
+---
+## Backing up a world
+
+1. Leave the world and close the game.
+2. Copy the folder with the world's name from `minecraft/saves` to another drive.
+3. Copy `minecraft/ryus_atlas` as well. Ryu's Atlas keeps its maps there, on your computer and not in the world. The folder for a world is called `sp_` and the world's folder name. If you rename a world, rename that folder too.
+
+## Updating the pack
+
+1. Back up.
+2. Replace the pack's files. Each mod may be there only once: if a file has a new version number in its name, delete the old one. Two versions of `litw_integration` stop the game from starting.
+3. Start the game and look at the title screen before you open your world.
+4. Open a copy of the world first.
+
+## What reaches an old world
+
+| Change | Old world | New world |
+|---|---|---|
+| Recipes, prices, contracts, food values | Yes | Yes |
+| Warmth, thirst, seasons of crops | Yes | Yes |
+| Land, seas and landscapes | Only in new land, with visible edges where it meets the old | Yes |
+| Towns, dungeons, finds in chests, furnishings, obelisks | Only in land nobody has visited | Yes |
+| Soil, quality and shrine settings | No. They were copied into `serverconfig` in the world's folder when it was made | Yes |
+
+To bring the last row into an old world, replace the file of the same name in `saves/<your world>/serverconfig` with the one from `minecraft/defaultconfigs`, while the game is closed.
+
+## Adding or removing mods
+
+**Adding** is usually safe for decorations and interface mods. Mods with land, creatures or food will work, but the pack does not know them: their food has other values, their clothes no warmth, their goods no price.
+
+**Removing** a mod deletes its blocks and items from the world. Take a backup and expect holes.

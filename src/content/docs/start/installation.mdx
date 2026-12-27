@@ -1,0 +1,49 @@
+---
+title: Installation
+description: What the pack needs, and why there is no download button yet.
+---
+## Availability
+
+**Rewilded is not publicly available at the moment.** It is a private project, and there is no download on CurseForge, Modrinth or here. If you find one, it did not come from this project.
+
+Two things stand between the pack and a release. Several mods do not allow their files to be passed on outside their own platforms, so a release has to fetch them from there. And the ruins of the original Life in the Woods were built by other people, whose permission would be needed.
+
+This page describes how the pack is set up, for those who have it and those who want to know.
+
+## What it runs on
+
+| | Value | |
+|---|---|---|
+| Minecraft | Java Edition 1.20.1 | Required |
+| Loader | Forge 47.4.32 | The version both editions were built and tested with |
+| Java | 17, 64-bit | Required. Developed with Azul Zulu 17 |
+| Launcher | Prism Launcher | The one it was developed and tested with. Others should work but have not been tried |
+| Memory for the game | 12 GB | What the pack was developed with. How little is enough has not been measured |
+
+No figures for processor or graphics card are given, because none have been measured. Expect a heavy pack: several hundred mods, a very large number of building blocks, and distant land drawn on the horizon.
+
+## Memory
+
+Set the maximum in the launcher's settings for the instance. More is not automatically better. If the game stutters at regular intervals while memory is nearly full, give it a little more. If it already has a lot and other programs run out, give it less.
+
+Shenandoah has been used successfully as the garbage collector in Adventure Edition (`-XX:+UseShenandoahGC`, needs a Java build that includes it, such as Zulu's). The usual G1 works too. Choose one, never both.
+
+## First start
+
+1. Start the game once and let it reach the title screen. The first start writes all settings and took over four minutes on the development machine; later ones took about two.
+2. Set your language, keys and volume. The pack's [keys](/start/keys/) are already arranged so that they do not clash.
+3. Create a **new world**. The settings for land, towns, farming and food quality are written into a world when it is made.
+
+## Graphics
+
+- **View distance:** begin with 8 to 10 chunks. Distant Horizons draws the land beyond, at far lower cost.
+- **Shaders:** optional. Oculus loads them. Complementary Reimagined and Unbound with Euphoria Patches, Bliss, Solas and Rethinking Voxels are the packs used during development. Nothing in the pack requires a shader, and no comparison of their speed has been made.
+- **If it runs slowly:** turn shaders off first, then lower Distant Horizons' quality, then particles (Particle Rain, Petrichor and Particular each have their own settings).
+
+## Playing on a server
+
+Not supported yet. All of the pack's own mechanics are decided by the server, as they should be, but no dedicated server has been set up or tested. If you try, you do so on your own.
+
+## Requirements of the editions
+
+Both editions bring everything they need. Adventure Edition contains further libraries, among them Spell Engine, Collective, Cupboard and SmartBrainLib. The [mod pages](/mods/) list what depends on what.

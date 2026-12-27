@@ -1,0 +1,36 @@
+---
+title: Finds in chests
+description: A smithy smells of iron, a crypt of old coins. What lies in a chest should say where you are.
+---
+import RefTable from '../../../components/RefTable.astro';
+
+*Adventure Edition 0.7.0, awaiting the game test.*
+
+Chests in ruins and dungeons used to hold only what their own mod knew. 230 kinds of chest may now hold one or two further things that suit the place. **Nothing was taken out of any chest,** and the treasure of bosses stays as it was.
+
+| Theme | You may find |
+|---|---|
+| Farm, kitchen, home | Seeds, jerky, scarves, candles, a handful of bronze |
+| Smithy, mine | Plates, hammer heads, tongs, blueprints, rope |
+| Camp, trade | Bandages, a canteen, canvas, a globe, coins |
+| Sea | Hooks, bait, pearls, a captain's hat |
+| Frozen | Winter clothes, frost runes, warm string |
+| Desert, jungle | Gems, runes, a mask, old silver |
+| Books, magic, witch | Runes, ink, honey solvent, a wizard's hat |
+| Dungeon, deep | Arrows, bandages, weapons and armour of the lower tiers |
+| Castle, illager | Norse armour, plates, arrows |
+| Treasure, legend | Tier 2 and rarely tier 3 gear, repair cores, an experience tablet, silver |
+
+**15 kinds of chest were always empty,** because their mod asks for a list that does not exist. They hold something now.
+
+Village chests get household things, not weapons. Rare gear stays rare: in treasure chambers a quarter of the draws bring nothing, in legendary ones half.
+
+Lootr gives each player his own contents.
+
+## All finds
+
+<RefTable name="finds" show="item,theme,share,amount" />
+
+## All chests
+
+<RefTable name="chests" show="table,theme,most,mod" />

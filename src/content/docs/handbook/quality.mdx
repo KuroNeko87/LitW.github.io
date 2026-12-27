@@ -1,0 +1,51 @@
+---
+title: Food quality
+description: Iron, gold and diamond. Where quality comes from, how it survives the kitchen, and what it is worth.
+---
+import Flow from '../../../components/Flow.astro';
+
+<Flow steps={[['Seed', 'The best ones, replanted'], ['Soil', 'Raises the chance'], ['Harvest', 'Plain to diamond'], ['Kitchen', 'Passes it on'], ['Table or market', 'A better meal, a better price']]} />
+
+## What it does
+
+| | Iron | Gold | Diamond |
+|---|---|---|---|
+| Hunger | × 1.2 | × 1.3 | × 1.4 |
+| Saturation, together with the hunger | × 1.2 | × 1.37 | × 1.54 |
+| Good effects last | × 1.5 | × 2 | × 2.5 |
+| Good effects are | as strong | one level stronger | one level stronger |
+| Chance of an effect | +10 points | +20 | +30 |
+| Price in the bins | × 1.25 | × 1.5 | × 2 |
+
+Hunger is rounded down, so a berry worth two gains nothing by itself. Raw crops earn their quality through cooking, seeds and price. Water, warmth and nutrients do not rise with quality.
+
+The steps were steeper once: a diamond dish gave two and a half times the hunger. That made one good harvest replace all cooking. Now a diamond snack is still a snack.
+
+| Middle food of its kind, hunger | Plain | Iron | Gold | Diamond |
+|---|---|---|---|---|
+| Simple dish | 6 | 7 | 7 | 8 |
+| Complete meal | 11 | 13 | 14 | 15 |
+| Elaborate meal | 15 | 18 | 19 | 21 |
+
+## Through the kitchen
+
+The rule is Quality Food's own, applied to everything that is used up.
+
+- **Pots and stoves:** the dish is at least as good as the worst ingredient, with a chance of more from the average.
+- **Bowl, mincer, Crock Pot, brewery, cuisine board, crafting:** the average decides.
+- **Salt, water, jars and bowls** neither help nor harm.
+- **A whole batch** has one quality.
+
+One diamond tomato among plain ones does not carry a stew: about six percent in a pot with four ingredients, half a percent in a Crock Pot *(calculated)*. Use good things together.
+
+If a station is broken, servings waiting inside fall out with their quality. Farmer's Delight's pot can be carried with its meal inside.
+
+## Where it ends
+
+- **Wine** ripens with age, **beer** and tavern drinks have grades of their own, and **tea** has nothing that quality could raise.
+- Decorated pieces that the cuisine board shapes on the way lose the quality of what they were made from.
+- Vinery's press and Refurbished Furniture's electric stove use the same code as the others, but the test never reached them.
+
+*Tested in the game with 171 dishes placed, eaten, broken and piled up, and 56 checks on the stations.*
+
+See also [farming](/handbook/farming/) for soils and seeds, and [prices](/reference/prices/).

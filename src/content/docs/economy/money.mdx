@@ -1,0 +1,80 @@
+---
+title: Money and markets
+description: Bronze, silver, gold. Two bins, one price list, and several ways to trade with people.
+---
+import Flow from '../../../components/Flow.astro';
+
+## Coins
+
+Numismatic Overhaul's coins are the only money in the pack.
+
+| | Worth |
+|---|---|
+| Bronze | 1 |
+| Silver | 100 bronze |
+| Gold | 100 silver |
+
+Coins go into the purse in your inventory. Villagers trade in coins too: an emerald in the trades of other mods has become 125 bronze.
+
+To get a feeling for it: a loaf of bread sells for 4 bronze, a carrot for 6, a cod for 25, a stew for 23, a bottle of red wine for 23, a cow's raw hide for 18. A silver coin is a good day's vegetables.
+
+## The two bins
+
+| | Selling Bin | Shipping Bin |
+|---|---|---|
+| Pays | At once | The next morning, or when you have slept |
+| Price | The list | The list **plus a fifth** |
+| Takes | Everything on the list | Only things that have a price |
+| Good for | Quick coins | The harvest of the day |
+
+Both use one list of about 3,450 goods. The [price reference](/reference/prices/) has all of them.
+
+What is worth less than a bronze coin stays in the Shipping Bin until there is enough. If there is no room for the money, nothing is sold. Prices do not fall when you sell a lot.
+
+*Measured: 128 leather in the Shipping Bin pay 19 silver and 20 bronze.*
+
+## How a price comes about
+
+<Flow steps={[['Raw goods', 'Priced by the effort to get them'], ['Making', 'Cheapest recipe plus a margin'], ['Quality or age', 'Multiplies the price'], ['Bin', 'Pays, a fifth more overnight']]} />
+
+| Step | Margin on the ingredients |
+|---|---|
+| Cutting, crafting | 5% |
+| Baking, smelting | 15% |
+| Cooking | 35% |
+| Brewing, ageing | 60% |
+
+A little labour is added for each batch. So cooking always pays, and slow crafts pay best.
+
+| Multiplier | |
+|---|---|
+| Iron, gold, diamond quality | × 1.25, × 1.5, × 2 |
+| Wine | A quarter more for each year of age, up to × 4 |
+| Beer | × 1, × 1.4, × 2 by its grade |
+| Starcatcher fish | By size. Golden ones × 10, the fish of the day × 3 |
+| Crops of one season only | A little more than those that grow all year |
+
+### What has no price
+
+Metals, gems, coins, emeralds and enchanted golden apples. Rotten flesh and spider eyes, because they pile up in any monster farm. Weapons and armour.
+
+### What keeps it fair
+
+No recipe in the pack turns bought goods into more money by itself, and nothing a villager sells is worth more in a bin than his best discount. This is checked by a program over all recipes whenever the list is rebuilt. About twenty recipes rest on a guess, because one of their ingredients has no price of its own.
+
+Prices are provisional. They were worked out, not grown over years of play.
+
+## Trading with people
+
+| | What it is | When to use it |
+|---|---|---|
+| **Bounty boards** | Contracts for goods or deeds, paid in coins. See [bounties](/economy/bounties/) | You make things others ask for |
+| **Villagers** | Trade in coins. Cooks, chefs and a botanist join the usual ones | You need something |
+| **Trading Post** | One block that trades with every villager nearby | You have a village at your door |
+| **Wares** | Delivery agreements: bring the goods to a table, the pay comes by post | You like a standing order |
+| **Bartering Station** | Barter with piglins without standing beside them | You go to the Nether |
+| **Player shops** | Numismatic Overhaul's shop block | You play with others *(not tested)* |
+
+## In Adventure Edition
+
+The same list and the same bins. In addition [monsters leave coins](/adventure/monsters/), chests may hold some, and there are contracts for hunters. The furs of the More RPG mods have a price too.
