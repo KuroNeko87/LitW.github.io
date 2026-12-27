@@ -1,0 +1,15 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import RefTable from '../../components/RefTable.astro';
+import meta from '../../generated/meta.json';
+import mods from '../../generated/mods.json';
+import { to } from '../../lib/base';
+const cats = [...new Set(mods.map((m: any) => m.category))].sort();
+---
+<StarlightPage frontmatter={{ title: 'All mods', description: 'Every installed mod and library, what it does here, and what it was joined to.', editUrl: false, prev: false, next: false }}>
+  <p>{meta.mods.total} mods across both editions: {meta.mods.rewilded} in Rewilded, {meta.mods.adventure} in Adventure Edition, {meta.mods.shared} of them in both. Libraries that players never see are included. Small libraries packed inside other mods are not counted.</p>
+  <p>Each name leads to a page with version, author, licence, project page, dependencies and what this pack did with it. Pick <em>Edition</em> to see one of the two.</p>
+  <RefTable name="mods" show="name,category,editions,integrated" link="/mods/" sort="name" />
+  <h2 id="by-category">By category</h2>
+  <ul>{cats.map((c) => <li><a href={to(`/mods/?category=${encodeURIComponent(c)}`)}>{c}</a>, {mods.filter((m: any) => m.category === c).length}</li>)}</ul>
+</StarlightPage>

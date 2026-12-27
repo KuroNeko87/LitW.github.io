@@ -1,0 +1,12 @@
+---
+title: Food and drink
+description: Everything that can be eaten or drunk.
+pagefind: true
+---
+import RefTable from '../../../components/RefTable.astro';
+
+Values are for plain quality. Iron, gold and diamond quality raise them, see [food quality](/handbook/quality/). Thirst runs from 0 to 20 like hunger.
+
+<RefTable name="foods" show="name,kind,hunger,saturation,thirst,price,mod" sort="name" />
+
+Nutrition groups are on the scale of Dynamic Nutrition. *Stations* lists the ways to make a food. More about [cooking](/handbook/cooking/).

@@ -1,0 +1,47 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Mark from '../../components/Mark.astro';
+import list from '../../../data/integrations.json';
+import mods from '../../generated/mods.json';
+import { to, slug } from '../../lib/base';
+const areas = [...new Set(list.map((x) => x.area))], states = [...new Set(list.map((x) => x.status))];
+const count = (f: (x: any) => boolean) => list.filter(f).length, name = (i: string) => mods.find((m: any) => m.id === i)?.name ?? i;
+const headings = areas.map((a) => ({ depth: 2, slug: `area-${slug(a)}`, text: a }));
+---
+<StarlightPage frontmatter={{ title: 'Catalogue of integrations', description: 'Everything that was joined, repaired or evened out so that these mods feel like one game.', editUrl: false, prev: false, next: false }} headings={headings}>
+  <p>{list.length} entries, from a single tag to a system with its own code. Each says what was wrong, what is so now, how it was done and how far it has been proven. The marks are explained under <a href={to('/about/status/')}>project status</a>.</p>
+  <form class="reft not-content" id="cat" role="search" aria-label="Filter the catalogue">
+    <div class="bar">
+      <label class="find">Search<input type="search" name="q" autocomplete="off" /></label>
+      <label>Area<select name="area"><option value="">All</option>{areas.map((a) => <option value={a}>{a} ({count((x) => x.area === a)})</option>)}</select></label>
+      <label>Edition<select name="edition"><option value="">All</option>{['Rewilded', 'Adventure'].map((a) => <option value={a}>{a} ({count((x) => x.editions.includes(a))})</option>)}</select></label>
+      <label>Proof<select name="status"><option value="">All</option>{states.map((a) => <option value={a}>{a} ({count((x) => x.status === a)})</option>)}</select></label>
+    </div>
+    <div class="foot"><span aria-live="polite" class="count">{list.length} entries</span></div>
+  </form>
+  {areas.map((a) => <section class="area"><h2 id={`area-${slug(a)}`}>{a}</h2>
+    {list.filter((x) => x.area === a).map((x) => <article class="entry" id={x.id} data-area={x.area} data-edition={x.editions.join('|')} data-status={x.status}>
+      <h3>{x.name}</h3>
+      <p class="marks">{x.editions.map((e) => <Mark of={e} />)}<Mark of={x.status} /></p>
+      <p class="was"><strong>Before:</strong> {x.before}</p><p><strong>Now:</strong> {x.now}</p><p><strong>What you notice:</strong> {x.effect}</p>
+      {x.limits && <p><strong>Limits:</strong> {x.limits}</p>}
+      <details><summary>Mods and method</summary>
+        <p>Mods: {x.mods.map((m, k) => <>{k > 0 && ', '}{mods.some((y: any) => y.id === m) ? <a href={to(`/mods/${m}/`)}>{name(m)}</a> : m === 'minecraft' ? 'Minecraft' : m}</>)}</p>
+        <p>Method: {x.how.join(', ')}</p>{x.files.length > 0 && <p>Where: {x.files.map((f, k) => <>{k > 0 && ', '}<code>{f}</code></>)}</p>}
+      </details>
+    </article>)}
+  </section>)}
+</StarlightPage>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#cat')!, all = [...document.querySelectorAll<HTMLElement>('.entry')], url = new URLSearchParams(location.search);
+  const text = new Map(all.map((e) => [e, e.textContent!.toLowerCase()]));
+  for (const k of ['q', 'area', 'edition', 'status']) if (url.get(k)) (form.elements.namedItem(k) as HTMLInputElement).value = url.get(k)!;
+  const run = () => {
+    const v = (k: string) => (form.elements.namedItem(k) as HTMLInputElement).value, words = v('q').toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    for (const e of all) { const ok = (!v('area') || e.dataset.area === v('area')) && (!v('edition') || e.dataset.edition!.split('|').includes(v('edition'))) && (!v('status') || e.dataset.status === v('status')) && words.every((w) => text.get(e)!.includes(w)); e.hidden = !ok; if (ok) n++; }
+    document.querySelectorAll<HTMLElement>('.area').forEach((a) => (a.hidden = !a.querySelector('.entry:not([hidden])')));
+    form.querySelector('.count')!.textContent = n ? `${n} ${n === 1 ? 'entry' : 'entries'}` : 'Nothing matches. Try fewer letters or set the filters back to All.';
+  };
+  form.addEventListener('input', run); form.addEventListener('submit', (e) => e.preventDefault()); run();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>

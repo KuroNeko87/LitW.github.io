@@ -1,0 +1,84 @@
+---
+title: How the world is made
+description: Large continents, smaller seas, and ordinary farmland close enough to live on. Measured, not guessed.
+---
+import Flow from '../../../components/Flow.astro';
+
+In a pack about homesteading you should find a meadow to live in. With the settings the mods ship, you often did not: some worlds were almost all sea, and plains were split into slivers between exotic landscapes. So the mix was measured and set again.
+
+## Who decides what
+
+<Flow steps={[['Lithosphere', 'Land, sea and height'], ['TerraBlender', 'Gives each area to one mod'], ['That mod', 'Picks the landscape by climate'], ['Streams Reflowing, Hybrid Aquatic', 'Rivers and special seas'], ['Dynamic Trees', 'Grows the woods']]} />
+
+## What changed
+
+Averages of five fixed seeds, 24.5 by 24.5 km each, one sample every 32 blocks. **This is a simulation** that runs the mods' own tables. How well it matches real worlds is shown below.
+
+| | Before | **Rewilded** | Plain Minecraft |
+|---|---|---|---|
+| Land, share of the map | 47% | **70%** | 72% |
+| Places with almost only sea within 3 km | 23% | **2%** | 0% |
+| Plains, share of land | 6.7% | **10.2%** | 16.6% |
+| Modded meadows and mild woods | 14.7% | **12.6%** | 0% |
+| All ordinary country | 34.1% | **40.9%** | 46.7% |
+| Ordinary country in one piece | 25 km² | **57 km²** | 17.5 km² |
+| Hot land next to cold land, share of borders | 20.7% | **17.3%** | 15.3% |
+| Land poor in wildlife *(before animals were added)* | 13.8% | **6.8%** | 2.9% |
+| Different landscapes on a map | 137 | **133** | 41 |
+
+*Ordinary country* means Minecraft's plains, forests, birch and dark woods and meadows, and 26 modded meadows and mild woods. The share of land and the share of sea places were measured on the variant with the same seas.
+
+<figure>
+
+![Three simulated maps of seed 42 side by side: before with large oceans, Rewilded with connected land, and plain Minecraft](/img/world-seed-42.webp)
+
+<figcaption>Seed 42, simulated. From left to right: the mods' own settings, the smaller seas Rewilded uses, plain Minecraft.</figcaption>
+</figure>
+
+### The settings behind it
+
+| Setting | Was | Is |
+|---|---|---|
+| TerraBlender, weight of plain landscapes | 10 | 40 |
+| TerraBlender, size of regions | 3 | 4 |
+| Nature's Spirit, each region | 4 | 2 |
+| Regions Unexplored, two regions | 11 and 8 | 10 and 10 |
+| Sea trenches between continents | As Lithosphere ships them | Half as wide |
+
+## Does the game agree?
+
+Five worlds were generated in the real game and compared with the simulation, 71,930 samples. **95.8% match.** Nearly all others are rivers and sea trenches which the simulation leaves out.
+
+| World | Match | Land | What it is like |
+|---|---|---|---|
+| 1 | 96.7% | 87% | Savanna, desert, a wide river |
+| 2 | 95.1% | 93% | Forest, meadows, a lake, many streams |
+| 3 | 94.9% | 11% | Coast, with open sea to the west |
+| 4 | 96.0% | 98% | Jungle, redwoods, grassland, badlands |
+| 5 | 96.3% | about 45% | Snowy coast with icebergs |
+
+<figure>
+
+![Top view of a generated test world with savanna, desert and a river](/img/world-test-1.webp)
+
+<figcaption>Test world 1 from above, drawn from the real world files.</figcaption>
+</figure>
+
+<figure>
+
+![Top view of a snowy coast with icebergs](/img/world-test-5.webp)
+
+<figcaption>Test world 5. The faint grid in the woods comes from snow that falls before the neighbouring tree has grown. New snow fills it.</figcaption>
+</figure>
+
+## You start on land
+
+About 4% of seeds would still begin in the sea. When a world is made, our mod looks once at the starting point. It wants two hectares you can walk without cliffs or water, and otherwise takes the nearest place that has them. In test world 3 it moved the start 410 blocks to dry ground and left the other four alone. Worlds with a player in them are never touched.
+
+There is no rule for the landscape or for a village nearby. About a quarter of worlds start in snow.
+
+## Good to know
+
+- **`/locate biome` can freeze the game** for minutes. Use a globe, an atlas or your legs.
+- **Old land stays as it is.** New settings reach only places nobody has visited.
+- **Not measured:** caves, tree density and how long the game needs to make new land.

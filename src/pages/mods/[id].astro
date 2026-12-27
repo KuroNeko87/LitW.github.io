@@ -1,0 +1,28 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Mark from '../../components/Mark.astro';
+import mods from '../../generated/mods.json';
+import { to, slug } from '../../lib/base';
+export const getStaticPaths = () => mods.map((m: any) => ({ params: { id: m.id }, props: { m } }));
+const { m } = Astro.props as any; const name = (i: string) => mods.find((x: any) => x.id === i)?.name;
+const shot = (l: string[]) => l.map((i) => ({ i, n: name(i) }));
+---
+<StarlightPage frontmatter={{ title: m.name, description: m.summary, editUrl: false, tableOfContents: false, prev: false, next: false }}>
+  <p class="marks">{m.editions.map((e: string) => <Mark of={e} />)}</p>
+  {m.status === 'new' && <p><strong>Added on 27 December 2026.</strong> It is installed, but nothing has been joined to the rest of the pack yet and it has not been part of a test.</p>}
+  <dl class="facts">
+    <dt>Kind</dt><dd>{[m.category, ...m.also].join(', ')}</dd>
+    <dt>Installed version</dt><dd>{m.version}</dd>
+    <dt>Author</dt><dd>{m.authors ?? 'Not stated in the file. See the project page.'}</dd>
+    <dt>Licence</dt><dd>{m.licence ?? 'Not stated in the file'}</dd>
+    <dt>Project page</dt><dd>{m.page ? <a href={m.page}>{m.page.includes('modrinth') ? 'Modrinth' : 'CurseForge'}</a> : m.id === 'litw_integration' ? <a href={to('/technical/mod/')}>Our own mod</a> : 'Not recorded'}</dd>
+    {m.source && <><dt>Source</dt><dd><a href={m.source}>{m.source.replace('https://', '')}</a></dd></>}
+    <dt>Mod ID</dt><dd><code>{m.id}</code></dd>
+  </dl>
+  {m.integrations.length > 0 && <><h2>What we joined it to</h2><ul>{m.integrations.map((x: any) => <li><a href={to(`/integrations/#${x.id}`)}>{x.name}</a></li>)}</ul></>}
+  {m.configuration.length > 0 && <><h2>Settings we changed</h2><ul>{m.configuration.map((x: any) => <li><strong>{x.setting}:</strong> {x.now}. {x.why}.</li>)}</ul></>}
+  {(m.needs.length > 0 || m.neededBy.length > 0) && <h2>Dependencies</h2>}
+  {m.needs.length > 0 && <p>Needs {shot(m.needs).map((x, k) => <>{k > 0 && ', '}{x.n ? <a href={to(`/mods/${x.i}/`)}>{x.n}</a> : <code>{x.i}</code>}</>)}.</p>}
+  {m.neededBy.length > 0 && <p>Needed by {shot(m.neededBy).map((x, k) => <>{k > 0 && ', '}<a href={to(`/mods/${x.i}/`)}>{x.n}</a></>)}.</p>}
+  <p><a href={to('/mods/')}>All mods</a> · <a href={to(`/mods/?category=${encodeURIComponent(m.category)}`)}>More in {m.category}</a></p>
+</StarlightPage>
