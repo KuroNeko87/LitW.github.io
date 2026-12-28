@@ -1,0 +1,170 @@
+{
+ "counts": {
+  "items": 40183,
+  "blocks": 32610,
+  "entity_types": 1092,
+  "biomes": 260
+ },
+ "systems": [
+  {
+   "system": "Clothing and armour with warmth",
+   "before": "610 of 1507",
+   "after": "1381 of 1499",
+   "percent": "92%",
+   "left": "Rest: crowns, shoulder pads, glasses, swim rings, trophies"
+  },
+  {
+   "system": "Foods with a price",
+   "before": "2627 of 2910",
+   "after": "2888 of 2910",
+   "percent": "99%",
+   "left": ""
+  },
+  {
+   "system": "Foods that carry quality",
+   "before": "2777 of 2910",
+   "after": "2777 of 2910",
+   "percent": "95%",
+   "left": "Rest: loaves and drinks in bowls, wines that age by themselves, soap"
+  },
+  {
+   "system": "Drinks that quench thirst",
+   "before": "331 of 503",
+   "after": "440 of 503",
+   "percent": "87%",
+   "left": "Rest: oils, sauces, buckets, splash potions"
+  },
+  {
+   "system": "Soups that quench thirst",
+   "before": "130 of 174",
+   "after": "161 of 174",
+   "percent": "93%",
+   "left": ""
+  },
+  {
+   "system": "Weapons with a fighting style",
+   "before": "1275 of 1315",
+   "after": "1280 of 1311",
+   "percent": "98%",
+   "left": ""
+  },
+  {
+   "system": "Weapons that gain levels",
+   "before": "1101 of 1315",
+   "after": "1183 of 1311",
+   "percent": "90%",
+   "left": ""
+  },
+  {
+   "system": "Weapons with a skill (magic)",
+   "before": "1218 of 1315",
+   "after": "1214 of 1311",
+   "percent": "93%",
+   "left": "Rest: throwing weapons, sickles, kitchen knives, drawer keys"
+  },
+  {
+   "system": "Armour that gains levels",
+   "before": "593 of 1507",
+   "after": "1214 of 1499",
+   "percent": "81%",
+   "left": "Rest: clothes"
+  },
+  {
+   "system": "Armour with a leaning or an attribute of its own",
+   "before": "674 of 1507",
+   "after": "1390 of 1499",
+   "percent": "93%",
+   "left": ""
+  },
+  {
+   "system": "Crops with a season",
+   "before": "199 of 228",
+   "after": "213 of 228",
+   "percent": "93%",
+   "left": "Rest: lattices, shellfish, snails"
+  },
+  {
+   "system": "Saplings with a season of their own",
+   "before": "69 of 299",
+   "after": "73 of 299",
+   "percent": "24%",
+   "left": "Trees grow through Dynamic Trees, which has the seasons itself"
+  },
+  {
+   "system": "Lit blocks that warm",
+   "before": "36 of 146",
+   "after": "54 of 146",
+   "percent": "37%",
+   "left": "Rest: chimney tops, ceiling fans, cakes with candles"
+  },
+  {
+   "system": "Hostile creatures with a price of their own, or set to pay nothing",
+   "before": "149 of 242",
+   "after": "241 of 242",
+   "percent": "100%",
+   "left": "Rest: the giant, which does not appear"
+  },
+  {
+   "system": "Creatures listed in a landscape",
+   "before": "456 of 706",
+   "after": "464 of 706",
+   "percent": "66%",
+   "left": "The rest comes from buildings, spawners, raids, breeding or another dimension"
+  },
+  {
+   "system": "Buildings with a landscape to stand in",
+   "before": "581 of 633",
+   "after": "592 of 633",
+   "percent": "94%",
+   "left": "Rest: towers for dimensions and mods that are not here, five beautify houses that come with villages instead, one piglin village"
+  },
+  {
+   "system": "Blocks that leave something when broken",
+   "before": "31819 of 32610",
+   "after": "31885 of 32610",
+   "percent": "98%",
+   "left": "Rest: mostly air, fire, fluids, half-grown plants and blocks that are not meant to drop"
+  },
+  {
+   "system": "Pairs of crafting recipes that block each other",
+   "before": "504",
+   "after": "23",
+   "percent": "",
+   "left": "Most give the same thing under two names, or can be turned into each other"
+  },
+  {
+   "system": "Contracts",
+   "before": "413",
+   "after": "456",
+   "percent": "",
+   "left": "38 decrees, 100 pools, all made on the server"
+  },
+  {
+   "system": "Hooks of the core mod",
+   "before": "56 of 56",
+   "after": "59 of 59",
+   "percent": "100%",
+   "left": "Two more wait for mods that are not here"
+  }
+ ],
+ "mods": {
+  "mods": {
+   "Updated": 197,
+   "Newly added": 73,
+   "Removed": 18,
+   "Directly migrated": 101,
+   "Privately ported": 6,
+   "Unavailable on 1.21.1": 8,
+   "Replaced": 12,
+   "Folded into the core mod": 11,
+   "Migrated by us": 1
+  },
+  "libraries": {
+   "Newly added": 77,
+   "Updated": 69,
+   "Directly migrated": 9,
+   "No longer necessary": 18,
+   "Replaced": 5
+  }
+ }
+}

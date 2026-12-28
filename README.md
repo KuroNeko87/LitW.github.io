@@ -1,6 +1,6 @@
 # Life in the Woods: Rewilded, the handbook
 
-The documentation website of the Minecraft 1.20.1 pack **Life in the Woods: Rewilded** and its **Adventure Edition**.
+The documentation website of the Minecraft 1.20.1 pack **Life in the Woods: Rewilded** and its **Adventure Edition**, with a section for the coming 1.21.1 edition.
 
 **Read it here: https://kuroneko87.github.io/LitW.github.io/**
 
@@ -51,6 +51,8 @@ npm run generate -- --workspace <pack workspace> --jars <folder with the install
 5. `npm test` builds and checks everything.
 
 Only facts leave the workspace: names, numbers and our own notes. No textures, code, structures or texts of other mods.
+
+The tables of the 1.21.1 edition (`public/data/1211-*.json`) come from `scripts/generate_1211.py`, which reads what the pack's test server writes. Its pages are in `src/content/docs/1211/`.
 
 ## Screenshots
 

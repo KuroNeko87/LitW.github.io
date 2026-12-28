@@ -1,10 +1,13 @@
 ---
+import { to } from '../lib/base';
 const { entry, id } = Astro.locals.starlightRoute;
-const lead = entry.data.description, home = id === '' || id === 'index';
+const lead = entry.data.description, home = id === '' || id === 'index', old = !home && /^(start|handbook|economy|adventure|world|reference|technical|integrations|mods)(\/|$)/.test(id);
 ---
-{!home && <Fragment><h1 id="_top">{entry.data.title}</h1>{lead && <p class="lead">{lead}</p>}</Fragment>}
+{!home && <Fragment><h1 id="_top">{entry.data.title}</h1>{lead && <p class="lead">{lead}</p>}{old && <p class="ver not-content">Minecraft 1.20.1. The <a href={to('/1211/')}>1.21.1 edition</a> has pages of its own.</p>}</Fragment>}
 <style>
   h1 { margin-top: .6rem; font-size: var(--sl-text-h1); line-height: 1.08; font-weight: 700; color: var(--ink); }
   .lead { margin-top: .8rem; font-family: 'Alegreya', Georgia, serif; font-size: 1.3rem; line-height: 1.42; color: var(--soft); max-width: 40rem; text-wrap: pretty; }
+  .ver { margin-top: .7rem; font-size: .95rem; color: var(--soft); }
+  .ver a { color: inherit; }
   @media (max-width: 40rem) { h1 { font-size: 2.2rem; } .lead { font-size: 1.18rem; } }
 </style>

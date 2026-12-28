@@ -1,0 +1,11 @@
+---
+title: Coverage on 1.21.1
+description: How many foods have a price, how many clothes warm, how many monsters pay.
+pagefind: true
+---
+import e from '../../../generated/edition1211.json';
+export const n = (x) => x.toLocaleString('en');
+
+Counted in the running server: {n(e.counts.items)} items, {n(e.counts.blocks)} blocks, {n(e.counts.entity_types)} kinds of creature, {e.counts.biomes} landscapes. *Before* is the morning of 28 December 2026, when the mods were in but had not been joined.
+
+<table><thead><tr><th>System</th><th>Before</th><th>Now</th><th>What is left</th></tr></thead><tbody>{e.systems.map((s) => <tr><td>{s.system}</td><td>{s.before}</td><td>{s.after}</td><td>{s.left.replace(/^Rest: (.)/, (_, c) => c.toUpperCase())}</td></tr>)}</tbody></table>
