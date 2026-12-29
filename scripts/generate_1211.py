@@ -15,9 +15,10 @@ NAME = {m['id']: m['name'] for m in MODS} | OURS
 mod = lambda i: NAME.get(i.split(':')[0], i.split(':')[0].replace('_', ' ').title())
 title = lambda i: re.sub(r'[/_.]+', ' ', i.split(':')[1]).strip().title()
 r1 = lambda x: None if x in (None, 0) else round(x, 1)
+OUT = {'villagerpatrols', 'harvestfall'}  # taken out of the 1.21.1 edition on 29 December 2026, but still in the dump of the 28th
 N = 'Read from the running test server of the 1.21.1 edition on 28 December 2026.'
 def save(name, head, note, cols, rows):
-    rows.sort(key=lambda r: str(r[0]).lower())
+    rows = [r for r in rows if str(r[-1]).split(':')[0] not in OUT]; rows.sort(key=lambda r: str(r[0]).lower())
     cs = [dict(key=k, label=l, **{x: 1 for x in f}) for k, l, f in cols]
     (out / f'1211-{name}.json').write_text(json.dumps(dict(title=head, note=(N + ' ' + note).strip(), columns=cs, rows=rows), ensure_ascii=False, separators=(',', ':')) + '\n', 'utf8'); print(name, len(rows))
 I = {k: v for k, v in D['items'].items() if v.get('name')}
